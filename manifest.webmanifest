@@ -1,0 +1,13 @@
+{
+  "name": "4th MBBS Prep",
+  "short_name": "4th MBBS Prep",
+  "description": "4th MBBS exam prep: spaced-repetition flashcards, quizzes and search.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5fa",
+  "theme_color": "#f7f5fa",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

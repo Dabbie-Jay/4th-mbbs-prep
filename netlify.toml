@@ -1,0 +1,15 @@
+# Static site: no build step. Netlify publishes this folder as it is.
+[build]
+  publish = "."
+
+# Always check for fresh question data and code, so updates show straight away.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+# Question pictures never change once published (new ones get new names), so they can be cached.
+[[headers]]
+  for = "/data/past/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

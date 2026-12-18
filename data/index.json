@@ -1,0 +1,21 @@
+{
+  "subjects": [
+    {
+      "name": "Obstetrics & Gynaecology",
+      "key": "og",
+      "past": "data/past/og.json",
+      "books": [
+        { "key": "obs", "file": "data/obstetrics.json", "mcq": "data/mcq/obs.json", "colors": { "light": "#1f5f7a", "lightSoft": "#e1eef4", "dark": "#7cc4e0", "darkSoft": "#1c3340" } },
+        { "key": "gyn", "file": "data/gynaecology.json", "mcq": "data/mcq/gyn.json", "colors": { "light": "#7b2e6b", "lightSoft": "#f3e4ef", "dark": "#e08ccb", "darkSoft": "#3a2436" } }
+      ]
+    },
+    {
+      "name": "Paediatrics",
+      "key": "paeds",
+      "past": "data/past/paeds.json",
+      "books": [
+        { "key": "paeds1", "file": "data/paediatrics-1.json", "mcq": "data/mcq/paeds1.json", "colors": { "light": "#a34a12", "lightSoft": "#fbeadc", "dark": "#f2a66b", "darkSoft": "#3d2716" } }
+      ]
+    }
+  ]
+}
