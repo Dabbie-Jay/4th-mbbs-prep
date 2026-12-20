@@ -92,7 +92,8 @@ export function runMcq(el, opts) {
 
   const keyNote = (q) =>
     q.answerSource === "official" ? `<p class="keynote">Answer key: from the past-question document.</p>`
-      : q.answerSource === "model" ? `<p class="keynote">Answer key: model answer (no key was supplied with the paper).</p>` : "";
+      : q.answerSource === "model" ? `<p class="keynote">Answer key: model answer (no key was supplied with the paper).</p>`
+: q.answerSource === "student" ? `<p class="keynote">Answer key: set by you.</p>` : "";
 
   function sbaBody(item, shown) {
     const q = item.q;

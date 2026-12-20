@@ -122,7 +122,7 @@ export function pastSubject(el, params, m) {
     let base = c.paper ? list.filter((q) => paperKeys(q).includes(c.paper)) : byYear(list, c.year);
     if (c.fmt !== "all") base = base.filter((q) => (q.format || "sba") === c.fmt);
     const pool = filterSeen(base, c.filter);
-    const n = c.paper ? pool.length : Math.min(c.len || pool.length, pool.length);
+    const n = Math.min(c.len || pool.length, pool.length);
     el.innerHTML = `${head()}
       <div class="panel form">
         <div class="field">
@@ -131,7 +131,7 @@ export function pastSubject(el, params, m) {
             <option value="">Mix questions from all papers</option>
             ${papers.map((p) => `<option value="${esc(p.key)}" ${c.paper === p.key ? "selected" : ""}>${esc(p.label)} (${p.count})</option>`).join("")}
           </select>
-          <span class="help">${c.paper ? "The whole paper, in its original order." : "Or pick one paper to sit it in full, in its original order."}</span>
+          <span class="help">${c.paper ? "The paper's questions stay in their original order. Choose a number below to sit just some of them." : "Or pick one paper to sit it, in its original order."}</span>
         </div>
         ${c.paper ? "" : yearChips(allYears(list), c.year)}
         ${formats.size > 1 ? `<div class="field"><span class="label" id="fmtL">Question type</span><div class="chips" role="group" aria-labelledby="fmtL">
@@ -139,11 +139,12 @@ export function pastSubject(el, params, m) {
         ${formats.has("mtf") ? `<div class="field"><span class="label" id="negL">True/false marking</span><div class="chips" role="group" aria-labelledby="negL">
           <button type="button" class="chip" data-neg="1" aria-pressed="${c.negative}">Negative marking: −½ per wrong statement</button>
           <button type="button" class="chip" data-neg="0" aria-pressed="${!c.negative}">No negative marking</button></div></div>` : ""}
-        ${setupChips(c, pool.length, { noLength: !!c.paper })}
+        ${setupChips(c, pool.length)}
         <div class="row"><button class="btn primary big" type="button" id="go" ${n ? "" : "disabled"}><span class="i" data-i="play"></span>${n ? `Start · ${plural(n, "question")}` : "No questions match"}</button></div>
       </div>`;
     paintIcons(el);
-    el.onchange = (e) => { if (e.target.id === "paper") { c.paper = e.target.value; renderMcq(); } };
+    // Picking a paper starts on "All" (the whole paper); going back to the mix returns to 20.
+    el.onchange = (e) => { if (e.target.id === "paper") { c.paper = e.target.value; c.len = c.paper ? 0 : 20; renderMcq(); } };
     el.onclick = (e) => {
       const t = e.target.closest("button");
       if (!t) return;
@@ -152,7 +153,12 @@ export function pastSubject(el, params, m) {
       if (t.dataset.neg !== undefined) { c.negative = t.dataset.neg === "1"; return renderMcq(); }
       if (applyChip(c, t)) return renderMcq();
       if (t.id === "go") {
-        const p = c.paper ? pool : shuffle(pool);
+        let p = c.paper ? pool : shuffle(pool);
+        if (c.paper && c.len && c.len < pool.length) {
+          // a random few from the paper, kept in the paper's own order
+          const keep = new Set(shuffle([...pool]).slice(0, c.len));
+          p = pool.filter((q) => keep.has(q));
+        }
         const paperLabel = c.paper ? papers.find((x) => x.key === c.paper)?.label : "";
         stop = runMcq(el, {
           questions: c.paper ? p : c.len ? p.slice(0, c.len) : p,
