@@ -1,5 +1,5 @@
 // Offline support. Network first so updates show up straight away when online; cached copy when offline.
-const CACHE = "mbbs4-prep-v35";
+const CACHE = "mbbs4-prep-v43";
 const SHELL = [
   "./",
   "index.html",

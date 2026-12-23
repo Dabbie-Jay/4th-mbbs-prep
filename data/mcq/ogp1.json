@@ -3670,6 +3670,1126 @@
                           "explanation":  "Hysteroscopy with biopsy detects hyperplasia or early cancer and is secondary prevention. Exercise, diet and hormonal contraception are primary; HPV vaccination is unrelated to endometrial cancer."
                       },
                       {
+                          "id":  "ogp1-30-q01",
+                          "c":  30,
+                          "stem":  "A 30-year-old woman and her husband have been having regular unprotected intercourse for 14 months without conception. What is the proportion of normal fertile couples who would have conceived by one year?",
+                          "options":  [
+                                          "50%",
+                                          "60%",
+                                          "75%",
+                                          "90%",
+                                          "99%"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "About 90% of normal fertile couples conceive within 1 year (75% by 6 months, 95% by 2 years), which is why infertility is defined after 12 months. 75% is the 6-month figure."
+                      },
+                      {
+                          "id":  "ogp1-30-q02",
+                          "c":  30,
+                          "stem":  "A 28-year-old woman delivered a baby 4 years ago and has been unable to conceive for 2 years. She is best described as having:",
+                          "options":  [
+                                          "Primary infertility",
+                                          "Secondary infertility",
+                                          "Recurrent miscarriage",
+                                          "Reduced fecundity only in the male",
+                                          "Unexplained infertility by definition"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Secondary infertility is failure to conceive after a previous pregnancy. Primary means never pregnant. Unexplained infertility needs a negative full work-up."
+                      },
+                      {
+                          "id":  "ogp1-30-q03",
+                          "c":  30,
+                          "stem":  "A couple presents with 1 year of infertility. Which is NOT one of the three basic infertility investigations?",
+                          "options":  [
+                                          "Chest X-ray",
+                                          "Semen analysis",
+                                          "Test of tubal patency",
+                                          "Mid-luteal progesterone",
+                                          "Any of these is basic"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "The basic three are semen analysis, tubal patency and mid-luteal progesterone, which find the cause in most couples. Chest X-ray has no role in the routine work-up."
+                      },
+                      {
+                          "id":  "ogp1-30-q04",
+                          "c":  30,
+                          "stem":  "A 37-year-old woman has tried to conceive for 8 months. When should evaluation have started?",
+                          "options":  [
+                                          "After 24 months",
+                                          "After 18 months",
+                                          "After 12 months",
+                                          "Only if she has amenorrhoea",
+                                          "After 6 months"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "In women over 35 evaluation is begun at 6 months; the 12-month rule applies to women under 35. Waiting is unwise as age is the single most important predictor of fertility."
+                      },
+                      {
+                          "id":  "ogp1-30-q05",
+                          "c":  30,
+                          "stem":  "A 26-year-old man has azoospermia, normal-sized testes and normal serum FSH. What is the most likely diagnosis?",
+                          "options":  [
+                                          "Testicular failure",
+                                          "Kallmann\u0027s syndrome",
+                                          "Obstructive azoospermia",
+                                          "Pituitary tumour",
+                                          "Klinefelter\u0027s syndrome"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Normal testes and normal FSH point to obstruction (post-testicular). Testicular failure and Klinefelter\u0027s give high FSH and LH with small testes, and pre-testicular causes give low FSH and LH."
+                      },
+                      {
+                          "id":  "ogp1-30-q06",
+                          "c":  30,
+                          "stem":  "A 29-year-old woman with oligomenorrhoea and infertility has normal FSH, raised LH and raised estradiol on hormone assay. What is the most likely cause?",
+                          "options":  [
+                                          "Premature ovarian failure",
+                                          "Polycystic ovary syndrome",
+                                          "Hypothalamic amenorrhoea",
+                                          "Turner syndrome",
+                                          "Panhypopituitarism"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Normal FSH with normal or high LH and estrogen is the normogonadotrophic pattern of PCOS, the main ovulatory cause. Ovarian failure shows high FSH and LH with low estrogen; hypothalamic causes show low FSH, LH and estrogen."
+                      },
+                      {
+                          "id":  "ogp1-30-q07",
+                          "c":  30,
+                          "stem":  "A woman with a history of PID presents with primary infertility. Which is the most appropriate test of tubal patency?",
+                          "options":  [
+                                          "Mid-luteal progesterone",
+                                          "Post-coital test",
+                                          "Semen analysis",
+                                          "Serum AMH",
+                                          "HSG or laparoscopy and dye test"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "HSG or laparoscopy with dye test assesses tubal patency. Mid-luteal progesterone tests ovulation, PCT tests cervical mucus-sperm interaction and AMH tests ovarian reserve."
+                      },
+                      {
+                          "id":  "ogp1-30-q08",
+                          "c":  30,
+                          "stem":  "According to the WHO 2021 reference values, which of the following is correct for a normal semen sample?",
+                          "options":  [
+                                          "Sperm concentration 16 million/ml and volume 1.4 ml or more",
+                                          "Sperm concentration 5 million/ml",
+                                          "Volume 0.5 ml",
+                                          "Progressive motility 10%",
+                                          "Liquefaction time 2 hours"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "WHO 2021 gives concentration 16 million/ml, volume 1.4 ml or more, total motility 42%, progressive motility 30%, morphology 4% and liquefaction within 30 minutes. The other values are subnormal."
+                      },
+                      {
+                          "id":  "ogp1-30-q09",
+                          "c":  30,
+                          "stem":  "A 33-year-old woman has galactorrhoea, amenorrhoea and infertility, with a raised serum prolactin. What is the appropriate treatment?",
+                          "options":  [
+                                          "Clomiphene citrate alone",
+                                          "Tubal surgery",
+                                          "Dopamine agonist",
+                                          "Serial cervical dilatation",
+                                          "IVF as first-line"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Hyperprolactinaemia is treated with a dopamine agonist (cabergoline or bromocriptine), which restores ovulation. Tubal surgery and cervical dilatation treat other factors."
+                      },
+                      {
+                          "id":  "ogp1-30-q10",
+                          "c":  30,
+                          "stem":  "A semen analysis shows no spermatozoa in the ejaculate, with a volume of 2.5 ml. This finding is called:",
+                          "options":  [
+                                          "Aspermia",
+                                          "Oligozoospermia",
+                                          "Asthenozoospermia",
+                                          "Azoospermia",
+                                          "Teratozoospermia"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Azoospermia is absence of spermatozoa in semen. Aspermia is absence of semen (no ejaculate), which is the tempting distractor; oligozoospermia is low count, asthenozoospermia low motility and teratozoospermia abnormal morphology."
+                      },
+                      {
+                          "id":  "ogp1-31-q01",
+                          "c":  31,
+                          "stem":  "A 17-year-old schoolgirl presents with no menstruation. She has normal breast and pubic hair development and has had cyclical lower abdominal pain for 6 months. There is a suprapubic mass and a bluish, bulging membrane at the introitus that bulges on straining. What is the most likely diagnosis?",
+                          "options":  [
+                                          "Imperforate hymen",
+                                          "MRKH syndrome",
+                                          "Turner syndrome",
+                                          "Asherman\u0027s syndrome",
+                                          "Prolactinoma"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "Primary amenorrhoea with normal secondary sexual characteristics, cyclical pain, a mass (haematocolpos) and a bulging blue membrane that bulges with Valsalva is imperforate hymen. MRKH also gives primary amenorrhoea with normal breasts, but there is no cyclical pain or bulging membrane because the uterus and upper vagina are absent."
+                      },
+                      {
+                          "id":  "ogp1-31-q02",
+                          "c":  31,
+                          "stem":  "A 25-year-old woman had a postpartum haemorrhage of 2 litres after a home delivery. She could not breastfeed afterwards, has been tired since, and has had no menses for 9 months. Which is the most likely diagnosis?",
+                          "options":  [
+                                          "Asherman\u0027s syndrome",
+                                          "Prolactinoma",
+                                          "Premature ovarian failure",
+                                          "Sheehan\u0027s syndrome",
+                                          "Polycystic ovarian syndrome"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Failure of lactation and amenorrhoea after massive obstetric haemorrhage indicates post-partum pituitary necrosis (Sheehan\u0027s syndrome). A prolactinoma would give galactorrhoea, not failed lactation. Asherman\u0027s gives amenorrhoea after curettage but not hypopituitarism."
+                      },
+                      {
+                          "id":  "ogp1-31-q03",
+                          "c":  31,
+                          "stem":  "A 16-year-old girl is 140 cm tall, has a webbed neck, a shield chest, widely spaced nipples and no breast development. She has never menstruated. Which investigation confirms the diagnosis?",
+                          "options":  [
+                                          "Serum prolactin",
+                                          "Pelvic ultrasound only",
+                                          "Progesterone challenge test",
+                                          "Thyroid function tests",
+                                          "Karyotyping"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "The picture is Turner syndrome (45,X0), confirmed by karyotyping. Ultrasound would show streak ovaries and a small uterus but cannot confirm the chromosomal diagnosis, and a progesterone challenge would simply give no bleed because oestrogen is low."
+                      },
+                      {
+                          "id":  "ogp1-31-q04",
+                          "c":  31,
+                          "stem":  "A 28-year-old woman has had amenorrhoea for 5 months with milky nipple discharge. Her pregnancy test is negative. Which mechanism best explains her amenorrhoea?",
+                          "options":  [
+                                          "Failure of migration of GnRH cells",
+                                          "Raised prolactin suppressing GnRH secretion",
+                                          "Damage to the basal layer of the endometrium",
+                                          "Failure of ovarian follicles with raised FSH",
+                                          "Excess androgens from the ovary"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Amenorrhoea with galactorrhoea suggests a prolactinoma; prolactin suppresses GnRH, causing anovulation. Failed GnRH migration is Kallmann syndrome, which has no galactorrhoea. High FSH would indicate ovarian failure, not hyperprolactinaemia."
+                      },
+                      {
+                          "id":  "ogp1-31-q05",
+                          "c":  31,
+                          "stem":  "A 19-year-old athlete with a BMI of 16 has not menstruated for 8 months. Pregnancy test is negative and FSH and LH are low. What is the best management?",
+                          "options":  [
+                                          "Clomifene citrate",
+                                          "Cyproterone acetate",
+                                          "Surgical correction",
+                                          "Increase body fat through a structured nutrition and exercise regime",
+                                          "Carbimazole"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "This is functional hypothalamic amenorrhoea from low body fat and excessive exercise (low GnRH, FSH, LH). Restoring body fat restores GnRH pulsatility. Clomifene would not work when the hypothalamus is suppressed by energy deficit, and carbimazole is for hyperthyroidism."
+                      },
+                      {
+                          "id":  "ogp1-31-q06",
+                          "c":  31,
+                          "stem":  "A 33-year-old woman has hot flushes and night sweats and no periods for 8 months. FSH is markedly raised. What is the most appropriate long-term treatment?",
+                          "options":  [
+                                          "Cabergoline",
+                                          "Cyclical hormone replacement therapy with calcium and vitamin D",
+                                          "Levothyroxine",
+                                          "Spironolactone",
+                                          "Hysteroscopic adhesiolysis"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "This is premature ovarian failure (before 40 years, high FSH). HRT relieves symptoms, protects the heart and maintains bone density, with calcium and vitamin D. Cabergoline is for hyperprolactinaemia, which would not raise FSH."
+                      },
+                      {
+                          "id":  "ogp1-31-q07",
+                          "c":  31,
+                          "stem":  "Which of the following statements about the definitions of menstrual disorders, as taught in the lecture, is correct?",
+                          "options":  [
+                                          "Polymenorrhoea is a cycle longer than 35 days",
+                                          "Hypomenorrhoea is flow lasting more than 7 days",
+                                          "Oligomenorrhoea is fewer than 9 periods per year",
+                                          "Primary amenorrhoea is no menses by 12 years",
+                                          "Normal cycle length is 14 to 28 days"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Oligomenorrhoea is cycles over 35 days, fewer than 9 periods per year. Polymenorrhoea is a cycle shorter than 21 days, hypomenorrhoea is flow under 2 days, primary amenorrhoea is no menses by 16 years (with secondary sexual characteristics) or 14 years (without), and the normal range is 21 to 35 days."
+                      },
+                      {
+                          "id":  "ogp1-31-q08",
+                          "c":  31,
+                          "stem":  "A 24-year-old woman presents with 7 months of oligomenorrhoea, acne, facial hirsutism and weight gain. Which is the most likely diagnosis?",
+                          "options":  [
+                                          "Kallmann syndrome",
+                                          "Sheehan\u0027s syndrome",
+                                          "Polycystic ovarian syndrome",
+                                          "MRKH syndrome",
+                                          "Turner syndrome"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "PCOS commonly causes oligomenorrhoea with high androgens leading to hirsutism, acne and weight gain. Turner syndrome presents with short stature and absent secondary sexual characteristics, not hirsutism and weight gain."
+                      },
+                      {
+                          "id":  "ogp1-31-q09",
+                          "c":  31,
+                          "stem":  "A 14-year-old girl has had no menses and has no breast development or pubic hair. Under the definitions in the lecture, which statement is correct?",
+                          "options":  [
+                                          "She has primary amenorrhoea and needs evaluation now",
+                                          "She is normal until 18 years",
+                                          "She has secondary amenorrhoea",
+                                          "She has oligomenorrhoea",
+                                          "She should wait until 16 years before any evaluation"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "In the absence of secondary sexual characteristics, failure of menstruation by 14 years is primary amenorrhoea and warrants investigation. Waiting until 16 years applies only when secondary sexual characteristics are present. Secondary amenorrhoea requires previous menstruation."
+                      },
+                      {
+                          "id":  "ogp1-31-q10",
+                          "c":  31,
+                          "stem":  "A 20-year-old woman had dilatation and curettage for retained products after an incomplete abortion. Since then she has had no menses despite a negative pregnancy test and normal hormone levels. No withdrawal bleed occurs after oestrogen and progesterone. Which is the most likely cause?",
+                          "options":  [
+                                          "Prolactinoma",
+                                          "Imperforate hymen",
+                                          "Premature ovarian failure",
+                                          "Hypothalamic amenorrhoea",
+                                          "Asherman\u0027s syndrome"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Amenorrhoea after curettage with normal hormones and no bleed even after oestrogen indicates damage to the basal layer of the endometrium with intrauterine adhesions (Asherman\u0027s). Premature ovarian failure would show high FSH, and an imperforate hymen is a congenital cause of primary amenorrhoea."
+                      },
+                      {
+                          "id":  "ogp1-32-q01",
+                          "c":  32,
+                          "stem":  "According to the 2017 definition used in the lecture, maternal sepsis is best defined as:",
+                          "options":  [
+                                          "Organ dysfunction resulting from infection during pregnancy, childbirth, post-abortion or the postpartum period",
+                                          "Infection with systemic inflammatory response syndrome",
+                                          "Fever above 38 C within 10 days of delivery",
+                                          "Any bacterial infection of the genital tract in pregnancy",
+                                          "A positive blood culture after delivery"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "The 2017 definition emphasises organ dysfunction due to infection. The older definition (infection plus SIRS) is tempting but non-specific because SIRS-type changes overlap with normal pregnancy. Fever alone or a positive culture does not establish organ dysfunction."
+                      },
+                      {
+                          "id":  "ogp1-32-q02",
+                          "c":  32,
+                          "stem":  "A 28-year-old primigravida, 6 days after emergency caesarean section, has fever of 39 C, respiratory rate 28, pulse 134 and BP 84/50, and is confused. What is the FIRST priority?",
+                          "options":  [
+                                          "Order an abdominal CT scan",
+                                          "Await blood culture results before antibiotics",
+                                          "Give oral paracetamol and observe",
+                                          "Call for help, start ABC resuscitation, and give IV antibiotics within the hour",
+                                          "Discharge with oral antibiotics"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "She has infection with organ dysfunction (tachypnoea, tachycardia, hypotension, confusion). Management starts with calling for help and resuscitation, with antibiotics within one hour. Waiting for cultures wastes time, since each hour of delay reduces survival by about 7.6%."
+                      },
+                      {
+                          "id":  "ogp1-32-q03",
+                          "c":  32,
+                          "stem":  "A woman with sepsis from a breast abscess receives antibiotics 5 hours after presentation. According to the lecture, her sepsis survival is reduced by approximately:",
+                          "options":  [
+                                          "7.6%",
+                                          "15%",
+                                          "23%",
+                                          "30%",
+                                          "38%"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Each hour of delay reduces survival by 7.6%, so 5 hours gives about 38%. 30% would be about 4 hours of delay (30.4%)."
+                      },
+                      {
+                          "id":  "ogp1-32-q04",
+                          "c":  32,
+                          "stem":  "Which of the following is NOT a sign of maternal organ dysfunction in suspected sepsis?",
+                          "options":  [
+                                          "Systolic blood pressure below 90 mmHg",
+                                          "Serum lactate of 2 mmol/L or more",
+                                          "Respiratory rate of 25 or more per minute",
+                                          "Mild nasal congestion with a temperature of 37.6 C",
+                                          "No urine passed for over 18 hours"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Mild congestion and a minor temperature rise are not organ dysfunction. Hypotension, raised lactate, tachypnoea and oliguria are listed organ dysfunction signs; heart rate 130 or more, new confusion and a non-blanching or mottled rash also qualify."
+                      },
+                      {
+                          "id":  "ogp1-32-q05",
+                          "c":  32,
+                          "stem":  "A 30-year-old with septic shock has received 500 ml balanced crystalloid boluses over 15 minutes each. She has received 30 ml/kg over 3 hours and remains hypotensive. The next step is:",
+                          "options":  [
+                                          "Continue unlimited crystalloid boluses",
+                                          "Stop all treatment",
+                                          "Consider vasopressors and transfer to a higher level of care if unavailable",
+                                          "Change to oral fluids",
+                                          "Give furosemide"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Initial fluid therapy should not exceed 30 ml/kg over 3 hours; persistent hypotension requires vasopressors. Continuing unlimited fluid risks overload (particularly pulmonary oedema, as in pre-eclampsia) without improving perfusion, and diuretics would worsen hypovolaemia."
+                      },
+                      {
+                          "id":  "ogp1-32-q06",
+                          "c":  32,
+                          "stem":  "A woman presents on day 4 after unsafe abortion with fever, lower abdominal pain and offensive vaginal discharge. Ultrasound shows retained products. Besides antibiotics and fluids, the most important intervention is:",
+                          "options":  [
+                                          "Oral iron therapy",
+                                          "Antimalarial therapy only",
+                                          "Evacuation of the retained products of conception",
+                                          "Bed rest at home",
+                                          "Tocolysis"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Source control is essential: antibiotics alone are inadequate when infected retained products remain. Evacuation of the uterus removes the source. Antimalarials alone would miss the pelvic source."
+                      },
+                      {
+                          "id":  "ogp1-32-q07",
+                          "c":  32,
+                          "stem":  "What is the purpose of the Modified Early Obstetric Warning Score (MEOWS)?",
+                          "options":  [
+                                          "To identify the causative organism",
+                                          "To track vital signs and trigger clinical action when they are deranged",
+                                          "To replace clinical examination",
+                                          "To select the antibiotic",
+                                          "To grade fetal wellbeing"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "MEOWS charts vital signs over time and triggers escalation when they are deranged, helping identify women at risk of deterioration; its use is associated with reduced mortality. It does not diagnose the organism or choose antibiotics."
+                      },
+                      {
+                          "id":  "ogp1-32-q08",
+                          "c":  32,
+                          "stem":  "Which statement about the initial fluid resuscitation in maternal sepsis (lecture) is correct?",
+                          "options":  [
+                                          "5% dextrose is the fluid of choice",
+                                          "Boluses of 500 ml balanced crystalloid over 15 minutes with reassessment between boluses",
+                                          "A single 3 litre bolus is given immediately",
+                                          "Fluids should be avoided in all pregnant women",
+                                          "Colloids are mandatory"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Fluid therapy uses balanced crystalloid in 500 ml boluses over 15 minutes, reassessing between boluses, up to 30 ml/kg over 3 hours. Dextrose does not expand the intravascular volume adequately, and a large single bolus risks overload."
+                      },
+                      {
+                          "id":  "ogp1-32-q09",
+                          "c":  32,
+                          "stem":  "Which of the following is a recognised measure for preventing maternal sepsis?",
+                          "options":  [
+                                          "Routine vaginal examination every hour in labour",
+                                          "Hand hygiene and good water, sanitation and hygiene infrastructure",
+                                          "Avoiding antenatal care",
+                                          "Routine fundal pressure",
+                                          "Delivery on unsterilised surfaces"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Reducing infection requires hand hygiene, WASH infrastructure, infection prevention guidelines, antibiotic prophylaxis where indicated and antenatal care. Frequent vaginal examinations increase ascending infection, so they are a risk factor rather than a measure of prevention."
+                      },
+                      {
+                          "id":  "ogp1-32-q10",
+                          "c":  32,
+                          "stem":  "In a woman with maternal sepsis, which statement about the neonate is correct?",
+                          "options":  [
+                                          "The neonate needs no monitoring if the mother is stable",
+                                          "Neonatal vital signs should be monitored for signs of early neonatal sepsis",
+                                          "Only the birth weight needs recording",
+                                          "Breast milk is contraindicated in all cases",
+                                          "Neonatal sepsis is excluded once the mother\u0027s fever resolves"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "Maternal infection can cause early neonatal infection, so the neonate\u0027s vital signs should be monitored to detect developing neonatal sepsis. A settled maternal fever does not exclude infection in the baby."
+                      },
+                      {
+                          "id":  "ogp1-33-q01",
+                          "c":  33,
+                          "stem":  "A 52-year-old market trader, para 6, complains of leakage of urine whenever she coughs, sneezes or lifts loads. She has no urgency. Cystometry would most likely show leakage on coughing with:",
+                          "options":  [
+                                          "A rise in detrusor pressure",
+                                          "No rise in detrusor pressure",
+                                          "Residual urine of 300 ml",
+                                          "Capacity of 150 ml",
+                                          "Involuntary detrusor contraction during filling"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "This is urodynamic stress incontinence: leakage on raised intra-abdominal pressure without detrusor contraction, from sphincter incompetence after childbirth damage. A detrusor rise (option A) would indicate detrusor overactivity, which gives urge symptoms."
+                      },
+                      {
+                          "id":  "ogp1-33-q02",
+                          "c":  33,
+                          "stem":  "A 60-year-old woman has urgency, frequency, nocturia and leaks before reaching the toilet. Urine culture is sterile. Which treatment is most appropriate?",
+                          "options":  [
+                                          "Colposuspension",
+                                          "Tension-free vaginal tape",
+                                          "Peri-urethral bulking injection",
+                                          "Bladder retraining with an anticholinergic such as oxybutynin",
+                                          "Artificial urinary sphincter"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Symptoms indicate detrusor overactivity, treated with bladder retraining, biofeedback and anticholinergics (oxybutynin, tolterodine). Colposuspension and TVT are for stress incontinence and may worsen an overactive detrusor."
+                      },
+                      {
+                          "id":  "ogp1-33-q03",
+                          "c":  33,
+                          "stem":  "Urinary continence is maintained as long as:",
+                          "options":  [
+                                          "Intravesical pressure exceeds urethral closure pressure",
+                                          "Detrusor pressure exceeds 15 cmH2O",
+                                          "Urethral closure pressure exceeds intravesical pressure",
+                                          "Bladder volume is below 150 ml",
+                                          "Intra-abdominal pressure is transmitted only to the bladder"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Continence requires urethral closure pressure to be greater than intravesical pressure. Pressure transmitted equally to bladder and proximal urethra on straining helps maintain this; transmission to the bladder alone (option E) would cause leakage."
+                      },
+                      {
+                          "id":  "ogp1-33-q04",
+                          "c":  33,
+                          "stem":  "A 24-year-old woman presents with continuous leakage of urine and a urinous smell 10 days after a prolonged obstructed labour that ended in a stillbirth. Vulval excoriation is noted. What is the most likely diagnosis?",
+                          "options":  [
+                                          "Urodynamic stress incontinence",
+                                          "Detrusor overactivity",
+                                          "Overflow incontinence",
+                                          "Epispadias",
+                                          "Vesicovaginal fistula"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Continuous leakage after prolonged obstructed labour with excoriation is classic for VVF, the commonest cause being obstructed labour. USI leaks only on effort; overflow incontinence comes with a distended bladder."
+                      },
+                      {
+                          "id":  "ogp1-33-q05",
+                          "c":  33,
+                          "stem":  "A woman has had a vesicovaginal fistula repaired. Which advice is correct?",
+                          "options":  [
+                                          "Resume coitus at 3 months and deliver future babies by caesarean section",
+                                          "Resume coitus after 2 weeks",
+                                          "Allow vaginal delivery in future pregnancies",
+                                          "Avoid coitus for 1 year",
+                                          "Repeat cystoscopy every month for life"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "Per the lecture, avoid coitus for 3 months and deliver all future pregnancies by caesarean section to protect the repair. Vaginal delivery risks recurrence from labour stress on the repair."
+                      },
+                      {
+                          "id":  "ogp1-33-q06",
+                          "c":  33,
+                          "stem":  "In the one-hour pad test of the International Continence Society, the patient drinks 500 ml of water. What loss of urine is considered significant?",
+                          "options":  [
+                                          "More than 1 gram",
+                                          "More than 0.1 gram",
+                                          "More than 10 grams",
+                                          "More than 50 grams",
+                                          "Any visible wetness"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "A weight gain of more than 1 gram in the pre-weighed pad is significant. Larger figures such as 10 g describe severity, not the threshold for significance."
+                      },
+                      {
+                          "id":  "ogp1-33-q07",
+                          "c":  33,
+                          "stem":  "A 45-year-old woman has a peak urine flow of 10 ml/s on three occasions, with hesitancy and straining. Which interpretation is correct?",
+                          "options":  [
+                                          "Normal voiding function",
+                                          "Stress incontinence",
+                                          "Voiding disorder, since flow below 15 ml/s on more than one occasion is abnormal",
+                                          "Detrusor overactivity",
+                                          "Overflow is excluded"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "A flow rate below 15 ml/s on repeated testing indicates a voiding disorder, with low peak flow and prolonged voiding time. It is not a feature of detrusor overactivity, which is a filling-phase problem."
+                      },
+                      {
+                          "id":  "ogp1-33-q08",
+                          "c":  33,
+                          "stem":  "Which set of findings represents normal bladder function on cystometry?",
+                          "options":  [
+                                          "Residual 100 ml, capacity 200 ml",
+                                          "Residual under 50 ml, first desire 150-200 ml, capacity 400-600 ml",
+                                          "Residual 200 ml, first desire 50 ml",
+                                          "Capacity 800-1000 ml, detrusor rise 30 cmH2O",
+                                          "Leakage on coughing with no pressure rise"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Normal values are residual under 50 ml, first desire to void 150-200 ml, capacity 400-600 ml, detrusor pressure rise under 15 cmH2O and no leakage on coughing. Leakage with no pressure rise is USI."
+                      },
+                      {
+                          "id":  "ogp1-33-q09",
+                          "c":  33,
+                          "stem":  "A 10-year-old girl has stress-type leakage that is absent when lying but obvious on standing. Examination shows a widened bladder neck, short urethra and a wide pubic symphysis gap. The diagnosis is:",
+                          "options":  [
+                                          "Detrusor overactivity",
+                                          "Overflow incontinence",
+                                          "Bladder exstrophy",
+                                          "Epispadias",
+                                          "Vesicovaginal fistula"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Epispadias, from faulty midline mesodermal fusion, gives a widened bladder neck, short urethra and symphyseal separation with posture-dependent stress incontinence. In bladder exstrophy the anterior bladder and abdominal walls are absent, which is more obvious than here."
+                      },
+                      {
+                          "id":  "ogp1-33-q10",
+                          "c":  33,
+                          "stem":  "Which of the following is the mainstay of conservative management of urodynamic stress incontinence?",
+                          "options":  [
+                                          "Anticholinergic drugs",
+                                          "Fluid restriction alone",
+                                          "Hypnosis",
+                                          "Immediate colposuspension",
+                                          "Pelvic floor physiotherapy with or without biofeedback"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Pelvic floor physiotherapy raises muscle tone and strength and is aided by biofeedback (perineometry, weighted cones). Anticholinergics and hypnosis target detrusor overactivity."
+                      },
+                      {
+                          "id":  "ogp1-34-q01",
+                          "c":  34,
+                          "stem":  "A 66-year-old grandmother presents with a sensation of a lump coming down her vagina and a heavy dragging feeling. Which symptom is the most specific for pelvic organ prolapse?",
+                          "options":  [
+                                          "Urinary frequency",
+                                          "Dyspareunia",
+                                          "Seeing or feeling a bulge protruding to or past the vaginal opening",
+                                          "Constipation",
+                                          "Stress incontinence"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "A bulge reaching or passing the introitus is the most specific symptom of POP. Urinary, bowel and sexual symptoms are common but non-specific and occur without prolapse."
+                      },
+                      {
+                          "id":  "ogp1-34-q02",
+                          "c":  34,
+                          "stem":  "Which of the following correctly lists DeLancey\u0027s levels of vaginal support from level 1 to level 3?",
+                          "options":  [
+                                          "Cardinal-uterosacral complex; pubocervical and rectovaginal fascia; urogenital diaphragm and perineal body",
+                                          "Perineal body; pubocervical fascia; uterosacral ligaments",
+                                          "Levator ani; cardinal ligaments; perineal body",
+                                          "Pubocervical fascia; uterosacral ligaments; urogenital diaphragm",
+                                          "Round ligament; broad ligament; perineal body"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "Level 1 is the cardinal-uterosacral complex (apical), level 2 the midvaginal pubocervical and rectovaginal fascia, level 3 the urogenital diaphragm and perineal body. Reversing 1 and 2 (option D) misplaces the apical support."
+                      },
+                      {
+                          "id":  "ogp1-34-q03",
+                          "c":  34,
+                          "stem":  "During a prolapse examination in Sims\u0027 position, the anterior wall is exposed with a Sims\u0027 speculum and the posterior wall is then exposed as the speculum is drawn back. What is this position chiefly used to diagnose?",
+                          "options":  [
+                                          "Uterine procidentia",
+                                          "Ovarian masses",
+                                          "Anal sphincter tone",
+                                          "Vault granulation",
+                                          "Cystocele and rectocele"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Sims\u0027 position demonstrates vaginal wall prolapse such as cystocele and rectocele. Uterine prolapse is best shown in the dorsal position, and mild cases may only show on standing."
+                      },
+                      {
+                          "id":  "ogp1-34-q04",
+                          "c":  34,
+                          "stem":  "On examination, the leading edge of prolapse lies 1 cm or less proximal or distal to the hymen. Which POP-Q stage is this?",
+                          "options":  [
+                                          "Stage I",
+                                          "Stage II",
+                                          "Stage III",
+                                          "Stage IV",
+                                          "Stage 0"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "POP-Q stage II is 1 cm or less proximal or distal to the plane of the hymen. Stage I is more than 1 cm above the hymen; stage III is more than 1 cm below it."
+                      },
+                      {
+                          "id":  "ogp1-34-q05",
+                          "c":  34,
+                          "stem":  "A 72-year-old frail woman with ischaemic heart disease has stage IV prolapse and has not been sexually active for 15 years. She does not want a pessary. Which operation is most suitable?",
+                          "options":  [
+                                          "Abdominal sacrocolpopexy with mesh",
+                                          "Anterior and posterior colporrhaphy",
+                                          "Vaginal hysterectomy with McCall culdoplasty",
+                                          "Colpocleisis",
+                                          "Observation only"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Colpocleisis (LeFort or total) is short, low-morbidity, with a cure rate of 95-100% and is ideal for frail non-sexually active women. Sacrocolpopexy is a longer abdominal operation unsuited to her comorbidity; it also preserves coital function she does not need."
+                      },
+                      {
+                          "id":  "ogp1-34-q06",
+                          "c":  34,
+                          "stem":  "A 34-year-old woman with a symptomatic stage 2 cystocele wishes to have two more children. What is the most appropriate management?",
+                          "options":  [
+                                          "Conservative measures such as pelvic floor training or pessary, deferring surgery",
+                                          "Total colpocleisis",
+                                          "Vaginal hysterectomy now",
+                                          "Sacrocolpopexy with mesh now",
+                                          "Posterior colporrhaphy now"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "Desire for future pregnancy is a contraindication to surgery because prolapse may recur postpartum; conservative care is used and surgery deferred. Colpocleisis and hysterectomy would end fertility or intercourse."
+                      },
+                      {
+                          "id":  "ogp1-34-q07",
+                          "c":  34,
+                          "stem":  "Which statement about pelvic floor muscle (Kegel) training in prolapse is correct?",
+                          "options":  [
+                                          "It reverses established stage III prolapse",
+                                          "It is contraindicated in prolapse",
+                                          "It replaces the need for pessaries in all women",
+                                          "It cures procidentia in the elderly",
+                                          "It can improve urinary incontinence and slightly improve symptoms of mild prolapse but does not reverse prolapse"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Kegel exercises help stress, urge and mixed incontinence and may slightly improve mild prolapse symptoms; they do not reverse or treat POP itself. Claiming reversal (option A) overstates the evidence."
+                      },
+                      {
+                          "id":  "ogp1-34-q08",
+                          "c":  34,
+                          "stem":  "Which of the following is the most commonly associated risk factor for pelvic organ prolapse?",
+                          "options":  [
+                                          "Chronic cough",
+                                          "Hysterectomy",
+                                          "Obesity",
+                                          "Pregnancy and vaginal delivery",
+                                          "Constipation"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Pregnancy is the most commonly associated risk factor: during the second stage of labour the levator ani is stretched more than 200% beyond the threshold for stretch injury. Chronic cough, obesity and constipation add risk by raising intra-abdominal pressure but are less commonly associated."
+                      },
+                      {
+                          "id":  "ogp1-34-q09",
+                          "c":  34,
+                          "stem":  "A 58-year-old woman with a ring pessary has not attended follow-up for several years. She now presents with a foul vaginal discharge and bleeding. Which complication should be suspected?",
+                          "options":  [
+                                          "Vault prolapse",
+                                          "Erosion of the pessary into the vagina, bladder or rectum",
+                                          "Uterine rupture",
+                                          "Enterocele",
+                                          "Rectal prolapse"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Neglected pessaries can cause vaginal ulceration and serious erosion into the bladder or rectum, which is why patients unlikely to comply with follow-up should not be given one. Prolapse types listed would not explain discharge after pessary neglect."
+                      },
+                      {
+                          "id":  "ogp1-34-q10",
+                          "c":  34,
+                          "stem":  "A multiparous woman has a posterior vaginal wall bulge with straining to defecate and splinting. She is offered a posterior colporrhaphy. Which complication should she be warned about?",
+                          "options":  [
+                                          "Vesicovaginal fistula",
+                                          "Urinary retention in all cases",
+                                          "Dyspareunia",
+                                          "Uterine prolapse in all cases",
+                                          "Cure rate of only 40-60%"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Posterior colporrhaphy (Francis and Jeffcoate) plicates the levator ani and is highly effective but has unacceptably high rates of dyspareunia. The 40-60% figure refers to anterior colporrhaphy in randomised trials."
+                      },
+                      {
+                          "id":  "ogp1-35-q01",
+                          "c":  35,
+                          "stem":  "A 29-year-old primipara delivered by caesarean section 2 days ago after a stillbirth was not seen. On day 2 she is talkative, excited, overactive and sleeping poorly, with no delusions. What is the most likely diagnosis?",
+                          "options":  [
+                                          "Postpartum psychosis",
+                                          "Postnatal blues",
+                                          "The \u0027pinks\u0027",
+                                          "Postpartum depression",
+                                          "Hyperthyroid storm"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Elevated mood, excitement, overactivity and insomnia within 24-48 hours of delivery are the \u0027pinks\u0027. Postpartum psychosis has delusions, hallucinations and confusion and is a more severe picture, so it is the tempting distractor but does not fit mild mood elevation with no psychotic features."
+                      },
+                      {
+                          "id":  "ogp1-35-q02",
+                          "c":  35,
+                          "stem":  "A 24-year-old primipara on day 5 postpartum is tearful, anxious and emotionally labile, with fatigue and insomnia, but is bonding with her baby and has no suicidal thoughts. The best management is:",
+                          "options":  [
+                                          "Reassurance and observation",
+                                          "Amitriptyline",
+                                          "Admission to the psychiatric ward",
+                                          "Electroconvulsive therapy",
+                                          "Haloperidol"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "These are the postnatal blues (30-80% of women, first 2 weeks), which are self-limiting and need no drug treatment. Antidepressants are reserved for postpartum depression, which appears later (about 6 weeks) and is more persistent."
+                      },
+                      {
+                          "id":  "ogp1-35-q03",
+                          "c":  35,
+                          "stem":  "A 31-year-old woman 6 weeks postpartum has persistent low mood that is worst in the morning, poor appetite, poor concentration, indecisiveness and frequent crying. She has no delusions. Which risk factor in her history is MOST relevant to the lecturer\u0027s list?",
+                          "options":  [
+                                          "Multiparity",
+                                          "Breastfeeding",
+                                          "Spontaneous vaginal delivery",
+                                          "Higher social class",
+                                          "Depression during the pregnancy"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Depression during pregnancy, past psychiatric illness, caesarean section, neonatal loss, isolation and severe blues are listed risk factors for postpartum depression. Breastfeeding and multiparity are not listed; primiparity, not multiparity, is associated with the blues and psychosis."
+                      },
+                      {
+                          "id":  "ogp1-35-q04",
+                          "c":  35,
+                          "stem":  "A 27-year-old primipara, unmarried, is brought 8 days after delivery. She is restless, confused, suspicious, believes the baby is possessed, and has refused food. What is the FIRST priority in her management?",
+                          "options":  [
+                                          "Start fluoxetine",
+                                          "Physical restraint",
+                                          "Assess the risk of suicide and infanticide",
+                                          "Discharge with reassurance",
+                                          "Counsel on breastfeeding"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "In every case of postpartum psychosis the first step is assessing risk of suicide and infanticide, followed by admission, exclusion of organic causes and psychiatric referral. Physical restraint is specifically to be avoided; sedatives are used only if severely agitated."
+                      },
+                      {
+                          "id":  "ogp1-35-q05",
+                          "c":  35,
+                          "stem":  "Regarding depression in pregnancy, which statement is correct?",
+                          "options":  [
+                                          "Pregnancy itself markedly raises psychiatric risk in women without prior illness",
+                                          "About 50% develop major depression",
+                                          "Mild-moderate cases need ECT",
+                                          "About 10% develop major depression and a further 16% a self-limiting depressive illness",
+                                          "Anhedonia is not a feature"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "The lecturer\u0027s figures are 10% major depressive condition and 16% self-limiting illness. Without past psychiatric history there is no added risk; mild-moderate cases need supportive care, whereas ECT is for severe depression. Anhedonia is a core feature."
+                      },
+                      {
+                          "id":  "ogp1-35-q06",
+                          "c":  35,
+                          "stem":  "A 26-year-old at 9 weeks is brought with persistent frequent vomiting, weight loss, dry mucosae and ketonuria. Electrolytes would most likely show:",
+                          "options":  [
+                                          "Hypokalaemia with metabolic alkalosis",
+                                          "Hyperkalaemia with acidosis",
+                                          "Hypernatraemia with acidosis only",
+                                          "Hypercalcaemia",
+                                          "Normal electrolytes"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "Hyperemesis gravidarum causes ketosis, dehydration and hypokalaemia, and loss of HCl through vomiting produces alkalosis (starvation also contributes acidosis). Hyperkalaemia is the opposite of what is expected; treatment is IV fluids, electrolyte correction and antiemetics."
+                      },
+                      {
+                          "id":  "ogp1-35-q07",
+                          "c":  35,
+                          "stem":  "Which combination correctly gives the puerperal disorder and its prevalence or incidence?",
+                          "options":  [
+                                          "Blues 1-2 per 1000",
+                                          "Postpartum depression 30-80%",
+                                          "Psychosis 10-20%",
+                                          "Pinks 10-20%",
+                                          "Postpartum depression 10-20%"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Postpartum depression occurs in 10-20% of women. Blues affect 30-80%, and psychosis 1-2 per 1000. Mixing blues with depression prevalence is the commonest error."
+                      },
+                      {
+                          "id":  "ogp1-35-q08",
+                          "c":  35,
+                          "stem":  "A woman with the postnatal blues should be assessed further if she has:",
+                          "options":  [
+                                          "Crying spells",
+                                          "Thoughts of self-harm",
+                                          "Fatigue",
+                                          "Mild anxiety",
+                                          "Insomnia"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Thoughts of self-harm or suicide, panic attacks, low mood over 2 weeks, guilt or hopelessness and mood changes that disrupt functioning are not part of normal blues. Crying, insomnia, fatigue and mild anxiety are expected blues features."
+                      },
+                      {
+                          "id":  "ogp1-35-q09",
+                          "c":  35,
+                          "stem":  "A 33-year-old woman with 3 years of primary infertility is anxious, withdrawn and feels worthless after a failed treatment cycle. The most appropriate care is:",
+                          "options":  [
+                                          "Immediate hysterectomy",
+                                          "Admission for ECT",
+                                          "Haloperidol",
+                                          "Professional counselling, psychotherapy and support networks",
+                                          "No intervention, since it is normal"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Infertility stress syndrome with anxiety and depression is managed with counselling, psychotherapy, support networks and linking with others with infertility. ECT is for severe depression and haloperidol for psychosis; neither fits."
+                      },
+                      {
+                          "id":  "ogp1-35-q10",
+                          "c":  35,
+                          "stem":  "A 48-year-old woman after radical hysterectomy and chemotherapy for ovarian cancer is afraid the disease will return and is distressed about her altered body. Which description fits?",
+                          "options":  [
+                                          "Postpartum psychosis",
+                                          "Cancer-related anxiety, body image concerns and fear of recurrence",
+                                          "Tocophobia",
+                                          "Hyperemesis",
+                                          "Puerperal blues"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "The lecturer lists cancer-related anxiety and depression, body image issues from surgery or chemotherapy, and fear of recurrence. Tocophobia is fear of childbirth, and the puerperal disorders relate to delivery."
+                      },
+                      {
+                          "id":  "ogp1-36-q01",
+                          "c":  36,
+                          "stem":  "A 26-year-old woman at about 8 weeks by dates presents to the UNTH antenatal clinic with spotting. Transvaginal scan shows an intrauterine gestational sac with mean diameter 28 mm and no visible embryo or yolk sac. What is the diagnosis?",
+                          "options":  [
+                                          "Normal early intrauterine pregnancy",
+                                          "Missed miscarriage",
+                                          "Anembryonic pregnancy",
+                                          "Ectopic pregnancy",
+                                          "Complete miscarriage"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "On the lecturer\u0027s criteria a gestational sac of 25 mm or more with no embryo is an anembryonic pregnancy. Missed miscarriage (a tempting distractor) is the label used when an embryo with CRL of 7 mm or more shows no cardiac activity; here there is no embryo at all."
+                      },
+                      {
+                          "id":  "ogp1-36-q02",
+                          "c":  36,
+                          "stem":  "A 30-year-old woman has vaginal bleeding. Transvaginal ultrasound shows a fetal pole with crown-rump length of 9 mm and no cardiac activity. The diagnosis is:",
+                          "options":  [
+                                          "Missed miscarriage",
+                                          "Normal pregnancy at 6 weeks, repeat in a day",
+                                          "Anembryonic pregnancy",
+                                          "Threatened miscarriage with viable fetus",
+                                          "Molar pregnancy"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "CRL of 7 mm or more without cardiac activity indicates a missed miscarriage (embryonic demise). Anembryonic pregnancy is tempting but requires an empty sac of 25 mm or more with no embryo; here an embryo is present."
+                      },
+                      {
+                          "id":  "ogp1-36-q03",
+                          "c":  36,
+                          "stem":  "A 28-year-old woman presents with lower abdominal pain, one missed period and a positive pregnancy test. Transvaginal scan shows an empty uterus, a left adnexal mass with a vascular rim on colour Doppler, and free fluid in the pouch of Douglas. The vascular rim is described as the:",
+                          "options":  [
+                                          "String of pearls sign",
+                                          "Whirlpool sign",
+                                          "Double decidual sign",
+                                          "Brain-sparing effect",
+                                          "Ring of fire"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Increased vascularity around an ectopic gestation produces the \u0027ring of fire\u0027 on Doppler. The string of pearls describes peripheral follicles in polycystic ovaries; brain-sparing refers to MCA Doppler in fetal hypoxia."
+                      },
+                      {
+                          "id":  "ogp1-36-q04",
+                          "c":  36,
+                          "stem":  "A student is setting up a scanner for a very early pregnancy and wants the best image detail of the uterus and adnexa. Which choice is most appropriate?",
+                          "options":  [
+                                          "Curvilinear probe at 2-5 MHz, because lower frequency penetrates better",
+                                          "Vaginal probe at 5-10 MHz, because higher frequency gives better resolution",
+                                          "Curvilinear probe at 5-10 MHz",
+                                          "Vaginal probe at 2-5 MHz",
+                                          "Continuous-wave Doppler probe at 2 MHz"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "The vaginal probe is high frequency (5-10 MHz) with shallow penetration and higher resolution, ideal for early pregnancy and gynaecology. The 2-5 MHz curvilinear probe penetrates deeper but has lower resolution, which is why it is the tempting but less suitable choice here."
+                      },
+                      {
+                          "id":  "ogp1-36-q05",
+                          "c":  36,
+                          "stem":  "During a scan the sonographer notices that the deep structures look darker than the superficial ones. Which control is adjusted to even out brightness at different depths?",
+                          "options":  [
+                                          "Gain",
+                                          "Depth",
+                                          "Focus",
+                                          "Time gain compensation (TGC)",
+                                          "Frequency selection only"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "TGC compensates for attenuation of sound with increasing depth, giving uniform brightness. Overall gain changes brightness of the whole image, which would make the superficial tissues too bright, so it is not the best answer."
+                      },
+                      {
+                          "id":  "ogp1-36-q06",
+                          "c":  36,
+                          "stem":  "A 32-year-old primigravida at 20 weeks has her routine detailed morphology scan. Which statement is correct?",
+                          "options":  [
+                                          "The anomaly scan is normally done at 18-22 weeks",
+                                          "Crown-rump length is the best parameter for dating at this stage",
+                                          "Biometry at this stage uses only CRL",
+                                          "The scan should be delayed to 32 weeks",
+                                          "Anomaly scanning requires CT instead of ultrasound"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "The fetal anomaly scan is done at 18-22 weeks. CRL is the best dating measure in the first trimester only; in the second and third trimesters BPD, HC, AC and FL are used."
+                      },
+                      {
+                          "id":  "ogp1-36-q07",
+                          "c":  36,
+                          "stem":  "A 34-year-old woman at 33 weeks with a small-for-dates fetus has umbilical artery Doppler showing absent end-diastolic flow. The most appropriate interpretation is:",
+                          "options":  [
+                                          "Normal placental resistance",
+                                          "Fetal anaemia",
+                                          "Severe placental insufficiency and fetal compromise needing urgent senior review and consideration of delivery",
+                                          "Polyhydramnios",
+                                          "A normal finding that needs reassurance only"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Absent or reversed end-diastolic flow in the umbilical artery indicates severe placental insufficiency and is an ominous sign. Fetal anaemia (a distractor) is assessed with MCA Doppler, not this finding."
+                      },
+                      {
+                          "id":  "ogp1-36-q08",
+                          "c":  36,
+                          "stem":  "A 54-year-old woman, 4 years postmenopausal, has a pelvic ultrasound for postmenopausal bleeding. Endometrial thickness is 7 mm. What is the next step?",
+                          "options":  [
+                                          "Reassure, as the finding is normal",
+                                          "Repeat scan in 1 year",
+                                          "Start hormone therapy",
+                                          "Investigate with endometrial sampling or hysteroscopy",
+                                          "Discharge"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Postmenopausal endometrial thickness above 4 mm warrants investigation to exclude hyperplasia or endometrial cancer. Reassurance would apply only to a thin endometrium."
+                      },
+                      {
+                          "id":  "ogp1-36-q09",
+                          "c":  36,
+                          "stem":  "A 24-year-old woman with oligomenorrhoea and hirsutism has a transvaginal scan. Which finding supports polycystic ovary syndrome on the lecturer\u0027s criteria?",
+                          "options":  [
+                                          "A single anechoic thin-walled 4 cm cyst",
+                                          "Hypoechoic mass distorting the uterine contour",
+                                          "Solid ovarian mass with papillary projections and ascites",
+                                          "Empty uterus with adnexal mass",
+                                          "Twelve or more follicles arranged peripherally (\u0027string of pearls\u0027) or ovarian volume above 10 ml"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "The slide criteria are 12 or more follicles or volume above 10 ml, with peripheral arrangement. A single simple cyst does not satisfy the criteria, and a hypoechoic mass distorting the uterine contour describes a fibroid."
+                      },
+                      {
+                          "id":  "ogp1-36-q10",
+                          "c":  36,
+                          "stem":  "A pregnant woman asks whether repeated scans will harm her baby. The best counselling is:",
+                          "options":  [
+                                          "Ultrasound uses ionizing radiation so scans are limited to two",
+                                          "Ultrasound is generally safe as it has no ionizing radiation, but should follow ALARA, and Doppler should be avoided in early pregnancy unless indicated",
+                                          "Ultrasound causes fetal malformations in the first trimester",
+                                          "Thermal and mechanical effects do not exist",
+                                          "Doppler is safest in early pregnancy"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Ultrasound uses sound waves, not ionizing radiation; the potential risks are thermal and mechanical, so exposure is kept As Low As Reasonably Achievable and unnecessary Doppler is avoided in early pregnancy. The claim of malformations is not supported."
+                      },
+                      {
+                          "id":  "ogp1-37-q01",
+                          "c":  37,
+                          "stem":  "A 24-year-old newlywed presents with 2 days of dysuria, frequency, urgency and suprapubic discomfort. She is afebrile and not pregnant, with no vaginal discharge. Which organism is the most likely cause?",
+                          "options":  [
+                                          "Staphylococcus aureus",
+                                          "Escherichia coli",
+                                          "Proteus mirabilis",
+                                          "Candida albicans",
+                                          "Pseudomonas aeruginosa"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "E. coli causes about 80% of acute uncomplicated UTIs. Proteus and Pseudomonas are more typical of complicated infections, and S. saprophyticus is the second most common cause in young women, not the first."
+                      },
+                      {
+                          "id":  "ogp1-37-q02",
+                          "c":  37,
+                          "stem":  "A 27-year-old woman using a diaphragm with spermicide has had her second cystitis in 4 months. Which mechanism best explains the increased risk?",
+                          "options":  [
+                                          "Spermicide is directly cytotoxic to the bladder wall",
+                                          "The diaphragm introduces Candida into the bladder",
+                                          "Spermicide raises urine pH",
+                                          "Spermicide kills H2O2-producing lactobacilli but not E. coli, allowing E. coli overgrowth",
+                                          "Spermicide suppresses systemic immunity"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Spermicide selectively kills protective Lactobacillus and spares E. coli, so E. coli overgrows in the vagina; the diaphragm may also compress the urethra. Raised urine pH and systemic immunosuppression are not the mechanism."
+                      },
+                      {
+                          "id":  "ogp1-37-q03",
+                          "c":  37,
+                          "stem":  "A 28-year-old nulliparous woman with an uncomplicated lower UTI and no sulfa allergy is to be given a short course. Which regimen is best supported by the lecture?",
+                          "options":  [
+                                          "3-day trimethoprim-sulfamethoxazole",
+                                          "Single-dose amoxicillin",
+                                          "3-day amoxicillin",
+                                          "14-day nitrofurantoin",
+                                          "3-day nitrofurantoin"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "A 3-day course of TMP-SMX is more effective and cheaper than 3-day nitrofurantoin, amoxicillin or cefadroxil. Single-dose therapy gives about 60% cure with more recurrences, and 3-day amoxicillin or nitrofurantoin showed high recurrence and failure."
+                      },
+                      {
+                          "id":  "ogp1-37-q04",
+                          "c":  37,
+                          "stem":  "A 26-year-old primigravida at 10 weeks has no urinary symptoms, but routine culture grows more than 100,000 organisms/mL in two consecutive specimens. What is the most appropriate management?",
+                          "options":  [
+                                          "Observe and repeat the culture at term",
+                                          "Reassure, as treatment is only for symptoms",
+                                          "Perform renal ultrasound only",
+                                          "Delay therapy until the second trimester",
+                                          "Treat with an appropriate antibiotic, then confirm cure with a repeat culture"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Asymptomatic bacteriuria in pregnancy must be treated because untreated, 30-40% progress to pyelonephritis; treatment prevents 70-80% of pyelonephritis. Waiting for symptoms is the tempting error, but ABU is the main driver of pyelonephritis."
+                      },
+                      {
+                          "id":  "ogp1-37-q05",
+                          "c":  37,
+                          "stem":  "A 38-week primigravida with a culture-proven UTI is admitted in early labour. Which drug should be avoided because of neonatal haemolytic anaemia?",
+                          "options":  [
+                                          "Cephalexin",
+                                          "Ceftriaxone",
+                                          "Nitrofurantoin",
+                                          "Amoxicillin",
+                                          "Fosfomycin"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Nitrofurantoin is contraindicated at term, in labour and delivery or when labour is imminent because of the risk of haemolytic anaemia in the neonate (also in G6PD deficiency). Cephalexin is a good empiric choice in pregnancy."
+                      },
+                      {
+                          "id":  "ogp1-37-q06",
+                          "c":  37,
+                          "stem":  "A 30-year-old woman at 30 weeks has fever, rigors, flank pain and a positive urine culture. In addition to maternal risks such as ARDS and shock, which fetal risk is most important?",
+                          "options":  [
+                                          "Neural tube defect",
+                                          "Placenta praevia",
+                                          "Post-term pregnancy",
+                                          "Fetal macrosomia",
+                                          "Preterm delivery"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Acute pyelonephritis in the late second and third trimesters carries a 20-50% risk of preterm delivery. Neural tube defects relate to early pregnancy and drug exposure, not pyelonephritis in the third trimester."
+                      },
+                      {
+                          "id":  "ogp1-37-q07",
+                          "c":  37,
+                          "stem":  "A pregnant woman has been treated for pyelonephritis. Which approach after treatment is most appropriate?",
+                          "options":  [
+                                          "Proof-of-cure culture, monthly cultures, and suppressive therapy for the rest of pregnancy where indicated",
+                                          "No follow-up",
+                                          "Repeat culture only at 6 weeks postpartum",
+                                          "Prophylactic caesarean section",
+                                          "Routine ureteric stenting"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "Proof-of-cure cultures are needed, women with bacteriuria are cultured monthly, and those with pyelonephritis or more than one UTI may need suppressive therapy (TMP-SMX before 34 weeks or nitrofurantoin). Pyelonephritis alone does not indicate caesarean section."
+                      },
+                      {
+                          "id":  "ogp1-37-q08",
+                          "c":  37,
+                          "stem":  "Which of the following is a recognised physiological reason for increased UTI risk in pregnancy?",
+                          "options":  [
+                                          "Increased bladder tone",
+                                          "Increased ureteral peristalsis",
+                                          "Compression of the right ureter by the enlarging uterus with ureteral dilatation",
+                                          "Reduced urine glucose",
+                                          "Increased urine osmolality"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Progesterone reduces bladder tone and ureteral peristalsis, ureters dilate, and the uterus compresses the ureters, especially the right. Urine osmolality falls and glycosuria occurs, the opposite of options D and E."
+                      },
+                      {
+                          "id":  "ogp1-37-q09",
+                          "c":  37,
+                          "stem":  "A 55-year-old diabetic woman with prolapse and incomplete bladder emptying has her fourth culture-proven UTI in 10 months. Which statement is correct?",
+                          "options":  [
+                                          "It is acute uncomplicated cystitis",
+                                          "It is asymptomatic bacteriuria",
+                                          "It requires no culture",
+                                          "It is recurrent UTI, in a woman likely to have complicated UTI",
+                                          "A single-dose antibiotic is the treatment of choice"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Three or more infections in 1 year define recurrent UTI. Diabetes, prolapse and voiding dysfunction make it complicated, so culture-directed therapy and consideration of prophylaxis (low-dose antibiotics for 6 months) apply. Single-dose treatment has lower cure rates."
+                      },
+                      {
+                          "id":  "ogp1-37-q10",
+                          "c":  37,
+                          "stem":  "Which of the following best describes the diagnostic value of pyuria?",
+                          "options":  [
+                                          "It is highly specific for UTI",
+                                          "Its negative predictive value is nearly 90%, though specificity is low",
+                                          "It excludes the need for culture in all pregnant women",
+                                          "It proves infection without symptoms",
+                                          "It is only present in pyelonephritis"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Pyuria indicates inflammation, which may or may not be infection; it has low specificity and positive predictive value but a negative predictive value near 90%. Option A is the tempting error. Culture is still required in pregnancy and for complicated UTI."
+                      },
+                      {
                           "id":  "ogp1-28-q01",
                           "c":  28,
                           "stem":  "A 44-year-old nulliparous Igbo woman presents with heavy prolonged periods, pelvic pressure and a firm irregular pelvic mass. Which of the following lowers her risk of the likely diagnosis?",
@@ -3810,144 +4930,144 @@
                           "explanation":  "Growth after menopause, when fibroids should shrink, is an indication for surgery and raises suspicion of leiomyosarcoma. Red degeneration is a feature of pregnancy and is painful rather than a simple growth."
                       },
                       {
-                          "id":  "ogp1-30-q01",
-                          "c":  30,
-                          "stem":  "A 30-year-old woman and her husband have been having regular unprotected intercourse for 14 months without conception. What is the proportion of normal fertile couples who would have conceived by one year?",
+                          "id":  "ogp1-28-q11",
+                          "c":  28,
+                          "stem":  "A 40-year-old woman presents with severe menorrhagia and a 3-year history of infertility. Which type of fibroid is most likely responsible?",
                           "options":  [
-                                          "50%",
-                                          "60%",
-                                          "75%",
-                                          "90%",
-                                          "99%"
-                                      ],
-                          "answer":  3,
-                          "explanation":  "About 90% of normal fertile couples conceive within 1 year (75% by 6 months, 95% by 2 years), which is why infertility is defined after 12 months. 75% is the 6-month figure."
-                      },
-                      {
-                          "id":  "ogp1-30-q02",
-                          "c":  30,
-                          "stem":  "A 28-year-old woman delivered a baby 4 years ago and has been unable to conceive for 2 years. She is best described as having:",
-                          "options":  [
-                                          "Primary infertility",
-                                          "Secondary infertility",
-                                          "Recurrent miscarriage",
-                                          "Reduced fecundity only in the male",
-                                          "Unexplained infertility by definition"
+                                          "Subserosal",
+                                          "Submucosal",
+                                          "Pedunculated subserosal",
+                                          "Cervical",
+                                          "Broad ligament"
                                       ],
                           "answer":  1,
-                          "explanation":  "Secondary infertility is failure to conceive after a previous pregnancy. Primary means never pregnant. Unexplained infertility needs a negative full work-up."
+                          "explanation":  "Submucosal fibroids lie beneath the endometrium, distort the cavity and cause the heaviest bleeding, infertility and miscarriage. Subserosal fibroids are often silent or cause only pressure symptoms."
                       },
                       {
-                          "id":  "ogp1-30-q03",
-                          "c":  30,
-                          "stem":  "A couple presents with 1 year of infertility. Which is NOT one of the three basic infertility investigations?",
+                          "id":  "ogp1-28-q12",
+                          "c":  28,
+                          "stem":  "Which of the following statements about uterine fibroids is correct?",
                           "options":  [
-                                          "Chest X-ray",
-                                          "Semen analysis",
-                                          "Test of tubal patency",
-                                          "Mid-luteal progesterone",
-                                          "Any of these is basic"
-                                      ],
-                          "answer":  0,
-                          "explanation":  "The basic three are semen analysis, tubal patency and mid-luteal progesterone, which find the cause in most couples. Chest X-ray has no role in the routine work-up."
-                      },
-                      {
-                          "id":  "ogp1-30-q04",
-                          "c":  30,
-                          "stem":  "A 37-year-old woman has tried to conceive for 8 months. When should evaluation have started?",
-                          "options":  [
-                                          "After 24 months",
-                                          "After 18 months",
-                                          "After 12 months",
-                                          "Only if she has amenorrhoea",
-                                          "After 6 months"
-                                      ],
-                          "answer":  4,
-                          "explanation":  "In women over 35 evaluation is begun at 6 months; the 12-month rule applies to women under 35. Waiting is unwise as age is the single most important predictor of fertility."
-                      },
-                      {
-                          "id":  "ogp1-30-q05",
-                          "c":  30,
-                          "stem":  "A 26-year-old man has azoospermia, normal-sized testes and normal serum FSH. What is the most likely diagnosis?",
-                          "options":  [
-                                          "Testicular failure",
-                                          "Kallmann\u0027s syndrome",
-                                          "Obstructive azoospermia",
-                                          "Pituitary tumour",
-                                          "Klinefelter\u0027s syndrome"
-                                      ],
-                          "answer":  2,
-                          "explanation":  "Normal testes and normal FSH point to obstruction (post-testicular). Testicular failure and Klinefelter\u0027s give high FSH and LH with small testes, and pre-testicular causes give low FSH and LH."
-                      },
-                      {
-                          "id":  "ogp1-30-q06",
-                          "c":  30,
-                          "stem":  "A 29-year-old woman with oligomenorrhoea and infertility has normal FSH, raised LH and raised estradiol on hormone assay. What is the most likely cause?",
-                          "options":  [
-                                          "Premature ovarian failure",
-                                          "Polycystic ovary syndrome",
-                                          "Hypothalamic amenorrhoea",
-                                          "Turner syndrome",
-                                          "Panhypopituitarism"
-                                      ],
-                          "answer":  1,
-                          "explanation":  "Normal FSH with normal or high LH and estrogen is the normogonadotrophic pattern of PCOS, the main ovulatory cause. Ovarian failure shows high FSH and LH with low estrogen; hypothalamic causes show low FSH, LH and estrogen."
-                      },
-                      {
-                          "id":  "ogp1-30-q07",
-                          "c":  30,
-                          "stem":  "A woman with a history of PID presents with primary infertility. Which is the most appropriate test of tubal patency?",
-                          "options":  [
-                                          "Mid-luteal progesterone",
-                                          "Post-coital test",
-                                          "Semen analysis",
-                                          "Serum AMH",
-                                          "HSG or laparoscopy and dye test"
-                                      ],
-                          "answer":  4,
-                          "explanation":  "HSG or laparoscopy with dye test assesses tubal patency. Mid-luteal progesterone tests ovulation, PCT tests cervical mucus-sperm interaction and AMH tests ovarian reserve."
-                      },
-                      {
-                          "id":  "ogp1-30-q08",
-                          "c":  30,
-                          "stem":  "According to the WHO 2021 reference values, which of the following is correct for a normal semen sample?",
-                          "options":  [
-                                          "Sperm concentration 16 million/ml and volume 1.4 ml or more",
-                                          "Sperm concentration 5 million/ml",
-                                          "Volume 0.5 ml",
-                                          "Progressive motility 10%",
-                                          "Liquefaction time 2 hours"
-                                      ],
-                          "answer":  0,
-                          "explanation":  "WHO 2021 gives concentration 16 million/ml, volume 1.4 ml or more, total motility 42%, progressive motility 30%, morphology 4% and liquefaction within 30 minutes. The other values are subnormal."
-                      },
-                      {
-                          "id":  "ogp1-30-q09",
-                          "c":  30,
-                          "stem":  "A 33-year-old woman has galactorrhoea, amenorrhoea and infertility, with a raised serum prolactin. What is the appropriate treatment?",
-                          "options":  [
-                                          "Clomiphene citrate alone",
-                                          "Tubal surgery",
-                                          "Dopamine agonist",
-                                          "Serial cervical dilatation",
-                                          "IVF as first-line"
-                                      ],
-                          "answer":  2,
-                          "explanation":  "Hyperprolactinaemia is treated with a dopamine agonist (cabergoline or bromocriptine), which restores ovulation. Tubal surgery and cervical dilatation treat other factors."
-                      },
-                      {
-                          "id":  "ogp1-30-q10",
-                          "c":  30,
-                          "stem":  "A semen analysis shows no spermatozoa in the ejaculate, with a volume of 2.5 ml. This finding is called:",
-                          "options":  [
-                                          "Aspermia",
-                                          "Oligozoospermia",
-                                          "Asthenozoospermia",
-                                          "Azoospermia",
-                                          "Teratozoospermia"
+                                          "Malignant change occurs in 10 to 15%",
+                                          "They are most common in postmenopausal women",
+                                          "They are independent of hormones",
+                                          "They are dependent on estrogen and progesterone",
+                                          "Leiomyosarcoma is common in young women"
                                       ],
                           "answer":  3,
-                          "explanation":  "Azoospermia is absence of spermatozoa in semen. Aspermia is absence of semen (no ejaculate), which is the tempting distractor; oligozoospermia is low count, asthenozoospermia low motility and teratozoospermia abnormal morphology."
+                          "explanation":  "Fibroids are estrogen and progesterone dependent, growing in the reproductive years and shrinking after menopause. Malignant transformation is rare (under 0.5%), so the figure of 10 to 15% is wrong."
+                      },
+                      {
+                          "id":  "ogp1-28-q13",
+                          "c":  28,
+                          "stem":  "A 34-year-old woman has a firm, irregular, knobby, non-tender mid-line pelvic mass arising from the uterus equivalent to 16 weeks in size. Her urine pregnancy test is negative. What is the most likely diagnosis?",
+                          "options":  [
+                                          "Uterine fibroids",
+                                          "Adenomyosis",
+                                          "Ovarian cyst",
+                                          "Early pregnancy",
+                                          "Endometrial polyp"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "A knobby, irregularly enlarged, non-tender uterus is classic for fibroids. Adenomyosis gives a diffusely enlarged, tender uterus, and pregnancy gives smooth enlargement."
+                      },
+                      {
+                          "id":  "ogp1-28-q14",
+                          "c":  28,
+                          "stem":  "A 42-year-old woman with fibroids has soaked a pad hourly with clots for 3 months and has Hb of 8.5 g/dL. Which investigation is most appropriate to exclude other pathology before attributing her bleeding to fibroids?",
+                          "options":  [
+                                          "CA-125",
+                                          "Hysterosalpingography",
+                                          "Laparoscopy",
+                                          "Serum prolactin",
+                                          "Endometrial biopsy"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Abnormal uterine bleeding at age 40 or above requires endometrial sampling to exclude hyperplasia or carcinoma. CA-125 is not a screening test for bleeding, and HSG gives no histology."
+                      },
+                      {
+                          "id":  "ogp1-28-q15",
+                          "c":  28,
+                          "stem":  "A 35-year-old woman who has constipation and tenesmus is found to have a large uterine mass. Which fibroid location best explains her symptoms?",
+                          "options":  [
+                                          "Submucosal",
+                                          "Intramural",
+                                          "Posterior subserosal",
+                                          "Anterior subserosal",
+                                          "Endometrial"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "A posterior subserosal fibroid presses on the rectum, producing constipation and tenesmus. An anterior subserosal fibroid presses on the bladder and causes urinary frequency or retention."
+                      },
+                      {
+                          "id":  "ogp1-28-q16",
+                          "c":  28,
+                          "stem":  "A 30-year-old woman at 20 weeks of gestation with known fibroids has acute, localised abdominal pain over the mass, low-grade fever and mild leukocytosis. What is the best management?",
+                          "options":  [
+                                          "Emergency myomectomy",
+                                          "Hysterectomy",
+                                          "Urgent caesarean section",
+                                          "Conservative: analgesia, hydration and observation",
+                                          "Start GnRH agonist"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "This is red degeneration (ischaemic necrosis of a fibroid in pregnancy), which resolves with supportive care. Surgery risks pregnancy loss and is avoided unless absolutely necessary; GnRH agonists are not used in pregnancy."
+                      },
+                      {
+                          "id":  "ogp1-28-q17",
+                          "c":  28,
+                          "stem":  "Which of the following is the best initial imaging investigation for fibroids?",
+                          "options":  [
+                                          "CT scan",
+                                          "Pelvic ultrasound",
+                                          "MRI",
+                                          "Hysterosalpingography",
+                                          "Plain abdominal X-ray"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Pelvic ultrasound (transabdominal and transvaginal) confirms the presence, location, size and number of fibroids. MRI is reserved for complex cases or planning before myomectomy."
+                      },
+                      {
+                          "id":  "ogp1-28-q18",
+                          "c":  28,
+                          "stem":  "A 28-year-old nulliparous woman with symptomatic submucosal fibroids wishes to conceive. What is the most appropriate treatment?",
+                          "options":  [
+                                          "Myomectomy",
+                                          "Hysterectomy",
+                                          "Uterine artery embolisation",
+                                          "Long-term GnRH agonist",
+                                          "COCP alone"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "Myomectomy removes the fibroids and preserves the uterus and fertility. Hysterectomy ends fertility, and UAE is not advised when pregnancy is desired because of higher pregnancy risks."
+                      },
+                      {
+                          "id":  "ogp1-28-q19",
+                          "c":  28,
+                          "stem":  "A 41-year-old woman with symptomatic fibroids has completed her family but wants to keep her uterus. Which option is most appropriate?",
+                          "options":  [
+                                          "Observation",
+                                          "Hysterectomy",
+                                          "Myomectomy",
+                                          "Tranexamic acid for life",
+                                          "Uterine artery embolisation"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "UAE preserves the uterus in women who do not desire pregnancy. Hysterectomy is the definitive cure but removes the uterus, which she wishes to keep; myomectomy is chosen when future fertility is desired."
+                      },
+                      {
+                          "id":  "ogp1-28-q20",
+                          "c":  28,
+                          "stem":  "A 52-year-old postmenopausal woman has a pelvic mass that has enlarged rapidly over 4 months. She has had stable fibroids for years. What is the main concern?",
+                          "options":  [
+                                          "Red degeneration",
+                                          "Torsion of a pedunculated fibroid",
+                                          "Normal hormonal effect of menopause",
+                                          "Adenomyosis",
+                                          "Leiomyosarcoma"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Fibroids normally shrink after menopause, so rapid growth suggests leiomyosarcoma and warrants hysterectomy with histology. Red degeneration occurs mainly in pregnancy, and torsion would cause acute pain rather than gradual enlargement."
                       }
                   ]
 }
