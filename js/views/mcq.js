@@ -3,7 +3,7 @@ import { getSubjects, getBook, scopeLabel, unitName, unitShort, loadMcqs, getMcq
 import { getState } from "../store.js";
 import { paintIcons } from "../icons.js";
 import { esc, scopeFrom, scopeQuery, shuffle } from "../ui.js";
-import { runMcq } from "../mcqRunner.js";
+import { runMcq, savedTest } from "../mcqRunner.js";
 
 const LENGTHS = [10, 20, 40, 0];      // 0 = all matching
 const TIMERS = [0, 10, 20, 30, 60];   // minutes
@@ -79,21 +79,30 @@ export function mcq(el, params) {
       if (applyChip(cfg, t)) return setup();
       if (t.id === "go") {
         const p = shuffle(pool());
-        stopRun = runMcq(el, {
-          questions: cfg.len ? p.slice(0, cfg.len) : p,
-          mode: cfg.mode, mins: cfg.mins,
-          label: scopeLabel(cfg.scope),
-          tabs: quizTabs("mcq", cfg.scope),
-          tagFor: (q) => `${esc(getBook(q.book).title)} · ${unitShort(q.book)} ${q.c}`,
-          onNew: setup,
-        });
+        begin({ questions: cfg.len ? p.slice(0, cfg.len) : p, mode: cfg.mode, mins: cfg.mins, label: scopeLabel(cfg.scope) });
       }
     };
   }
 
+  function begin(run) {
+    stopRun = runMcq(el, {
+      ...run,
+      key: "mcq", hash: "#/mcq", meta: { scope: cfg.scope },
+      tabs: quizTabs("mcq", cfg.scope),
+      tagFor: (q) => `${esc(getBook(q.book).title)} · ${unitShort(q.book)} ${q.c}`,
+      onNew: setup,
+    });
+  }
+
   el.innerHTML = `${quizTabs("mcq", cfg.scope)}<p class="loading">Loading questions…</p>`;
   loadMcqs()
-    .then(() => { if (alive) setup(); })
+    .then(() => {
+      if (!alive) return;
+      const saved = savedTest("mcq", getMcqs({}));
+      if (!saved) return setup();
+      cfg.scope = saved.meta.scope || {};
+      begin({ ...saved.meta, resume: saved });
+    })
     .catch(() => { if (alive) el.innerHTML = `${quizTabs("mcq", cfg.scope)}<p class="loading">The MCQ bank couldn't load. Check your connection and try again.</p>`; });
 
   return () => { alive = false; if (stopRun) stopRun(); };

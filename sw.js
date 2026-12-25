@@ -1,10 +1,10 @@
 // Offline support. Network first so updates show up straight away when online; cached copy when offline.
-const CACHE = "mbbs4-prep-v75";
+const CACHE = "mbbs4-prep-v76";
 const SHELL = [
   "./",
   "index.html",
   "css/styles.css",
-  "js/app.js", "js/config.js", "js/merge.js", "js/sync.js", "js/data.js", "js/store.js", "js/srs.js", "js/ui.js", "js/icons.js",
+  "js/app.js", "js/config.js", "js/merge.js", "js/sync.js", "js/session.js", "js/data.js", "js/store.js", "js/srs.js", "js/ui.js", "js/icons.js",
   "js/views/home.js", "js/views/study.js", "js/views/quiz.js", "js/views/search.js", "js/views/stats.js", "js/views/settings.js",
   "data/index.json", "data/obstetrics.json", "data/gynaecology.json", "data/paediatrics-1.json",
   "data/mcq/obs.json", "data/mcq/gyn.json", "data/mcq/paeds1.json", "js/views/mcq.js",

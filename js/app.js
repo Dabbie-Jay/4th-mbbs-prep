@@ -11,6 +11,7 @@ import { search } from "./views/search.js";
 import { stats } from "./views/stats.js";
 import { settings, applyTheme } from "./views/settings.js";
 import { startSync } from "./sync.js";
+import { resumeHash } from "./session.js";
 
 const ROUTES = [
   [/^\/$/, home, "home"],
@@ -57,6 +58,13 @@ function route() {
   lastPath = path;
 }
 
+// While a test is unfinished, its section's button in the navigation goes straight back to it.
+function pointNavAtTests() {
+  for (const [nav, home, prefixes] of [["quiz", "#/quiz", ["#/quiz", "#/mcq"]], ["past", "#/past", ["#/past/"]]]) {
+    document.querySelectorAll(`[data-nav="${nav}"]`).forEach((a) => a.setAttribute("href", resumeHash(prefixes) || home));
+  }
+}
+
 async function boot() {
   applyTheme(getState().settings.theme);
   paintIcons(document);
@@ -66,6 +74,8 @@ async function boot() {
     view.innerHTML = `<p class="loading">The cards couldn't load (${String(err.message || err)}). If you opened index.html straight from a folder, serve it over http instead — see README.md.</p>`;
     return;
   }
+  window.addEventListener("runs-changed", pointNavAtTests);
+  pointNavAtTests();
   window.addEventListener("hashchange", route);
   route();
   // Redraw overview screens when progress arrives from another device; never interrupt a quiz or study run.

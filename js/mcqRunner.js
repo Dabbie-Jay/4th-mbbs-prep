@@ -7,6 +7,7 @@
 import { getState, save, addQuiz, logEntry } from "./store.js";
 import { paintIcons } from "./icons.js";
 import { esc, shuffle, fmtDuration, isTyping, toast } from "./ui.js";
+import { loadRun, saveRun, clearRun, confirmQuit, onPageHide } from "./session.js";
 
 export const LETTERS = ["A", "B", "C", "D", "E", "F"];
 const isMtf = (q) => q.format === "mtf";
@@ -42,8 +43,18 @@ export function scoreQ(q, pick, negative) {
   return { got, max: q.statements.length, allRight, answered };
 }
 
+/** The unfinished test saved under key, with its questions looked up in bank; null if there isn't one. */
+export function savedTest(key, bank) {
+  const s = loadRun(key);
+  if (!s) return null;
+  const byId = new Map(bank.map((q) => [q.id ?? q.title, q]));
+  if (!s.ids.every((id) => byId.has(id))) { clearRun(key); return null; } // the bank has changed
+  return { ...s, questions: s.ids.map((id) => byId.get(id)) };
+}
+
 /**
  * opts: {
+ *   key + hash (where to keep an unfinished run), resume (a savedTest result), meta (extra things to keep),
  *   questions, mode: "practice" | "exam", mins (0 = untimed), negative (bool, true/false questions),
  *   label, tabs (html above results), tagFor(q), bookOf(q), onNew(), recordType
  * }
@@ -66,6 +77,31 @@ export function runMcq(el, opts) {
     stopTimer();
     if (run.deadline) tick = setInterval(updateClock, 1000);
     renderQ();
+  }
+
+  function restore(s) {
+    const blank = (x) => (x === null ? undefined : x); // JSON turns "no answer" into null
+    run = {
+      qs: s.questions.map((q, i) => ({ q, order: s.orders[i] || undefined })),
+      idx: s.idx,
+      picks: s.picks.map((p) => (Array.isArray(p) ? p.map(blank) : blank(p))),
+      checked: s.checked,
+      start: Date.now() - s.used,
+      deadline: opts.mins ? Date.now() + s.left : 0,
+      mode: opts.mode,
+    };
+    if (run.deadline) tick = setInterval(updateClock, 1000);
+    renderQ();
+  }
+
+  function persist() {
+    if (!run || !opts.key) return;
+    saveRun(opts.key, opts.hash, {
+      meta: { ...opts.meta, label, negative, mode: run.mode, mins: opts.mins },
+      ids: run.qs.map((x) => x.q.id), orders: run.qs.map((x) => x.order || null),
+      idx: run.idx, picks: run.picks, checked: run.checked,
+      used: Date.now() - run.start, left: run.deadline ? Math.max(0, run.deadline - Date.now()) : 0,
+    });
   }
 
   const remaining = () => Math.max(0, Math.round((run.deadline - Date.now()) / 1000));
@@ -143,6 +179,7 @@ export function runMcq(el, opts) {
         <div><div class="eyebrow">${run.mode === "exam" ? "Exam" : "Practice"} · ${esc(label)}</div><h2>Question ${run.idx + 1} of ${run.qs.length}</h2></div>
         <div class="row">
           ${run.deadline ? `<span class="pill learn num"><span id="clock">${fmtDuration(remaining())}</span> left</span>` : ""}
+          <button class="btn" type="button" id="quit">Quit</button>
           <button class="btn" type="button" id="end">${run.mode === "exam" ? "Submit" : "End"}</button>
         </div>
       </div>
@@ -163,6 +200,7 @@ export function runMcq(el, opts) {
       ${run.mode === "exam" ? `<div class="qnav" aria-label="Jump to question">${run.qs.map((_, i) => `<button type="button" data-jump="${i}" class="${isAnswered(i) ? "done" : ""} ${i === run.idx ? "cur" : ""}" aria-label="Question ${i + 1}${isAnswered(i) ? ", answered" : ""}">${i + 1}</button>`).join("")}</div>` : ""}
       <div class="keys">${isMtf(q) ? "Click T or F for each statement" : "<kbd>A</kbd>–<kbd>E</kbd> choose"} · <kbd>Enter</kbd> ${run.mode === "practice" ? "check / next" : "next"} · <kbd>←</kbd> <kbd>→</kbd> move</div>`;
     paintIcons(el);
+    persist();
   }
 
   function pick(orig) {
@@ -218,6 +256,7 @@ export function runMcq(el, opts) {
   function finish() {
     stopTimer();
     if (!run || !alive) return;
+    if (opts.key) clearRun(opts.key);
     const secs = Math.round((Date.now() - run.start) / 1000);
     const st = getState();
     // Practice mode counts only the questions you checked; exam mode counts every question.
@@ -285,6 +324,12 @@ export function runMcq(el, opts) {
     if (t.id === "prev") return run && go(run.idx - 1);
     if (t.id === "skip") return run && go(run.idx + 1);
     if (t.id === "end") return confirmBlank() && finish();
+    if (t.id === "quit") {
+      if (!confirmQuit()) return;
+      stopTimer(); run = null;
+      if (opts.key) clearRun(opts.key);
+      return onNew();
+    }
     if (t.id === "again") return onNew();
     if (t.id === "retry") return start(shuffle(el._wrong));
     if (t.id === "onlyWrong") {
@@ -306,6 +351,8 @@ export function runMcq(el, opts) {
   el.onclick = onClick;
   el.onchange = null;
   document.addEventListener("keydown", onKey);
-  start(opts.questions);
-  return () => { alive = false; stopTimer(); document.removeEventListener("keydown", onKey); };
+  const offHide = onPageHide(persist);
+  if (opts.resume) restore(opts.resume);
+  else start(opts.questions);
+  return () => { persist(); offHide(); alive = false; stopTimer(); document.removeEventListener("keydown", onKey); };
 }

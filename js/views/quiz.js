@@ -6,6 +6,8 @@ import { paintIcons } from "../icons.js";
 import { esc, scopeFrom, shuffle, fmtDuration, isTyping, toast } from "../ui.js";
 import { cardHTML } from "./study.js";
 import { quizTabs } from "./mcq.js";
+import { savedTest } from "../mcqRunner.js";
+import { saveRun, clearRun, confirmQuit, onPageHide } from "../session.js";
 
 const LENGTHS = [10, 20, 40, 0];   // 0 = every card in scope
 const TIMERS = [0, 5, 10, 20];     // minutes, 0 = untimed
@@ -16,6 +18,27 @@ export function quiz(el, params) {
   let tick = null;
 
   const stopTimer = () => { clearInterval(tick); tick = null; };
+
+  function persist() {
+    if (!run) return;
+    saveRun("quiz", "#/quiz", {
+      ids: run.cards.map((c) => c.id), idx: run.idx, revealed: run.revealed,
+      results: run.results.map((r) => ({ id: r.card.id, ok: r.ok })), scope: cfg.scope, mins: cfg.mins,
+      used: Date.now() - run.start, left: run.deadline ? Math.max(0, run.deadline - Date.now()) : 0,
+    });
+  }
+
+  function restore(s) {
+    cfg.scope = s.scope; cfg.mins = s.mins;
+    const byId = new Map(s.questions.map((c) => [c.id, c]));
+    run = {
+      cards: s.questions, idx: s.idx, revealed: s.revealed,
+      results: s.results.map((r) => ({ card: byId.get(r.id), ok: r.ok })),
+      start: Date.now() - s.used, deadline: s.mins ? Date.now() + s.left : 0,
+    };
+    if (run.deadline) tick = setInterval(updateClock, 1000);
+    renderQ();
+  }
 
   function setup() {
     stopTimer();
@@ -88,6 +111,7 @@ export function quiz(el, params) {
         <div><div class="eyebrow">Quiz · ${esc(scopeLabel(cfg.scope))}</div><h2>Question ${run.idx + 1} of ${run.cards.length}</h2></div>
         <div class="row">
           ${run.deadline ? `<span class="pill learn num" aria-live="off"><span id="clock">${fmtDuration(remaining())}</span> left</span>` : ""}
+          <button class="btn" type="button" id="quit">Quit</button>
           <button class="btn" type="button" id="end">End quiz</button>
         </div>
       </div>
@@ -98,6 +122,7 @@ export function quiz(el, params) {
         : `<button class="btn primary big reveal" type="button" id="reveal"><span class="i" data-i="eye"></span>Show answer</button>`}
       <div class="keys"><kbd>Space</kbd> reveal · <kbd>1</kbd> missed · <kbd>2</kbd> got it</div>`;
     paintIcons(el);
+    persist();
   }
 
   function reveal() { if (run && !run.revealed) { run.revealed = true; renderQ(); el.querySelector(".hit")?.focus({ preventScroll: true }); } }
@@ -117,6 +142,7 @@ export function quiz(el, params) {
   function finish() {
     stopTimer();
     if (!run) return;
+    clearRun("quiz");
     const secs = Math.round((Date.now() - run.start) / 1000);
     const total = run.results.length;
     const right = run.results.filter((r) => r.ok).length;
@@ -158,6 +184,7 @@ export function quiz(el, params) {
     if (t.id === "reveal" || t.id === "card") return reveal();
     if (t.dataset.ok !== undefined) return mark(t.dataset.ok === "1");
     if (t.id === "end") return finish();
+    if (t.id === "quit") { if (confirmQuit()) { clearRun("quiz"); setup(); } return; }
     if (t.id === "again") return setup();
     if (t.id === "retry") return start(shuffle(el._missed));
     if (t.id === "toReview") {
@@ -177,6 +204,9 @@ export function quiz(el, params) {
     else if (e.key === "2") mark(true);
   };
   document.addEventListener("keydown", onKey);
-  setup();
-  return () => { stopTimer(); document.removeEventListener("keydown", onKey); };
+  const offHide = onPageHide(persist);
+  const saved = savedTest("quiz", getCards({}));
+  if (saved) restore(saved);
+  else setup();
+  return () => { persist(); offHide(); stopTimer(); document.removeEventListener("keydown", onKey); };
 }

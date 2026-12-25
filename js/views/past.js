@@ -4,7 +4,8 @@ import { getSubjects, getSubject, loadPast } from "../data.js";
 import { getState, save, addQuiz, logEntry } from "../store.js";
 import { paintIcons } from "../icons.js";
 import { esc, shuffle, fmtDuration, toast, isTyping } from "../ui.js";
-import { runMcq, figureHTML } from "../mcqRunner.js";
+import { runMcq, savedTest, figureHTML } from "../mcqRunner.js";
+import { loadRun, saveRun, clearRun, confirmQuit, onPageHide } from "../session.js";
 import { setupChips, applyChip, filterSeen } from "./mcq.js";
 
 const TYPES = [
@@ -112,11 +113,28 @@ export function pastSubject(el, params, m) {
     return renderOsce();
   }
 
+  const runKey = (t) => `past:${subject.key}:${t}`;
+  const runHash = (t) => `#/past/${subject.key}?t=${t}`;
+
+  function beginMcq(run) {
+    stop = runMcq(el, {
+      ...run,
+      key: runKey("mcq"), hash: runHash("mcq"),
+      recordType: "past-mcq",
+      tabs: head(),
+      tagFor: (q) => esc(sourceText(q)),
+      bookOf: () => accent,
+      onNew: render,
+    });
+  }
+
   /* ----- MCQs ----- */
   function renderMcq() {
     const c = cfg.mcq;
     const list = data.mcq;
     if (!list.length) { el.innerHTML = head() + emptyState("mcq", subject.name); return paintIcons(el); }
+    const saved = savedTest(runKey("mcq"), list);
+    if (saved) return beginMcq({ ...saved.meta, resume: saved });
     const papers = paperList(list);
     const formats = new Set(list.map((q) => q.format || "sba"));
     let base = c.paper ? list.filter((q) => paperKeys(q).includes(c.paper)) : byYear(list, c.year);
@@ -160,15 +178,10 @@ export function pastSubject(el, params, m) {
           p = pool.filter((q) => keep.has(q));
         }
         const paperLabel = c.paper ? papers.find((x) => x.key === c.paper)?.label : "";
-        stop = runMcq(el, {
+        beginMcq({
           questions: c.paper ? p : c.len ? p.slice(0, c.len) : p,
           mode: c.mode, mins: c.mins, negative: c.negative,
           label: paperLabel || `${subject.name} past MCQs${c.year ? ` · ${c.year}` : ""}`,
-          recordType: "past-mcq",
-          tabs: head(),
-          tagFor: (q) => esc(sourceText(q)),
-          bookOf: () => accent,
-          onNew: render,
         });
       }
     };
@@ -179,6 +192,8 @@ export function pastSubject(el, params, m) {
     const c = cfg.essay;
     const list = data.essay;
     if (!list.length) { el.innerHTML = head() + emptyState("essay", subject.name); return paintIcons(el); }
+    const saved = savedTest(runKey("essay"), list);
+    if (saved) { stop = essayExam(saved.questions, saved); return; }
     const pool = byYear(list, c.year);
     el.innerHTML = `${head()}
       <div class="panel form">
@@ -213,17 +228,25 @@ export function pastSubject(el, params, m) {
       <div class="model"><b>Model answer</b><p>${multiline(q.modelAnswer)}</p></div>`;
   }
 
-  function essayExam(qs) {
-    const c = cfg.essay;
-    const startAt = Date.now();
-    const deadline = c.mins ? startAt + c.mins * 60000 : 0;
-    let tick = null;
+  function essayExam(qs, saved) {
+    const mins = saved ? saved.mins : cfg.essay.mins;
+    const startAt = Date.now() - (saved?.used || 0);
+    const deadline = mins ? Date.now() + (saved ? saved.left : mins * 60000) : 0;
+    let tick = null, stage = "write", secs = saved?.secs || 0, ticks = saved?.ticks || [];
+    const keep = () => {
+      if (stage === "done") return;
+      saveRun(runKey("essay"), runHash("essay"), { ids: qs.map((q) => q.id), mins, stage, secs, ticks,
+        used: Date.now() - startAt, left: deadline ? Math.max(0, deadline - Date.now()) : 0 });
+    };
+    const drop = () => { stage = "done"; clearRun(runKey("essay")); };
+    const offHide = onPageHide(keep);
     const left = () => Math.max(0, Math.round((deadline - Date.now()) / 1000));
     el.innerHTML = `
       <div class="pagehead"><div><div class="eyebrow">Essay exam · ${esc(subject.name)}</div><h2>${plural(qs.length, "question")}</h2></div>
         <div class="row">${deadline ? `<span class="pill learn num"><span id="clock">${fmtDuration(left())}</span> left</span>` : ""}
+        <button class="btn" type="button" id="quit">Quit</button>
         <button class="btn primary" type="button" id="reveal">I've finished: show model answers</button></div></div>
-      <div class="panel instructions"><b>Instructions.</b> Answer on paper. Number your answers as below. ${deadline ? `You have ${c.mins} minutes.` : "There is no time limit."} When you finish, reveal the model answers and mark yourself.</div>
+      <div class="panel instructions"><b>Instructions.</b> Answer on paper. Number your answers as below. ${deadline ? `You have ${mins} minutes.` : "There is no time limit."} When you finish, reveal the model answers and mark yourself.</div>
       <ol class="essay-list">${qs.map((q) => `<li><div class="tag">${esc(sourceText(q))}${q.marks ? ` · ${esc(String(q.marks))} marks` : ""}</div><p>${multiline(q.question)}</p>${figureHTML(q.image)}</li>`).join("")}</ol>`;
     paintIcons(el);
     window.scrollTo({ top: 0 });
@@ -235,7 +258,8 @@ export function pastSubject(el, params, m) {
 
     function review() {
       clearInterval(tick);
-      const secs = Math.round((Date.now() - startAt) / 1000);
+      stage = "review";
+      secs = secs || Math.round((Date.now() - startAt) / 1000);
       const total = qs.reduce((a, q) => a + (q.keyPoints || []).length, 0);
       el.innerHTML = `
         <div class="pagehead"><div><div class="eyebrow">Essay exam · mark yourself</div><h2>Model answers</h2></div>
@@ -247,22 +271,32 @@ export function pastSubject(el, params, m) {
       paintIcons(el);
       window.scrollTo({ top: 0 });
       const count = () => el.querySelectorAll("[data-kp]:checked").length;
-      el.onchange = () => { el.querySelector("#kpScore").textContent = `${count()} / ${total} key points`; };
+      el.querySelectorAll("[data-kp]").forEach((b) => (b.checked = ticks.includes(b.dataset.kp)));
+      const score = () => { el.querySelector("#kpScore").textContent = `${count()} / ${total} key points`; };
+      el.onchange = () => { ticks = [...el.querySelectorAll("[data-kp]:checked")].map((b) => b.dataset.kp); score(); keep(); };
+      score();
+      keep();
       el.onclick = (e) => {
         const t = e.target.closest("button");
         if (!t) return;
         if (t.id === "saveEssay") {
           if (total) addQuiz({ at: new Date().toISOString(), type: "essay", scope: `${subject.name} past essays`, total, correct: count(), secs });
           logEntry().quiz += qs.length; save();
+          drop();
           t.disabled = true; t.textContent = "Saved";
           toast("Essay score saved to your stats");
         }
-        if (t.id === "back") render();
+        if (t.id === "back") { drop(); render(); }
       };
     }
     el.onchange = null;
-    el.onclick = (e) => { if (e.target.closest("#reveal")) review(); };
-    return () => clearInterval(tick);
+    el.onclick = (e) => {
+      if (e.target.closest("#reveal")) return review();
+      if (e.target.closest("#quit") && confirmQuit()) { drop(); render(); }
+    };
+    if (saved?.stage === "review") review();
+    else keep();
+    return () => { keep(); offHide(); clearInterval(tick); };
   }
 
   /* ----- OSCE ----- */
@@ -274,6 +308,8 @@ export function pastSubject(el, params, m) {
     const c = cfg.osce;
     const list = data.osce;
     if (!list.length) { el.innerHTML = head() + emptyState("osce", subject.name); return paintIcons(el); }
+    const saved = savedTest(runKey("osce"), list);
+    if (saved) { stop = mockOsce(saved.questions, saved); return; }
     const sections = [...new Set(list.map((s) => s.section).filter(Boolean))];
     const shown = osceFiltered().slice().sort((a, b) => timesSeen(b) - timesSeen(a) || a.title.localeCompare(b.title));
     const ratings = getState().osce;
@@ -313,17 +349,27 @@ export function pastSubject(el, params, m) {
     };
   }
 
-  function mockOsce(stations) {
-    const c = cfg.osce;
-    let idx = 0, tick = null, deadline = 0;
+  function mockOsce(stations, saved) {
+    const mins = saved ? saved.mins : cfg.osce.mins;
+    let idx = saved?.idx || 0, tick = null, deadline = 0, stage = "run";
+    let resumeLeft = saved?.left;
     const left = () => Math.max(0, Math.round((deadline - Date.now()) / 1000));
+    const keep = () => {
+      if (stage === "done") return;
+      saveRun(runKey("osce"), runHash("osce"), { ids: stations.map((s) => s.id ?? s.title), mins, idx, stage,
+        left: deadline ? Math.max(0, deadline - Date.now()) : 0 });
+    };
+    const drop = () => { stage = "done"; clearRun(runKey("osce")); };
+    const offHide = onPageHide(keep);
     function show() {
       clearInterval(tick);
       const s = stations[idx];
-      deadline = c.mins ? Date.now() + c.mins * 60000 : 0;
+      deadline = mins ? Date.now() + (resumeLeft ?? mins * 60000) : 0;
+      resumeLeft = undefined;
       el.innerHTML = `
         <div class="pagehead"><div><div class="eyebrow">Mock OSCE · ${esc(subject.name)}</div><h2>Station ${idx + 1} of ${stations.length}</h2></div>
           <div class="row">${deadline ? `<span class="pill learn num"><span id="clock">${fmtDuration(left())}</span> left</span>` : ""}
+          <button class="btn" type="button" id="quit">Quit</button>
           <button class="btn" type="button" id="endMock">End circuit</button></div></div>
         <div class="studybar"><span>${idx} done</span><div class="bar"><i style="width:${(idx / stations.length) * 100}%"></i></div><span>${stations.length - idx} left</span></div>
         ${stationBody(s, false)}
@@ -334,11 +380,13 @@ export function pastSubject(el, params, m) {
         if (left() <= 0) { clearInterval(tick); toast("Time: move to the next station"); return advance(); }
         const cl = el.querySelector("#clock"); if (cl) cl.textContent = fmtDuration(left());
       }, 1000);
+      keep();
     }
     function advance() { if (idx >= stations.length - 1) return reviewAll(); idx++; show(); }
-    function reviewAll() {
+    function reviewAll(again) {
       clearInterval(tick);
-      logEntry().quiz += stations.length; save();
+      stage = "review"; deadline = 0; keep();
+      if (!again) { logEntry().quiz += stations.length; save(); }
       el.innerHTML = `
         <div class="pagehead"><div><div class="eyebrow">Mock OSCE · review</div><h2>Answers for all ${stations.length} stations</h2></div></div>
         <p class="muted">Open each station, compare with the model answers, and rate yourself.</p>
@@ -354,17 +402,20 @@ export function pastSubject(el, params, m) {
       if (!t) return;
       if (t.id === "nextSt") return advance();
       if (t.id === "endMock") return reviewAll();
-      if (t.id === "backOsce") return render();
+      if (t.id === "backOsce") { drop(); return render(); }
+      if (t.id === "quit") { if (confirmQuit()) { drop(); render(); } return; }
       stationClick(t, el);
     };
-    show();
-    return () => clearInterval(tick);
+    if (saved?.stage === "review") reviewAll(true);
+    else show();
+    return () => { keep(); offHide(); clearInterval(tick); };
   }
 
   el.innerHTML = `<p class="loading">Loading past questions…</p>`;
   loadPast(subject.key).then((d) => {
     if (!alive) return;
     data = d;
+    if (!type) type = TYPES.map((t) => t.key).find((k) => loadRun(runKey(k)));
     if (!type) type = d.osce.length && !d.mcq.length ? "osce" : d.mcq.length ? "mcq" : d.essay.length ? "essay" : "osce";
     render();
   }).catch(() => { if (alive) el.innerHTML = `<p class="loading">Past questions couldn't load. Check your connection and try again.</p>`; });
