@@ -229,7 +229,7 @@ export function runMcq(el, opts) {
       if (sc.allRight) right++;
       if (sc.answered) {
         const rec = st.mcq[item.q.id] || { seen: 0, correct: 0 };
-        st.mcq[item.q.id] = { seen: rec.seen + 1, correct: rec.correct + (sc.allRight ? 1 : 0), lastRight: sc.allRight };
+        st.mcq[item.q.id] = { seen: rec.seen + 1, correct: rec.correct + (sc.allRight ? 1 : 0), lastRight: sc.allRight, t: Date.now() };
       }
     });
     const attempted = counted.filter((r) => r.sc.answered).length;

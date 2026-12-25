@@ -1,3 +1,4 @@
+import { user } from "../sync.js";
 // Progress overview: totals, streak, daily activity, upcoming reviews, per-chapter progress, quiz history.
 import { getBooks } from "../data.js";
 import { summary, forecast } from "../srs.js";
@@ -21,7 +22,7 @@ export function stats(el) {
 
   el.innerHTML = `
     <div class="pagehead"><div><div class="eyebrow">Stats</div><h1>Your progress</h1>
-      <p class="lede">Progress is saved on this device. Use Settings → Export to back it up or move it to another device.</p></div></div>
+      <p class="lede">${user() ? "Progress is saved to your account and syncs across your devices." : "Progress is saved on this device. Use Settings → Export to back it up or move it to another device."}</p></div></div>
 
     <div class="tiles">
       <div class="stat"><b>${s.total}</b><span>Cards</span></div>

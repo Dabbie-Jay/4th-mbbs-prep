@@ -50,7 +50,7 @@ export function grade(cardId, g) {
   const st = getState();
   const prev = st.cards[cardId];
   const t = today();
-  const rec = next(prev, g, t);
+  const rec = { ...next(prev, g, t), t: Date.now() };
   st.cards[cardId] = rec;
   const log = logEntry(t);
   log.reviews += 1;
@@ -110,8 +110,8 @@ export function sendToReview(ids) {
   ids.forEach((id) => {
     const r = st.cards[id];
     st.cards[id] = r
-      ? { ...r, ivl: 0, due: t, lapses: r.lapses + 1, ease: Math.max(1.3, r.ease - 0.2) }
-      : { ivl: 0, ease: 2.5, reps: 0, lapses: 0, due: t, last: t };
+      ? { ...r, ivl: 0, due: t, lapses: r.lapses + 1, ease: Math.max(1.3, r.ease - 0.2), t: Date.now() }
+      : { ivl: 0, ease: 2.5, reps: 0, lapses: 0, due: t, last: t, t: Date.now() };
   });
   save();
 }

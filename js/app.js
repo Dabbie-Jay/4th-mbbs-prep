@@ -10,6 +10,7 @@ import { pastHome, pastSubject, pastStation } from "./views/past.js";
 import { search } from "./views/search.js";
 import { stats } from "./views/stats.js";
 import { settings, applyTheme } from "./views/settings.js";
+import { startSync } from "./sync.js";
 
 const ROUTES = [
   [/^\/$/, home, "home"],
@@ -67,6 +68,11 @@ async function boot() {
   }
   window.addEventListener("hashchange", route);
   route();
+  // Redraw overview screens when progress arrives from another device; never interrupt a quiz or study run.
+  window.addEventListener("progress-synced", () => {
+    if (/^(\/|\/stats|\/book\/.*)$/.test(location.hash.replace(/^#/, "").split("?")[0] || "/")) route();
+  });
+  startSync();
 }
 
 boot();

@@ -1,4 +1,4 @@
-// Progress lives in localStorage on this device. Export/import in Settings moves it between devices.
+// Progress lives in localStorage on this device. If online sync is set up (sync.js) it is also copied to the account.
 const KEY = "mbbs4-prep-v1";
 const MAX_QUIZZES = 100;
 
@@ -23,6 +23,8 @@ function normalise(s) {
     mcq: s.mcq && typeof s.mcq === "object" ? s.mcq : {},
     osce: s.osce && typeof s.osce === "object" ? s.osce : {},
     settings: { ...d.settings, ...(s.settings || {}) },
+    resetAt: s.resetAt || 0,
+    settingsAt: s.settingsAt || 0,
   };
 }
 
@@ -33,20 +35,35 @@ let state = (() => {
 
 export const getState = () => state;
 
-export function save() {
+function write() {
   try { localStorage.setItem(KEY, JSON.stringify(state)); return true; }
   catch { return false; }
 }
 
+const listeners = [];
+export const onSave = (fn) => listeners.push(fn);
+
+export function save() {
+  const ok = write();
+  listeners.forEach((fn) => fn());
+  return ok;
+}
+
+// Take in synced progress. The object is updated in place because open screens hold a reference to it.
+export function adopt(next) {
+  Object.assign(state, normalise(next));
+  write();
+}
+
 export function replaceState(next) {
-  state = normalise(next);
+  const now = Date.now(); // an import replaces the online copy too, not just this device
+  Object.assign(state, normalise(next), { resetAt: now, settingsAt: now });
   save();
 }
 
 export function resetProgress() {
-  const settings = state.settings;
-  state = defaults();
-  state.settings = settings;
+  const { settings, settingsAt } = state;
+  Object.assign(state, defaults(), { settings, settingsAt, resetAt: Date.now() });
   save();
 }
 

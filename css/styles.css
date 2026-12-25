@@ -255,7 +255,7 @@ kbd { font-family: var(--body); border: 1px solid var(--line); border-bottom-wid
 .field { display: grid; gap: 8px; }
 .field > label, .field > .label { font-weight: 600; font-size: 14px; }
 .field .help { font-size: 13px; color: var(--muted); }
-select, input[type="number"], input[type="search"] {
+select, input[type="number"], input[type="search"], input[type="email"], input[type="password"] {
   border: 1px solid var(--line); background: var(--surface); border-radius: 10px; padding: 10px 12px; min-height: 44px; width: 100%;
 }
 input[type="number"] { max-width: 140px; }
@@ -350,7 +350,7 @@ td .bar { margin-top: 0; min-width: 80px; }
 .opt.right .l { background: var(--known); color: var(--surface); }
 .opt.wrong { border-color: var(--learn); background: var(--learn-soft); }
 .opt.wrong .l { background: var(--learn); color: var(--surface); }
-.explain { margin-top: 16px; padding: 14px 16px; border-radius: 12px; border-left: 4px solid var(--known); background: var(--known-soft); line-height: 1.6; }
+.explain { margin-top: 16px; padding: 14px 16px; border-radius: 12px; border-left: 4px solid var(--known); background: var(--known-soft); line-height: 1.6; white-space: pre-line; }
 .explain.no { border-left-color: var(--learn); background: var(--learn-soft); }
 .explain b { margin-right: 4px; }
 .qnav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
@@ -382,8 +382,8 @@ td .bar { margin-top: 0; min-width: 80px; }
 .scenario { margin-top: 14px; padding: 14px 16px; border-radius: 12px; background: var(--accent-soft); line-height: 1.6; }
 .scenario b, .tips b, .model b, .keypoints b { display: block; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 4px; }
 .tasks { margin: 18px 0 0; padding-left: 22px; display: grid; gap: 14px; }
-.task .tq { font-weight: 600; line-height: 1.5; }
-.task .ta { margin-top: 8px; padding: 12px 14px; border-radius: 10px; border-left: 4px solid var(--known); background: var(--known-soft); line-height: 1.6; }
+.task .tq { font-weight: 600; line-height: 1.5; white-space: pre-line; }
+.task .ta { margin-top: 8px; padding: 12px 14px; border-radius: 10px; border-left: 4px solid var(--known); background: var(--known-soft); line-height: 1.6; white-space: pre-line; }
 .btn.small { padding: 6px 12px; font-size: 13px; margin-top: 8px; }
 .extra { margin-top: 14px; border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
 .extra summary { cursor: pointer; font-weight: 600; }
