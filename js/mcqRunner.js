@@ -4,10 +4,10 @@
 //   mtf  — multiple true/false: { stem, statements:[{text, answer:bool, why}] } 1 mark per statement,
 //          minus ½ per wrong statement when negative marking is on (UNTH style)
 // Practice mode shows the answer after each question; exam mode marks everything at the end.
-import { getState, save, addQuiz, logEntry } from "./store.js";
+import { getState } from "./store.js";
 import { paintIcons } from "./icons.js";
 import { esc, shuffle, fmtDuration, isTyping, toast } from "./ui.js";
-import { loadRun, saveRun, clearRun, confirmQuit, onPageHide } from "./session.js";
+import { loadRun, saveRun, clearRun, closeRun, onScreen, confirmQuit, onPageHide } from "./session.js";
 
 export const LETTERS = ["A", "B", "C", "D", "E", "F"];
 const isMtf = (q) => q.format === "mtf";
@@ -86,17 +86,36 @@ export function runMcq(el, opts) {
       idx: s.idx,
       picks: s.picks.map((p) => (Array.isArray(p) ? p.map(blank) : blank(p))),
       checked: s.checked,
-      start: Date.now() - s.used,
-      deadline: opts.mins ? Date.now() + s.left : 0,
+      start: opts.mins && s.start ? s.start : Date.now() - s.used,
+      deadline: opts.mins ? s.deadline ?? Date.now() + s.left : 0,
       mode: opts.mode,
     };
+    if (s.done) return showResults(s.secs, s.timedOut);
+    if (run.deadline && run.deadline <= Date.now()) return finish(true);
     if (run.deadline) tick = setInterval(updateClock, 1000);
     renderQ();
   }
 
-  function persist() {
+  // Practice mode counts only the questions you checked (plus any picked when time ran out);
+  // exam mode counts every question.
+  function tally(timeUp) {
+    const counted = run.qs.map((item, i) => ({ item, pick: run.picks[i], i, sc: scoreQ(item.q, run.picks[i], negative) }))
+      .filter((r) => run.mode === "exam" || run.checked[r.i] || (timeUp && r.sc.answered));
+    let got = 0, max = 0, right = 0;
+    counted.forEach(({ sc }) => { got += sc.got; max += sc.max; if (sc.allRight) right++; });
+    return { counted, got, max, right, attempted: counted.filter((r) => r.sc.answered).length };
+  }
+
+  function persist(timedOut = !!run?.deadline) {
     if (!run || !opts.key) return;
+    const t = tally(timedOut);
     saveRun(opts.key, opts.hash, {
+      start: run.start, deadline: run.deadline, timedOut,
+      sum: {
+        type: opts.recordType || "mcq", scope: label, counted: t.counted.length, total: t.max,
+        correct: Math.max(0, Math.round(t.got * 10) / 10), log: t.attempted,
+        items: t.counted.filter((r) => r.sc.answered).map((r) => [r.item.q.id, r.sc.allRight]),
+      },
       meta: { ...opts.meta, label, negative, mode: run.mode, mins: opts.mins },
       ids: run.qs.map((x) => x.q.id), orders: run.qs.map((x) => x.order || null),
       idx: run.idx, picks: run.picks, checked: run.checked,
@@ -107,7 +126,7 @@ export function runMcq(el, opts) {
   const remaining = () => Math.max(0, Math.round((run.deadline - Date.now()) / 1000));
   function updateClock() {
     if (!run) return stopTimer();
-    if (remaining() <= 0) { toast("Time's up"); return finish(); }
+    if (run.deadline <= Date.now()) { toast("Time's up"); return finish(true); }
     const c = el.querySelector("#clock");
     if (c) c.textContent = fmtDuration(remaining());
   }
@@ -253,29 +272,16 @@ export function runMcq(el, opts) {
       <p>${esc(q.explanation || "")}</p>${keyNote(q)}`;
   }
 
-  function finish() {
+  function finish(timeUp = false) {
     stopTimer();
     if (!run || !alive) return;
-    if (opts.key) clearRun(opts.key);
-    const secs = Math.round((Date.now() - run.start) / 1000);
-    const st = getState();
-    // Practice mode counts only the questions you checked; exam mode counts every question.
-    const counted = run.qs.map((item, i) => ({ item, pick: run.picks[i], i, sc: scoreQ(item.q, run.picks[i], negative) }))
-      .filter((r) => (run.mode === "exam" ? true : run.checked[r.i]));
-    let got = 0, max = 0, right = 0;
-    counted.forEach(({ item, sc }) => {
-      got += sc.got; max += sc.max;
-      if (sc.allRight) right++;
-      if (sc.answered) {
-        const rec = st.mcq[item.q.id] || { seen: 0, correct: 0 };
-        st.mcq[item.q.id] = { seen: rec.seen + 1, correct: rec.correct + (sc.allRight ? 1 : 0), lastRight: sc.allRight, t: Date.now() };
-      }
-    });
-    const attempted = counted.filter((r) => r.sc.answered).length;
-    logEntry().quiz += attempted;
-    save();
+    persist(timeUp);
+    showResults(closeRun(opts.key).secs, timeUp);
+  }
+
+  function showResults(secs, timedOut) {
+    const { counted, got, max, right, attempted } = tally(timedOut);
     const hasMtf = counted.some((r) => isMtf(r.item.q));
-    if (counted.length) addQuiz({ at: new Date().toISOString(), type: opts.recordType || "mcq", scope: label, total: max, correct: Math.max(0, Math.round(got * 10) / 10), secs });
     const pct = max ? Math.max(0, Math.round((got / max) * 100)) : 0;
     const wrong = counted.filter((r) => !r.sc.allRight).map((r) => r.item.q);
     const done = run;
@@ -284,7 +290,7 @@ export function runMcq(el, opts) {
     el.innerHTML = `
       ${tabs}
       <div class="panel done">
-        <div class="eyebrow">${done.mode === "exam" ? "Exam" : "Practice"} · ${esc(label)}</div>
+        <div class="eyebrow">${timedOut ? "Time's up · " : ""}${done.mode === "exam" ? "Exam" : "Practice"} · ${esc(label)}</div>
         <div class="bigscore" style="margin-top:12px">${pct}%</div>
         <p class="muted" style="margin-top:8px">${hasMtf ? `${fmtMarks(got)} of ${max} marks${negative ? " (with negative marking)" : ""}` : `${right} of ${counted.length} correct`} · ${fmtDuration(secs)}${counted.length - attempted ? ` · ${counted.length - attempted} unanswered` : ""}${done.qs.length - counted.length ? ` · ${done.qs.length - counted.length} not reached` : ""}</p>
         <div class="row">
@@ -330,7 +336,7 @@ export function runMcq(el, opts) {
       if (opts.key) clearRun(opts.key);
       return onNew();
     }
-    if (t.id === "again") return onNew();
+    if (t.id === "again") { clearRun(opts.key); return onNew(); }
     if (t.id === "retry") return start(shuffle(el._wrong));
     if (t.id === "onlyWrong") {
       const on = t.getAttribute("aria-pressed") !== "true";
@@ -351,8 +357,9 @@ export function runMcq(el, opts) {
   el.onclick = onClick;
   el.onchange = null;
   document.addEventListener("keydown", onKey);
-  const offHide = onPageHide(persist);
+  const offHide = onPageHide(() => persist());
+  onScreen.add(opts.key);
   if (opts.resume) restore(opts.resume);
   else start(opts.questions);
-  return () => { persist(); offHide(); alive = false; stopTimer(); document.removeEventListener("keydown", onKey); };
+  return () => { persist(); offHide(); onScreen.delete(opts.key); alive = false; stopTimer(); document.removeEventListener("keydown", onKey); };
 }

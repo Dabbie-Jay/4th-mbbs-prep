@@ -1,13 +1,13 @@
 // Quiz / exam mode: pick a scope, length and optional time limit; self-grade; review misses.
 import { getCards, getSubjects, getBook, scopeLabel, unitName, unitShort } from "../data.js";
 import { sendToReview } from "../srs.js";
-import { addQuiz, logEntry, save } from "../store.js";
+import { logEntry, save } from "../store.js";
 import { paintIcons } from "../icons.js";
 import { esc, scopeFrom, shuffle, fmtDuration, isTyping, toast } from "../ui.js";
 import { cardHTML } from "./study.js";
 import { quizTabs } from "./mcq.js";
 import { savedTest } from "../mcqRunner.js";
-import { saveRun, clearRun, confirmQuit, onPageHide } from "../session.js";
+import { saveRun, clearRun, closeRun, onScreen, confirmQuit, onPageHide } from "../session.js";
 
 const LENGTHS = [10, 20, 40, 0];   // 0 = every card in scope
 const TIMERS = [0, 5, 10, 20];     // minutes, 0 = untimed
@@ -22,6 +22,11 @@ export function quiz(el, params) {
   function persist() {
     if (!run) return;
     saveRun("quiz", "#/quiz", {
+      start: run.start, deadline: run.deadline,
+      sum: {
+        type: "cards", scope: scopeLabel(cfg.scope), counted: run.results.length, total: run.results.length,
+        correct: run.results.filter((r) => r.ok).length,
+      },
       ids: run.cards.map((c) => c.id), idx: run.idx, revealed: run.revealed,
       results: run.results.map((r) => ({ id: r.card.id, ok: r.ok })), scope: cfg.scope, mins: cfg.mins,
       used: Date.now() - run.start, left: run.deadline ? Math.max(0, run.deadline - Date.now()) : 0,
@@ -34,8 +39,11 @@ export function quiz(el, params) {
     run = {
       cards: s.questions, idx: s.idx, revealed: s.revealed,
       results: s.results.map((r) => ({ card: byId.get(r.id), ok: r.ok })),
-      start: Date.now() - s.used, deadline: s.mins ? Date.now() + s.left : 0,
+      start: s.mins && s.start ? s.start : Date.now() - s.used,
+      deadline: s.mins ? s.deadline ?? Date.now() + s.left : 0,
     };
+    if (s.done) return showResults(s.secs);
+    if (run.deadline && run.deadline <= Date.now()) return finish();
     if (run.deadline) tick = setInterval(updateClock, 1000);
     renderQ();
   }
@@ -97,7 +105,7 @@ export function quiz(el, params) {
 
   function updateClock() {
     if (!run) return stopTimer();
-    if (remaining() <= 0) { toast("Time's up"); return finish(); }
+    if (run.deadline <= Date.now()) { toast("Time's up"); return finish(); }
     const c = el.querySelector("#clock");
     if (c) c.textContent = fmtDuration(remaining());
   }
@@ -142,20 +150,23 @@ export function quiz(el, params) {
   function finish() {
     stopTimer();
     if (!run) return;
-    clearRun("quiz");
-    const secs = Math.round((Date.now() - run.start) / 1000);
+    persist();
+    showResults(closeRun("quiz").secs);
+  }
+
+  function showResults(secs) {
+    const timedOut = run.deadline && run.deadline <= Date.now() && run.results.length < run.cards.length;
     const total = run.results.length;
     const right = run.results.filter((r) => r.ok).length;
     const skipped = run.cards.length - total;
     const missed = run.results.filter((r) => !r.ok).map((r) => r.card);
-    if (total) addQuiz({ at: new Date().toISOString(), type: "cards", scope: scopeLabel(cfg.scope), total, correct: right, secs });
     const pct = total ? Math.round((right / total) * 100) : 0;
     run = null;
     el.dataset.book = cfg.scope.book || "";
     el.innerHTML = `
       ${quizTabs("cards", cfg.scope)}
       <div class="panel done">
-        <div class="eyebrow">Quiz · ${esc(scopeLabel(cfg.scope))}</div>
+        <div class="eyebrow">${timedOut ? "Time's up · " : ""}Quiz · ${esc(scopeLabel(cfg.scope))}</div>
         <div class="bigscore" style="margin-top:12px">${pct}%</div>
         <p class="muted" style="margin-top:8px">${right} of ${total} correct · ${fmtDuration(secs)}${skipped ? ` · ${skipped} not reached` : ""}</p>
         <div class="row">
@@ -185,7 +196,7 @@ export function quiz(el, params) {
     if (t.dataset.ok !== undefined) return mark(t.dataset.ok === "1");
     if (t.id === "end") return finish();
     if (t.id === "quit") { if (confirmQuit()) { clearRun("quiz"); setup(); } return; }
-    if (t.id === "again") return setup();
+    if (t.id === "again") { clearRun("quiz"); return setup(); }
     if (t.id === "retry") return start(shuffle(el._missed));
     if (t.id === "toReview") {
       sendToReview(el._missed.map((c) => c.id));
@@ -205,8 +216,9 @@ export function quiz(el, params) {
   };
   document.addEventListener("keydown", onKey);
   const offHide = onPageHide(persist);
+  onScreen.add("quiz");
   const saved = savedTest("quiz", getCards({}));
   if (saved) restore(saved);
   else setup();
-  return () => { persist(); offHide(); stopTimer(); document.removeEventListener("keydown", onKey); };
+  return () => { persist(); offHide(); onScreen.delete("quiz"); stopTimer(); document.removeEventListener("keydown", onKey); };
 }

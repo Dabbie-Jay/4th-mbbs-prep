@@ -11,7 +11,8 @@ import { search } from "./views/search.js";
 import { stats } from "./views/stats.js";
 import { settings, applyTheme } from "./views/settings.js";
 import { startSync } from "./sync.js";
-import { resumeHash } from "./session.js";
+import { resumeHash, expireRuns } from "./session.js";
+import { toast } from "./ui.js";
 
 const ROUTES = [
   [/^\/$/, home, "home"],
@@ -83,6 +84,9 @@ async function boot() {
     if (/^(\/|\/stats|\/book\/.*)$/.test(location.hash.replace(/^#/, "").split("?")[0] || "/")) route();
   });
   startSync();
+  const watch = () => expireRuns((msg) => toast(msg, 8000));
+  watch();
+  setInterval(watch, 1000);
 }
 
 boot();

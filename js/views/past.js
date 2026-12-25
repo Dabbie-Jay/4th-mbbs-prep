@@ -5,7 +5,7 @@ import { getState, save, addQuiz, logEntry } from "../store.js";
 import { paintIcons } from "../icons.js";
 import { esc, shuffle, fmtDuration, toast, isTyping } from "../ui.js";
 import { runMcq, savedTest, figureHTML } from "../mcqRunner.js";
-import { loadRun, saveRun, clearRun, confirmQuit, onPageHide } from "../session.js";
+import { loadRun, saveRun, clearRun, confirmQuit, onPageHide, onScreen } from "../session.js";
 import { setupChips, applyChip, filterSeen } from "./mcq.js";
 
 const TYPES = [
@@ -230,12 +230,14 @@ export function pastSubject(el, params, m) {
 
   function essayExam(qs, saved) {
     const mins = saved ? saved.mins : cfg.essay.mins;
-    const startAt = Date.now() - (saved?.used || 0);
-    const deadline = mins ? Date.now() + (saved ? saved.left : mins * 60000) : 0;
+    const startAt = mins && saved?.start ? saved.start : Date.now() - (saved?.used || 0);
+    const deadline = mins ? (saved ? saved.deadline ?? Date.now() + saved.left : Date.now() + mins * 60000) : 0;
     let tick = null, stage = "write", secs = saved?.secs || 0, ticks = saved?.ticks || [];
+    let scored = !!saved?.scored;
+    onScreen.add(runKey("essay"));
     const keep = () => {
       if (stage === "done") return;
-      saveRun(runKey("essay"), runHash("essay"), { ids: qs.map((q) => q.id), mins, stage, secs, ticks,
+      saveRun(runKey("essay"), runHash("essay"), { ids: qs.map((q) => q.id), mins, stage, secs, ticks, scored, start: startAt, deadline,
         used: Date.now() - startAt, left: deadline ? Math.max(0, deadline - Date.now()) : 0 });
     };
     const drop = () => { stage = "done"; clearRun(runKey("essay")); };
@@ -252,14 +254,14 @@ export function pastSubject(el, params, m) {
     window.scrollTo({ top: 0 });
     if (deadline) tick = setInterval(() => {
       const cl = el.querySelector("#clock");
-      if (left() <= 0) { clearInterval(tick); toast("Time's up: pens down"); if (cl) cl.textContent = "0:00"; return; }
+      if (deadline <= Date.now()) { toast("Time's up: pens down"); return review(); }
       if (cl) cl.textContent = fmtDuration(left());
     }, 1000);
 
     function review() {
       clearInterval(tick);
       stage = "review";
-      secs = secs || Math.round((Date.now() - startAt) / 1000);
+      secs = secs || Math.round(((deadline ? Math.min(Date.now(), deadline) : Date.now()) - startAt) / 1000);
       const total = qs.reduce((a, q) => a + (q.keyPoints || []).length, 0);
       el.innerHTML = `
         <div class="pagehead"><div><div class="eyebrow">Essay exam · mark yourself</div><h2>Model answers</h2></div>
@@ -276,14 +278,18 @@ export function pastSubject(el, params, m) {
       el.onchange = () => { ticks = [...el.querySelectorAll("[data-kp]:checked")].map((b) => b.dataset.kp); score(); keep(); };
       score();
       keep();
+      const markSaved = () => { const b = el.querySelector("#saveEssay"); b.disabled = true; b.textContent = "Saved"; };
+      if (scored) markSaved();
       el.onclick = (e) => {
         const t = e.target.closest("button");
         if (!t) return;
         if (t.id === "saveEssay") {
           if (total) addQuiz({ at: new Date().toISOString(), type: "essay", scope: `${subject.name} past essays`, total, correct: count(), secs });
           logEntry().quiz += qs.length; save();
-          drop();
-          t.disabled = true; t.textContent = "Saved";
+          // a timed exam keeps its result until you go back to the essays
+          scored = true;
+          if (deadline) keep(); else drop();
+          markSaved();
           toast("Essay score saved to your stats");
         }
         if (t.id === "back") { drop(); render(); }
@@ -294,9 +300,9 @@ export function pastSubject(el, params, m) {
       if (e.target.closest("#reveal")) return review();
       if (e.target.closest("#quit") && confirmQuit()) { drop(); render(); }
     };
-    if (saved?.stage === "review") review();
+    if (saved?.stage === "review" || (deadline && deadline <= Date.now())) review();
     else keep();
-    return () => { keep(); offHide(); clearInterval(tick); };
+    return () => { keep(); offHide(); onScreen.delete(runKey("essay")); clearInterval(tick); };
   }
 
   /* ----- OSCE ----- */
@@ -352,11 +358,20 @@ export function pastSubject(el, params, m) {
   function mockOsce(stations, saved) {
     const mins = saved ? saved.mins : cfg.osce.mins;
     let idx = saved?.idx || 0, tick = null, deadline = 0, stage = "run";
-    let resumeLeft = saved?.left;
+    // The station clock keeps running while you're away, so stations that timed out are passed over.
+    let resumeAt = mins && saved && saved.stage !== "review" ? saved.deadline ?? Date.now() + saved.left : 0;
+    if (resumeAt && resumeAt <= Date.now()) {
+      const passed = 1 + Math.floor((Date.now() - resumeAt) / (mins * 60000));
+      idx += passed;
+      resumeAt += passed * mins * 60000;
+    }
+    const timedOut = idx >= stations.length;
+    idx = Math.min(idx, stations.length - 1);
+    onScreen.add(runKey("osce"));
     const left = () => Math.max(0, Math.round((deadline - Date.now()) / 1000));
     const keep = () => {
       if (stage === "done") return;
-      saveRun(runKey("osce"), runHash("osce"), { ids: stations.map((s) => s.id ?? s.title), mins, idx, stage,
+      saveRun(runKey("osce"), runHash("osce"), { ids: stations.map((s) => s.id ?? s.title), mins, idx, stage, deadline, stations: stations.length,
         left: deadline ? Math.max(0, deadline - Date.now()) : 0 });
     };
     const drop = () => { stage = "done"; clearRun(runKey("osce")); };
@@ -364,8 +379,8 @@ export function pastSubject(el, params, m) {
     function show() {
       clearInterval(tick);
       const s = stations[idx];
-      deadline = mins ? Date.now() + (resumeLeft ?? mins * 60000) : 0;
-      resumeLeft = undefined;
+      deadline = mins ? resumeAt || Date.now() + mins * 60000 : 0;
+      resumeAt = 0;
       el.innerHTML = `
         <div class="pagehead"><div><div class="eyebrow">Mock OSCE · ${esc(subject.name)}</div><h2>Station ${idx + 1} of ${stations.length}</h2></div>
           <div class="row">${deadline ? `<span class="pill learn num"><span id="clock">${fmtDuration(left())}</span> left</span>` : ""}
@@ -407,8 +422,9 @@ export function pastSubject(el, params, m) {
       stationClick(t, el);
     };
     if (saved?.stage === "review") reviewAll(true);
+    else if (timedOut) { toast("Time's up"); reviewAll(); }
     else show();
-    return () => { keep(); offHide(); clearInterval(tick); };
+    return () => { keep(); offHide(); onScreen.delete(runKey("osce")); clearInterval(tick); };
   }
 
   el.innerHTML = `<p class="loading">Loading past questions…</p>`;

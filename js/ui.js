@@ -24,7 +24,7 @@ export function pill(st) {
 }
 
 let toastTimer;
-export function toast(msg) {
+export function toast(msg, ms = 2600) {
   let el = document.querySelector(".toast");
   if (!el) {
     el = document.createElement("div");
@@ -35,7 +35,7 @@ export function toast(msg) {
   el.textContent = msg;
   el.hidden = false;
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => (el.hidden = true), 2600);
+  toastTimer = setTimeout(() => (el.hidden = true), ms);
 }
 
 export function shuffle(list) {
