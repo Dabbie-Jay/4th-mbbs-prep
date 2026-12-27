@@ -4620,6 +4620,720 @@
                                       ],
                           "answer":  2,
                           "explanation":  "Urea and cyanate are anti-sickling agents but are toxic and are not used routinely. Steady-state care is folic acid, vaccines, malaria prophylaxis, liberal fluids, avoiding cold, genetic counselling and regular follow-up."
+                      },
+                      {
+                          "id":  "paeds1-34-q01",
+                          "c":  34,
+                          "stem":  "A 10-month-old with 2 days of watery diarrhoea is irritable, has sunken eyes, drinks eagerly and has a slow skin pinch. Estimated dehydration?",
+                          "options":  [
+                                          "Less than 5%",
+                                          "5-10%",
+                                          "More than 10%",
+                                          "15% with shock",
+                                          "No estimate is possible without weight"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "These are the signs of some dehydration (5-10%). Severe would show lethargy, inability to drink and a very slow skin pinch. Clinical signs allow an estimate even without weights."
+                      },
+                      {
+                          "id":  "paeds1-34-q02",
+                          "c":  34,
+                          "stem":  "A 2-year-old with diarrhoea is lethargic, has sunken eyes and cannot drink. Most appropriate immediate management?",
+                          "options":  [
+                                          "ORS by cup",
+                                          "IV 10% dextrose",
+                                          "ORS by nasogastric tube",
+                                          "IV normal saline 20 mL/kg bolus",
+                                          "Oral antibiotics"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Severe dehydration with lethargy needs IV isotonic fluid at once. ORS by cup or tube is too slow; 10% dextrose does not restore intravascular volume."
+                      },
+                      {
+                          "id":  "paeds1-34-q03",
+                          "c":  34,
+                          "stem":  "After 4 hours of ORS a 6-month-old with acute diarrhoea is well hydrated. What next?",
+                          "options":  [
+                                          "ORS only for 24 hours",
+                                          "Clear fluids only",
+                                          "Resume normal feeds including breast milk",
+                                          "Withhold feeds for 24 hours",
+                                          "Switch to diluted fruit juice"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Early refeeding aids weight gain and mucosal healing without worsening diarrhoea. Fasting, clear fluids and juice are harmful."
+                      },
+                      {
+                          "id":  "paeds1-34-q04",
+                          "c":  34,
+                          "stem":  "A 4-year-old on ORS passes a watery stool every 2 hours. How are ongoing losses replaced?",
+                          "options":  [
+                                          "ORS 10 mL/kg per stool",
+                                          "Water 5 mL/kg per stool",
+                                          "ORS 50 mL/kg per stool",
+                                          "No extra fluid",
+                                          "IV dextrose after each stool"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "Give ORS 10 mL/kg for every loose stool. Plain water lacks sodium."
+                      },
+                      {
+                          "id":  "paeds1-34-q05",
+                          "c":  34,
+                          "stem":  "A 3-month-old breastfed infant has 5 watery stools in a day, is alert with normal eyes, drinks normally and has a quick skin pinch. Management?",
+                          "options":  [
+                                          "Start IV fluids",
+                                          "Stop breastfeeding and give ORS only",
+                                          "Start antibiotics",
+                                          "Change to lactose-free formula",
+                                          "Continue breastfeeding and give ORS to prevent dehydration"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "There is no dehydration: continue breastfeeding and replace losses. IV fluids, antibiotics and formula changes are not indicated."
+                      },
+                      {
+                          "id":  "paeds1-34-q06",
+                          "c":  34,
+                          "stem":  "A 5-year-old on ORS keeps vomiting and cannot keep oral fluids down, but is not shocked. Next step?",
+                          "options":  [
+                                          "Stop ORS and give IV fluids at once",
+                                          "Give ORS by nasogastric tube",
+                                          "Start loperamide",
+                                          "Start antibiotics",
+                                          "Give cola in sips"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "NG ORS is the next step when the oral route fails without shock. IV is for shock, severe dehydration or failed enteral therapy."
+                      },
+                      {
+                          "id":  "paeds1-34-q07",
+                          "c":  34,
+                          "stem":  "A 2-year-old with diarrhoea develops shock. Initial fluid?",
+                          "options":  [
+                                          "5% dextrose 30 mL/kg over 1 hour",
+                                          "0.45% saline 10 mL/kg",
+                                          "0.9% saline 20 mL/kg as a rapid bolus",
+                                          "ORS 75 mL/kg over 4 hours",
+                                          "5% albumin 5 mL/kg over 2 hours"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Shock needs isotonic crystalloid 20 mL/kg quickly. Dextrose and hypotonic fluids do not expand volume; ORS is too slow."
+                      },
+                      {
+                          "id":  "paeds1-34-q08",
+                          "c":  34,
+                          "stem":  "A 6-month-old with diarrhoea has Na+ 155 mmol/L, is jittery and oral/NG rehydration has failed. Best IV plan?",
+                          "options":  [
+                                          "Rapid 0.9% saline over 6 hours",
+                                          "0.9% saline in 5% dextrose, deficit over 48 hours, Na+ fall no more than 0.5 mmol/L per hour",
+                                          "5% dextrose alone",
+                                          "Water by nasogastric tube",
+                                          "Hypertonic saline"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Slow correction with isotonic fluid prevents cerebral oedema and fits. Rapid correction and salt-free fluids drop sodium too fast. (The compiled notes keyed 0.45% saline; the lecturer\u0027s slide says 0.9% saline in 5% dextrose.)"
+                      },
+                      {
+                          "id":  "paeds1-34-q09",
+                          "c":  34,
+                          "stem":  "A 4-year-old has fever, abdominal pain, tenesmus and bloody diarrhoea. Likeliest organism?",
+                          "options":  [
+                                          "Rotavirus",
+                                          "Giardia lamblia",
+                                          "Vibrio cholerae",
+                                          "Shigella",
+                                          "Cryptosporidium"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Shigella invades the colon causing dysentery. Rotavirus and cholera give watery stool; Giardia and Cryptosporidium rarely give blood."
+                      },
+                      {
+                          "id":  "paeds1-34-q10",
+                          "c":  34,
+                          "stem":  "A 2-year-old has had diarrhoea for 3 weeks since an acute gastroenteritis, with weight loss and distension. Stool pH 5.0, reducing substances positive. Diagnosis?",
+                          "options":  [
+                                          "Toddler\u0027s diarrhoea",
+                                          "Inflammatory bowel disease",
+                                          "Cholera",
+                                          "Irritable bowel syndrome",
+                                          "Post-enteritis syndrome with carbohydrate malabsorption"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Persistence after gastroenteritis with acidic stool and reducing sugars indicates secondary carbohydrate malabsorption. Toddler\u0027s diarrhoea does not cause weight loss."
+                      },
+                      {
+                          "id":  "paeds1-34-q11",
+                          "c":  34,
+                          "stem":  "A 10-year-old with chronic diarrhoea, weight loss and abdominal pain has high faecal calprotectin. Most likely diagnosis?",
+                          "options":  [
+                                          "Inflammatory bowel disease",
+                                          "Toddler\u0027s diarrhoea",
+                                          "Coeliac disease",
+                                          "Lactose intolerance",
+                                          "Irritable bowel syndrome"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "Calprotectin reflects intestinal neutrophil inflammation, pointing to IBD (it is sensitive, not specific). The functional and osmotic causes do not raise it much."
+                      },
+                      {
+                          "id":  "paeds1-34-q12",
+                          "c":  34,
+                          "stem":  "A 5-year-old with chronic diarrhoea has a low faecal elastase. Most likely diagnosis?",
+                          "options":  [
+                                          "Coeliac disease",
+                                          "Giardiasis",
+                                          "Cystic fibrosis",
+                                          "Lactose intolerance",
+                                          "Toddler\u0027s diarrhoea"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Low elastase means exocrine pancreatic insufficiency, most often CF in children. The others mainly affect the mucosa or motility."
+                      },
+                      {
+                          "id":  "paeds1-34-q13",
+                          "c":  34,
+                          "stem":  "A thriving 3-year-old with a normal growth chart passes 3-5 loose stools a day, often after meals. Diagnosis?",
+                          "options":  [
+                                          "Coeliac disease",
+                                          "Toddler\u0027s diarrhoea",
+                                          "Crohn\u0027s disease",
+                                          "Post-enteritis syndrome",
+                                          "Cystic fibrosis"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Chronic loose stools with normal growth and examination is toddler\u0027s diarrhoea. The others usually affect weight or growth."
+                      },
+                      {
+                          "id":  "paeds1-34-q14",
+                          "c":  34,
+                          "stem":  "A 12-year-old has chronic diarrhoea, abdominal pain and perianal skin tags. Diagnosis?",
+                          "options":  [
+                                          "Ulcerative colitis",
+                                          "Coeliac disease",
+                                          "Irritable bowel syndrome",
+                                          "Crohn\u0027s disease",
+                                          "Giardiasis"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Perianal tags, fissures and fistulae are typical of Crohn\u0027s disease, not ulcerative colitis."
+                      },
+                      {
+                          "id":  "paeds1-34-q15",
+                          "c":  34,
+                          "stem":  "A 2-year-old with diarrhoea has recently had antibiotics. Which organism is most suspected?",
+                          "options":  [
+                                          "Rotavirus",
+                                          "Shigella",
+                                          "Giardia",
+                                          "Vibrio cholerae",
+                                          "Clostridium difficile"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Antibiotics disturb the gut flora and allow C. difficile overgrowth."
+                      },
+                      {
+                          "id":  "paeds1-34-q16",
+                          "c":  34,
+                          "stem":  "A 3-year-old on ORS has fever and stool with blood and mucus. Next step?",
+                          "options":  [
+                                          "Continue ORS only and ignore the blood",
+                                          "Send stool for culture and give antibiotics as indicated",
+                                          "Start loperamide",
+                                          "Give probiotics alone",
+                                          "Stop all feeds"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Dysentery suggests invasive infection that needs culture and often antibiotics. Antimotility drugs are contraindicated."
+                      },
+                      {
+                          "id":  "paeds1-34-q17",
+                          "c":  34,
+                          "stem":  "The most important measure to prevent further diarrhoeal episodes is:",
+                          "options":  [
+                                          "Daily probiotics",
+                                          "Weekly zinc",
+                                          "Handwashing with soap after the toilet and before meals",
+                                          "Avoiding fruits and vegetables",
+                                          "Monthly deworming"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Handwashing interrupts faecal-oral spread. The others do not."
+                      },
+                      {
+                          "id":  "paeds1-34-q18",
+                          "c":  34,
+                          "stem":  "Osmolarity of the current WHO ORS?",
+                          "options":  [
+                                          "311 mOsm/L",
+                                          "200 mOsm/L",
+                                          "350 mOsm/L",
+                                          "245 mOsm/L",
+                                          "290 mOsm/L"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Current ORS is 245 mOsm/L; 311 was the old solution."
+                      },
+                      {
+                          "id":  "paeds1-34-q19",
+                          "c":  34,
+                          "stem":  "Which is the correct composition of reduced-osmolarity WHO ORS (mmol/L)?",
+                          "options":  [
+                                          "Na 75, glucose 75, K 20, Cl 65, citrate 10",
+                                          "Na 90, glucose 111, K 20, Cl 80, citrate 10",
+                                          "Na 75, glucose 111, K 10, Cl 80, citrate 10",
+                                          "Na 45, glucose 90, K 20, Cl 35, citrate 30",
+                                          "Na 90, glucose 75, K 40, Cl 65, citrate 20"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "75/75/20/65/10 totals 245 mOsm/L. Na 90 with glucose 111 is the old formula."
+                      },
+                      {
+                          "id":  "paeds1-34-q20",
+                          "c":  34,
+                          "stem":  "In which situation does diarrhoea typically continue during fasting?",
+                          "options":  [
+                                          "Lactose intolerance",
+                                          "Lactulose use",
+                                          "Cholera",
+                                          "Excess sorbitol intake",
+                                          "Excess apple juice intake"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Cholera is secretory, driven by toxin whatever is eaten. The others are osmotic and stop when intake stops."
+                      },
+                      {
+                          "id":  "paeds1-34-q21",
+                          "c":  34,
+                          "stem":  "Stool Na+ 30 mmol/L and K+ 30 mmol/L. The faecal osmotic gap indicates:",
+                          "options":  [
+                                          "Secretory diarrhoea",
+                                          "Fatty diarrhoea",
+                                          "Inflammatory diarrhoea",
+                                          "Osmotic diarrhoea",
+                                          "A normal gap"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "290 - 2 x (30 + 30) = 170. Above 125 means an osmotic cause; secretory diarrhoea gives a gap below 50."
+                      },
+                      {
+                          "id":  "paeds1-35-q01",
+                          "c":  35,
+                          "stem":  "At what serum bilirubin does jaundice usually become visible in a neonate?",
+                          "options":  [
+                                          "Above 1 mg/dL",
+                                          "Above 2 mg/dL",
+                                          "Above 5 mg/dL",
+                                          "Above 12 mg/dL",
+                                          "Above 20 mg/dL"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Neonates show jaundice above about 5 mg/dL; 2 mg/dL is the adult level."
+                      },
+                      {
+                          "id":  "paeds1-35-q02",
+                          "c":  35,
+                          "stem":  "A term baby is visibly jaundiced at 12 hours of age. Best interpretation?",
+                          "options":  [
+                                          "Physiological jaundice",
+                                          "Pathological jaundice needing urgent evaluation",
+                                          "Breast milk jaundice",
+                                          "Breastfeeding jaundice",
+                                          "Normal if the baby feeds well"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Jaundice in the first 24 h is pathological, usually haemolysis or infection. Physiological and breastfeeding causes appear later."
+                      },
+                      {
+                          "id":  "paeds1-35-q03",
+                          "c":  35,
+                          "stem":  "Which does NOT contribute to physiological jaundice?",
+                          "options":  [
+                                          "Short red cell lifespan",
+                                          "Low UGT activity",
+                                          "High intestinal beta-glucuronidase",
+                                          "Abundant intestinal bacteria",
+                                          "Low hepatic ligandin"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Newborns have few gut bacteria; abundant bacteria would reduce reabsorption. All the others raise bilirubin."
+                      },
+                      {
+                          "id":  "paeds1-35-q04",
+                          "c":  35,
+                          "stem":  "Which mainly causes conjugated hyperbilirubinaemia?",
+                          "options":  [
+                                          "Biliary atresia",
+                                          "ABO incompatibility",
+                                          "G6PD deficiency",
+                                          "Cephalhaematoma",
+                                          "Polycythaemia"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "Biliary atresia obstructs excretion of conjugated bilirubin. The rest increase production, giving unconjugated jaundice."
+                      },
+                      {
+                          "id":  "paeds1-35-q05",
+                          "c":  35,
+                          "stem":  "In the AGIPO mnemonic, G stands for:",
+                          "options":  [
+                                          "Galactosaemia",
+                                          "Gilbert syndrome",
+                                          "Group B streptococcus",
+                                          "Gestational diabetes",
+                                          "G6PD deficiency"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "AGIPO: ABO, G6PD, Infection, Prematurity, Others."
+                      },
+                      {
+                          "id":  "paeds1-35-q06",
+                          "c":  35,
+                          "stem":  "Phototherapy is contraindicated when:",
+                          "options":  [
+                                          "The baby is preterm",
+                                          "The bilirubin is mainly conjugated",
+                                          "There is ABO incompatibility",
+                                          "The baby is breastfeeding",
+                                          "Exchange transfusion is planned"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Phototherapy acts on unconjugated bilirubin; in conjugated jaundice it gives bronze baby syndrome. The others do not exclude it."
+                      },
+                      {
+                          "id":  "paeds1-35-q07",
+                          "c":  35,
+                          "stem":  "Which is a recognised side effect of phototherapy?",
+                          "options":  [
+                                          "Hypocalcaemia from citrate",
+                                          "Graft versus host disease",
+                                          "Increased insensible water loss",
+                                          "Air embolism",
+                                          "Transfusion hepatitis"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Phototherapy increases water loss, loose stools, rash and temperature upset. The rest are exchange transfusion complications."
+                      },
+                      {
+                          "id":  "paeds1-35-q08",
+                          "c":  35,
+                          "stem":  "Cord results in a baby with Rh disease that indicate early exchange transfusion:",
+                          "options":  [
+                                          "Bilirubin 2 mg/dL, Hb 16 g/dL",
+                                          "Bilirubin 3 mg/dL, Hb 14 g/dL",
+                                          "Bilirubin 1 mg/dL, Hb 12 g/dL",
+                                          "Bilirubin 5 mg/dL, Hb 10 g/dL",
+                                          "Bilirubin 4 mg/dL, Hb 15 g/dL"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Slide criterion: cord bilirubin above 4.5 mg/dL with Hb below 11 g/dL."
+                      },
+                      {
+                          "id":  "paeds1-35-q09",
+                          "c":  35,
+                          "stem":  "Appropriate blood for exchange transfusion in Rh isoimmunisation:",
+                          "options":  [
+                                          "Baby\u0027s own group, Rh positive",
+                                          "Mother\u0027s group, Rh positive",
+                                          "AB Rh positive",
+                                          "Stored 3-week-old whole blood",
+                                          "Fresh irradiated O Rh negative, crossmatched with mother and baby"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Rh-negative O cells are not destroyed by maternal anti-D; blood should be fresh (under 7 days) and irradiated. Rh-positive cells would be haemolysed."
+                      },
+                      {
+                          "id":  "paeds1-35-q10",
+                          "c":  35,
+                          "stem":  "Which electrolyte disturbance is a complication of exchange transfusion?",
+                          "options":  [
+                                          "Hyperkalaemia",
+                                          "Hypercalcaemia",
+                                          "Hypermagnesaemia",
+                                          "Hyperglycaemia",
+                                          "Hypokalaemia"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "Expected: hyperkalaemia, hypocalcaemia, hypomagnesaemia and hypoglycaemia."
+                      },
+                      {
+                          "id":  "paeds1-35-q11",
+                          "c":  35,
+                          "stem":  "A jaundiced 4-day-old has lethargy, hypotonia, poor suck and a high-pitched cry. This is:",
+                          "options":  [
+                                          "Chronic bilirubin encephalopathy",
+                                          "Early acute bilirubin encephalopathy",
+                                          "Intermediate acute bilirubin encephalopathy",
+                                          "Breast milk jaundice",
+                                          "Physiological jaundice"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "These are early-phase signs. Intermediate phase has hypertonia and opisthotonus; chronic disease has athetosis and deafness."
+                      },
+                      {
+                          "id":  "paeds1-35-q12",
+                          "c":  35,
+                          "stem":  "Which is a feature of kernicterus (chronic bilirubin encephalopathy)?",
+                          "options":  [
+                                          "Spastic diplegia with normal hearing",
+                                          "Cataract",
+                                          "Athetoid cerebral palsy with sensorineural deafness",
+                                          "Downward gaze paralysis",
+                                          "Macrocephaly"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Athetosis, deafness, upward gaze palsy and dental dysplasia follow basal ganglia and brainstem injury."
+                      },
+                      {
+                          "id":  "paeds1-35-q13",
+                          "c":  35,
+                          "stem":  "A thriving 3-week-old breastfed baby has unconjugated bilirubin of 11 mg/dL with no haemolysis. Best advice?",
+                          "options":  [
+                                          "Stop breastfeeding permanently",
+                                          "Exchange transfusion",
+                                          "Intensive phototherapy",
+                                          "Continue breastfeeding and follow up",
+                                          "Start antibiotics"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Breast milk jaundice below 12 mg/dL: continue breastfeeding after excluding pathological causes. No treatment threshold is reached."
+                      },
+                      {
+                          "id":  "paeds1-35-q14",
+                          "c":  35,
+                          "stem":  "A 4-day-old with jaundice has poor latch, few stools and excess weight loss. Best management?",
+                          "options":  [
+                                          "Stop breastfeeding",
+                                          "Give water supplements",
+                                          "Start phenobarbitone",
+                                          "Do nothing",
+                                          "Feed more often with lactation support"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Breastfeeding jaundice is from low intake; more effective feeds increase stooling. Water and stopping breastfeeding worsen it. Still check the bilirubin level."
+                      },
+                      {
+                          "id":  "paeds1-35-q15",
+                          "c":  35,
+                          "stem":  "Which finding makes a neonate\u0027s jaundice pathological?",
+                          "options":  [
+                                          "Onset on day 3",
+                                          "Peak on day 5 at 10 mg/dL",
+                                          "Pale stools and direct bilirubin of 3 mg/dL",
+                                          "Clearance by day 10",
+                                          "Onset after 24 hours"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Pale stools with direct bilirubin over 2 mg/dL indicate cholestasis. The others fit physiological jaundice."
+                      },
+                      {
+                          "id":  "paeds1-35-q16",
+                          "c":  35,
+                          "stem":  "A 3-week-old has conjugated jaundice and white stools. The most important diagnosis to exclude early is:",
+                          "options":  [
+                                          "Breast milk jaundice",
+                                          "Biliary atresia",
+                                          "Gilbert syndrome",
+                                          "ABO incompatibility",
+                                          "Crigler-Najjar syndrome"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Biliary atresia needs early surgery. The other options cause unconjugated jaundice."
+                      },
+                      {
+                          "id":  "paeds1-36-q01",
+                          "c":  36,
+                          "stem":  "A couple are both carriers of an autosomal recessive disorder. Risk of an affected child in each pregnancy?",
+                          "options":  [
+                                          "1 in 2",
+                                          "1 in 4",
+                                          "3 in 4",
+                                          "1 in 1",
+                                          "1 in 8"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Each parent passes the abnormal gene with probability 1/2, so 1/4. 1 in 2 is the autosomal dominant risk (and the carrier risk)."
+                      },
+                      {
+                          "id":  "paeds1-36-q02",
+                          "c":  36,
+                          "stem":  "Which is autosomal dominant?",
+                          "options":  [
+                                          "Cystic fibrosis",
+                                          "Sickle cell anaemia",
+                                          "Achondroplasia",
+                                          "Phenylketonuria",
+                                          "Haemophilia A"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Achondroplasia is dominant. CF, sickle cell and PKU are recessive; haemophilia is X-linked."
+                      },
+                      {
+                          "id":  "paeds1-36-q03",
+                          "c":  36,
+                          "stem":  "Which is X-linked recessive?",
+                          "options":  [
+                                          "Marfan syndrome",
+                                          "Galactosaemia",
+                                          "Congenital adrenal hyperplasia",
+                                          "Duchenne muscular dystrophy",
+                                          "Huntington disease"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Duchenne is X-linked. Marfan and Huntington are dominant; galactosaemia and CAH are recessive."
+                      },
+                      {
+                          "id":  "paeds1-36-q04",
+                          "c":  36,
+                          "stem":  "Which is inherited in a multifactorial way?",
+                          "options":  [
+                                          "Pyloric stenosis",
+                                          "Tay-Sachs disease",
+                                          "Neurofibromatosis",
+                                          "Hunter syndrome",
+                                          "Down syndrome"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "Pyloric stenosis results from several genes plus environment. The others are single-gene or chromosomal."
+                      },
+                      {
+                          "id":  "paeds1-36-q05",
+                          "c":  36,
+                          "stem":  "Commonest mechanism of Down syndrome?",
+                          "options":  [
+                                          "Translocation",
+                                          "Mosaicism",
+                                          "Microdeletion",
+                                          "Imprinting defect",
+                                          "Non-disjunction"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Non-disjunction accounts for about 94%; translocation 5% and mosaicism 1%."
+                      },
+                      {
+                          "id":  "paeds1-36-q06",
+                          "c":  36,
+                          "stem":  "Second-trimester serum pattern suggesting Down syndrome:",
+                          "options":  [
+                                          "High AFP, high oestriol, low hCG",
+                                          "Low AFP, low unconjugated oestriol, high hCG",
+                                          "High AFP, low hCG, normal oestriol",
+                                          "Low AFP, high oestriol, low hCG",
+                                          "All three raised"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Down syndrome: low AFP and oestriol, high hCG. High AFP suggests open neural tube or wall defects."
+                      },
+                      {
+                          "id":  "paeds1-36-q07",
+                          "c":  36,
+                          "stem":  "Major cause of early death in Down syndrome:",
+                          "options":  [
+                                          "Leukaemia",
+                                          "Alzheimer disease",
+                                          "Atrioventricular septal defect",
+                                          "Hypothyroidism",
+                                          "Epilepsy"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Severe heart defects, especially AV septal defect, drive early mortality. The others are mainly later problems."
+                      },
+                      {
+                          "id":  "paeds1-36-q08",
+                          "c":  36,
+                          "stem":  "A baby has a prominent occiput, small jaw, short sternum, overlapping clenched fingers and rocker-bottom feet. Diagnosis?",
+                          "options":  [
+                                          "Down syndrome",
+                                          "Turner syndrome",
+                                          "Cri du chat syndrome",
+                                          "Edwards syndrome",
+                                          "Klinefelter syndrome"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Classic trisomy 18. Patau has holoprosencephaly, scalp defects and polydactyly."
+                      },
+                      {
+                          "id":  "paeds1-36-q09",
+                          "c":  36,
+                          "stem":  "Which combination suggests Patau syndrome?",
+                          "options":  [
+                                          "Scalp defect, polydactyly and holoprosencephaly",
+                                          "Webbed neck and coarctation",
+                                          "Single palmar crease and Brushfield spots",
+                                          "Mewing cry",
+                                          "Tall stature and small testes"
+                                      ],
+                          "answer":  0,
+                          "explanation":  "These are trisomy 13 features. The others point to Turner, Down, Cri du chat and Klinefelter."
+                      },
+                      {
+                          "id":  "paeds1-36-q10",
+                          "c":  36,
+                          "stem":  "A short girl with delayed puberty, webbed neck and wide carrying angle most likely has:",
+                          "options":  [
+                                          "47,XXY",
+                                          "Trisomy 21",
+                                          "5p deletion",
+                                          "Trisomy 18",
+                                          "45,XO"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Turner syndrome. 47,XXY is Klinefelter, a tall male."
+                      },
+                      {
+                          "id":  "paeds1-36-q11",
+                          "c":  36,
+                          "stem":  "Which statement about Turner syndrome is correct?",
+                          "options":  [
+                                          "Risk rises with maternal age",
+                                          "Risk does not rise with maternal age and recurrence is very low",
+                                          "Most have severe intellectual disability",
+                                          "Affected girls are usually fertile",
+                                          "Tall stature is typical"
+                                      ],
+                          "answer":  1,
+                          "explanation":  "Unlike trisomies it is not age related; intellect is usually normal, ovaries dysgenetic and stature short."
+                      },
+                      {
+                          "id":  "paeds1-36-q12",
+                          "c":  36,
+                          "stem":  "A tall adolescent boy has small testes and gynaecomastia. Karyotype?",
+                          "options":  [
+                                          "45,XO",
+                                          "46,XY",
+                                          "47,XXY",
+                                          "47,XY,+21",
+                                          "46,XY,5p-"
+                                      ],
+                          "answer":  2,
+                          "explanation":  "Klinefelter syndrome."
+                      },
+                      {
+                          "id":  "paeds1-36-q13",
+                          "c":  36,
+                          "stem":  "A neonate on breast milk has jaundice, vomiting, hepatomegaly, hypoglycaemia, cataracts and E. coli sepsis. Best feeding advice?",
+                          "options":  [
+                                          "Continue exclusive breastfeeding",
+                                          "Lactose-containing term formula",
+                                          "Phenylalanine-restricted feeds",
+                                          "Stop breast milk and give soy-based lactose-free formula",
+                                          "Glucose water only long term"
+                                      ],
+                          "answer":  3,
+                          "explanation":  "Galactosaemia: remove lactose and galactose, including breast milk. Phenylalanine restriction is for PKU."
+                      },
+                      {
+                          "id":  "paeds1-36-q14",
+                          "c":  36,
+                          "stem":  "Enzyme deficient in classic phenylketonuria:",
+                          "options":  [
+                                          "Galactose-1-phosphate uridyltransferase",
+                                          "Glucose-6-phosphatase",
+                                          "Acid maltase",
+                                          "Medium-chain acyl-CoA dehydrogenase",
+                                          "Phenylalanine hydroxylase"
+                                      ],
+                          "answer":  4,
+                          "explanation":  "Phenylalanine hydroxylase converts phenylalanine to tyrosine. The others cause galactosaemia, GSD I, Pompe and MCAD deficiency."
                       }
                   ]
 }

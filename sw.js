@@ -1,13 +1,13 @@
 // Offline support. Network first so updates show up straight away when online; cached copy when offline.
-const CACHE = "mbbs4-prep-v85";
+const CACHE = "mbbs4-prep-v100";
 const SHELL = [
   "./",
   "index.html",
   "css/styles.css",
   "js/app.js", "js/config.js", "js/merge.js", "js/sync.js", "js/session.js", "js/data.js", "js/store.js", "js/srs.js", "js/ui.js", "js/icons.js",
   "js/views/home.js", "js/views/study.js", "js/views/quiz.js", "js/views/search.js", "js/views/stats.js", "js/views/settings.js",
-  "data/index.json", "data/obstetrics.json", "data/gynaecology.json", "data/paediatrics-1.json",
-  "data/mcq/obs.json", "data/mcq/gyn.json", "data/mcq/paeds1.json", "js/views/mcq.js",
+  "data/index.json", "data/obstetrics.json", "data/gynaecology.json", "data/paediatrics-1.json", "data/paediatrics-2.json", "data/og-part1.json", "data/og-part2.json", "data/mcq/ogp1.json", "data/mcq/ogp2.json",
+  "data/mcq/obs.json", "data/mcq/gyn.json", "data/mcq/paeds1.json", "data/mcq/paeds2.json", "js/views/mcq.js",
   "js/mcqRunner.js", "js/views/past.js", "data/past/og.json", "data/past/paeds.json",
   "manifest.webmanifest", "icons/icon.svg",
 ];

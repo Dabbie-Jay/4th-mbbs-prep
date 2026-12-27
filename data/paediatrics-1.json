@@ -135,6 +135,18 @@
                      {
                          "n":  33,
                          "title":  "Haemoglobinopathies and sickle cell anaemia"
+                     },
+                     {
+                         "n":  34,
+                         "title":  "Diarrhoea in children"
+                     },
+                     {
+                         "n":  35,
+                         "title":  "Neonatal jaundice"
+                     },
+                     {
+                         "n":  36,
+                         "title":  "Inherited disorders and common chromosomal anomalies"
                      }
                  ],
     "cards":  [
@@ -8057,6 +8069,1146 @@
                       "c":  33,
                       "q":  "How is SCA prevented?",
                       "a":  "Prevention should be the thrust in a resource-poor setting: public awareness and education, genetic counselling (premarital counselling and screening), prenatal diagnosis, and routine neonatal screening for early diagnosis and follow-up."
+                  },
+                  {
+                      "id":  "paeds1-34-001",
+                      "c":  34,
+                      "q":  "Is diarrhoea a disease?",
+                      "a":  "No. It is a symptom of GI illness with many possible pathological or non-pathological causes."
+                  },
+                  {
+                      "id":  "paeds1-34-002",
+                      "c":  34,
+                      "q":  "Operational definition of diarrhoea?",
+                      "a":  "3 or more loose or liquid stools in 24 hours (WHO). (Lecturer\u0027s slide says more than 3.)"
+                  },
+                  {
+                      "id":  "paeds1-34-003",
+                      "c":  34,
+                      "q":  "Define diarrhoea by stool volume.",
+                      "a":  "More than 10 mL/kg/day in infants; more than about 200 g/day in older children. (Lecturer\u0027s slide says 299 g/day.)"
+                  },
+                  {
+                      "id":  "paeds1-34-004",
+                      "c":  34,
+                      "q":  "Normal stool output in infants and adults on a western diet?",
+                      "a":  "Infants about 10 mL/kg/24 h; adults up to 200 g/24 h."
+                  },
+                  {
+                      "id":  "paeds1-34-005",
+                      "c":  34,
+                      "q":  "Normal stool frequency in a breastfed infant?",
+                      "a":  "Very variable: from several stools a day to one a week."
+                  },
+                  {
+                      "id":  "paeds1-34-006",
+                      "c":  34,
+                      "q":  "Acute versus chronic diarrhoea?",
+                      "a":  "Acute: less than 2 weeks. Chronic/persistent: 2 weeks or more (slide: 4 or more watery stools a day for at least 2 weeks)."
+                  },
+                  {
+                      "id":  "paeds1-34-007",
+                      "c":  34,
+                      "q":  "Global importance of childhood diarrhoea?",
+                      "a":  "2nd leading cause of under-5 death, about 760,000 deaths a year (WHO 2013, as on the slide; current estimates are lower)."
+                  },
+                  {
+                      "id":  "paeds1-34-008",
+                      "c":  34,
+                      "q":  "Three pathways of intestinal water and solute absorption?",
+                      "a":  "Na+-coupled solute transport (glucose, galactose, amino acids, oligopeptides), Na+/H+ exchange, and passive paracellular transport through tight junctions."
+                  },
+                  {
+                      "id":  "paeds1-34-009",
+                      "c":  34,
+                      "q":  "Physiological basis of ORS?",
+                      "a":  "Na+-glucose (solute) co-transport stays intact in acute diarrhoea, so sodium and water are still absorbed."
+                  },
+                  {
+                      "id":  "paeds1-34-010",
+                      "c":  34,
+                      "q":  "Where do absorption and secretion occur in the small intestine?",
+                      "a":  "Absorption at the villi; secretion (mainly chloride driven) at the crypts."
+                  },
+                  {
+                      "id":  "paeds1-34-011",
+                      "c":  34,
+                      "q":  "How do enterotoxins (V. cholerae, ETEC) cause diarrhoea?",
+                      "a":  "They activate adenylyl cyclase, raising cAMP: NaCl absorption by villi is blocked and crypts secrete NaCl and water. The mucosa stays intact and diarrhoea persists during fasting."
+                  },
+                  {
+                      "id":  "paeds1-34-012",
+                      "c":  34,
+                      "q":  "Organisms causing diarrhoea by mucosal adherence (local cytopathic effect)?",
+                      "a":  "EPEC / enteroadherent E. coli, Giardia lamblia, Cryptosporidium. They efface microvilli without invading."
+                  },
+                  {
+                      "id":  "paeds1-34-013",
+                      "c":  34,
+                      "q":  "Organisms causing diarrhoea by mucosal invasion?",
+                      "a":  "Shigella, EIEC, Campylobacter, Salmonella: cell destruction, micro-ulcers, stool with blood, mucus and leucocytes. Rotavirus replicates in villous cells causing patchy damage."
+                  },
+                  {
+                      "id":  "paeds1-34-014",
+                      "c":  34,
+                      "q":  "What is osmotic diarrhoea? Give causes.",
+                      "a":  "Unabsorbed osmotically active solutes hold water in the lumen: lactase deficiency, lactulose, laxative abuse. It stops with fasting."
+                  },
+                  {
+                      "id":  "paeds1-34-015",
+                      "c":  34,
+                      "q":  "How do osmotic and secretory diarrhoea differ?",
+                      "a":  "Osmotic stops with fasting, high faecal osmotic gap, low stool pH if carbohydrate. Secretory persists with fasting and in sleep, low osmotic gap. Neither typically has faecal leucocytes. (Lecturer\u0027s slide implies secretory stool has leucocytes; that is a feature of inflammatory diarrhoea.)"
+                  },
+                  {
+                      "id":  "paeds1-34-016",
+                      "c":  34,
+                      "q":  "Pathophysiological classification of diarrhoea?",
+                      "a":  "Secretory, osmotic, inflammatory and fatty. (Altered motility and congenital transport defects also operate.)"
+                  },
+                  {
+                      "id":  "paeds1-34-017",
+                      "c":  34,
+                      "q":  "Viral causes of acute diarrhoea?",
+                      "a":  "Rotavirus, norovirus, other caliciviruses, enterovirus, astrovirus."
+                  },
+                  {
+                      "id":  "paeds1-34-018",
+                      "c":  34,
+                      "q":  "Bacterial causes of acute diarrhoea?",
+                      "a":  "Salmonella, Campylobacter jejuni, E. coli, Shigella, Yersinia, Vibrio cholerae, Aeromonas."
+                  },
+                  {
+                      "id":  "paeds1-34-019",
+                      "c":  34,
+                      "q":  "Parasitic causes of diarrhoea?",
+                      "a":  "E. histolytica, Giardia, Cryptosporidium, Isospora belli, Balantidium coli, Strongyloides."
+                  },
+                  {
+                      "id":  "paeds1-34-020",
+                      "c":  34,
+                      "q":  "Non-infectious causes of acute diarrhoea?",
+                      "a":  "Drugs (antibiotics such as erythromycin, amoxicillin-clavulanate), food allergy (CMPA, FPIES), extra-intestinal infection (sepsis, UTI, RTI, otitis media), surgery (appendicitis, intussusception)."
+                  },
+                  {
+                      "id":  "paeds1-34-021",
+                      "c":  34,
+                      "q":  "What raises the risk of dehydration or severe illness in acute diarrhoea?",
+                      "a":  "Young infancy, fever, vomiting, and malnutrition (which also raises the risk of post-enteritis syndrome)."
+                  },
+                  {
+                      "id":  "paeds1-34-022",
+                      "c":  34,
+                      "q":  "Stool Na+ in cholera and rotavirus diarrhoea?",
+                      "a":  "Cholera up to 90 mmol/L (can be higher); rotavirus 40-60 mmol/L."
+                  },
+                  {
+                      "id":  "paeds1-34-023",
+                      "c":  34,
+                      "q":  "When is stool culture indicated?",
+                      "a":  "History suggesting Salmonella, Shigella, E. coli or Campylobacter. Immunosuppressed children (transplant, HIV): culture plus PCR for CMV, adenovirus and other viruses."
+                  },
+                  {
+                      "id":  "paeds1-34-024",
+                      "c":  34,
+                      "q":  "WHO signs of NO dehydration (\u003c5%)?",
+                      "a":  "Well and alert, normal eyes, drinks normally, skin pinch goes back quickly."
+                  },
+                  {
+                      "id":  "paeds1-34-025",
+                      "c":  34,
+                      "q":  "WHO signs of SOME dehydration (5-10%)?",
+                      "a":  "Restless/irritable, sunken eyes, thirsty and drinks eagerly, skin pinch goes back slowly (2 or more signs)."
+                  },
+                  {
+                      "id":  "paeds1-34-026",
+                      "c":  34,
+                      "q":  "WHO signs of SEVERE dehydration (\u003e10%)?",
+                      "a":  "Lethargic/unconscious, sunken eyes, drinks poorly or unable, skin pinch goes back very slowly (more than 2 s) (2 or more signs)."
+                  },
+                  {
+                      "id":  "paeds1-34-027",
+                      "c":  34,
+                      "q":  "Key history in a child with diarrhoea?",
+                      "a":  "Duration, onset, frequency, volume, consistency, blood, pain or urgency on defecation, stools in fasting/sleep, fever/vomiting/rash/joints, diet, antibiotics, travel, gut surgery, immunosuppression."
+                  },
+                  {
+                      "id":  "paeds1-34-028",
+                      "c":  34,
+                      "q":  "What does large versus small stool volume suggest?",
+                      "a":  "Large volume: small intestine. Small volume: colon."
+                  },
+                  {
+                      "id":  "paeds1-34-029",
+                      "c":  34,
+                      "q":  "Physical examination in diarrhoea?",
+                      "a":  "Hydration (fontanelle, pulse, mucosae, urine output, breathing), current and previous weight, growth chart, systemic infection, abdomen, perianal area, extra-intestinal signs and vitamin deficiencies."
+                  },
+                  {
+                      "id":  "paeds1-34-030",
+                      "c":  34,
+                      "q":  "First steps in home management of acute diarrhoea?",
+                      "a":  "Give correctly reconstituted ORS, continue feeding, and teach parents when to come to hospital."
+                  },
+                  {
+                      "id":  "paeds1-34-031",
+                      "c":  34,
+                      "q":  "Why are water alone, cola and fruit juice unsuitable for rehydration?",
+                      "a":  "Too little sodium, and juices/soft drinks have a high sugar and osmolar load that worsens diarrhoea."
+                  },
+                  {
+                      "id":  "paeds1-34-032",
+                      "c":  34,
+                      "q":  "Composition of WHO reduced-osmolarity ORS (mmol/L)?",
+                      "a":  "Na 75, glucose 75, Cl 65, K 20, citrate 10; osmolarity 245 mOsm/L."
+                  },
+                  {
+                      "id":  "paeds1-34-033",
+                      "c":  34,
+                      "q":  "Composition of the old WHO ORS (mmol/L)?",
+                      "a":  "Na 90, glucose 111, Cl 80, K 20, citrate 10; osmolarity 311 mOsm/L. Its higher load carries a risk of hypernatraemia."
+                  },
+                  {
+                      "id":  "paeds1-34-034",
+                      "c":  34,
+                      "q":  "Benefits of reduced-osmolarity ORS?",
+                      "a":  "Less unscheduled IV fluid, about 20% less stool output and about 30% less vomiting."
+                  },
+                  {
+                      "id":  "paeds1-34-035",
+                      "c":  34,
+                      "q":  "What are \u0027super ORS\u0027 and how did they perform?",
+                      "a":  "ORS with rice powder, amino acids or glucose polymers. Disappointing in clinical use with amino acids and harmful with a glucose polymer."
+                  },
+                  {
+                      "id":  "paeds1-34-036",
+                      "c":  34,
+                      "q":  "WHO Plan A (no dehydration): ORS after each loose stool?",
+                      "a":  "Under 2 years 50-100 mL; 2 years and over 100-200 mL; continue feeding (standard WHO, not on the slide)."
+                  },
+                  {
+                      "id":  "paeds1-34-037",
+                      "c":  34,
+                      "q":  "WHO Plan B (some dehydration)?",
+                      "a":  "ORS 75 mL/kg over 4 hours, then reassess (the 75 mL/kg figure is standard WHO; the slide gives 4 hours)."
+                  },
+                  {
+                      "id":  "paeds1-34-038",
+                      "c":  34,
+                      "q":  "What if ORS is not tolerated (refusal, profuse vomiting, poor intake)?",
+                      "a":  "Give ORS by nasogastric tube and reassess after 4 hours."
+                  },
+                  {
+                      "id":  "paeds1-34-039",
+                      "c":  34,
+                      "q":  "WHO Plan C (severe dehydration)?",
+                      "a":  "IV Ringer\u0027s lactate or normal saline 100 mL/kg. Under 12 months: 30 mL/kg over 1 h then 70 mL/kg over 5 h. 12 months to 5 years: 30 mL/kg over 30 min then 70 mL/kg over 2.5 h (standard WHO, not on the slide)."
+                  },
+                  {
+                      "id":  "paeds1-34-040",
+                      "c":  34,
+                      "q":  "Fluid resuscitation for a shocked child with diarrhoea?",
+                      "a":  "Normal saline 20 mL/kg bolus."
+                  },
+                  {
+                      "id":  "paeds1-34-041",
+                      "c":  34,
+                      "q":  "Which IV fluid replaces the deficit?",
+                      "a":  "An isotonic fluid: 0.9% saline (with or without 5% dextrose). (Lecturer\u0027s slide also lists 0.45% saline in 5% dextrose as isotonic; 0.45% saline is half-strength.) Calculate on the uncorrected weight."
+                  },
+                  {
+                      "id":  "paeds1-34-042",
+                      "c":  34,
+                      "q":  "Daily maintenance fluid formula?",
+                      "a":  "100 mL/kg for the first 10 kg, 50 mL/kg for the next 10 kg, 20 mL/kg for each kg above 20 kg."
+                  },
+                  {
+                      "id":  "paeds1-34-043",
+                      "c":  34,
+                      "q":  "How are ongoing stool losses replaced?",
+                      "a":  "ORS 10 mL/kg for every loose stool."
+                  },
+                  {
+                      "id":  "paeds1-34-044",
+                      "c":  34,
+                      "q":  "Investigations in moderate or severe dehydration?",
+                      "a":  "Plasma urea and electrolytes; stool analysis for viruses and bacteria."
+                  },
+                  {
+                      "id":  "paeds1-34-045",
+                      "c":  34,
+                      "q":  "Define hypernatraemic dehydration and its features.",
+                      "a":  "Na+ above 150 mmol/L; more frequent under 6 months. Jitteriness, altered consciousness, convulsions. \u0027Doughy skin\u0027 is not a reliable sign."
+                  },
+                  {
+                      "id":  "paeds1-34-046",
+                      "c":  34,
+                      "q":  "How is hypernatraemic dehydration corrected?",
+                      "a":  "Oral/NG ORS is safest. If IV is needed: replace the deficit over 48 h with 0.9% saline in 5% dextrose, monitor Na+, fall no faster than 0.5 mmol/L per hour (risk of cerebral oedema and fits)."
+                  },
+                  {
+                      "id":  "paeds1-34-047",
+                      "c":  34,
+                      "q":  "The six pillars of good practice in mild-moderate acute diarrhoea?",
+                      "a":  "1) ORS over the first 4 h. 2) Hypo-osmolar ORS. 3) Continue breastfeeding. 4) Early refeeding once rehydrated. 5) ORS 10 mL/kg per watery stool. 6) No routine medication."
+                  },
+                  {
+                      "id":  "paeds1-34-048",
+                      "c":  34,
+                      "q":  "Sodium level of the hypo-osmolar ORS in the lecture\u0027s six pillars?",
+                      "a":  "60 mmol/L with glucose 74-111 mmol/L (European recommendation). The WHO formulation is Na 75, glucose 75."
+                  },
+                  {
+                      "id":  "paeds1-34-049",
+                      "c":  34,
+                      "q":  "Evidence on early refeeding?",
+                      "a":  "Resuming normal feeds, including lactose formula, after 4 h of rehydration gives better weight gain without more diarrhoea, vomiting or lactose intolerance."
+                  },
+                  {
+                      "id":  "paeds1-34-050",
+                      "c":  34,
+                      "q":  "Zinc dose in childhood diarrhoea?",
+                      "a":  "WHO: under 6 months 10 mg daily; 6 months and above 20 mg daily; for 10-14 days."
+                  },
+                  {
+                      "id":  "paeds1-34-051",
+                      "c":  34,
+                      "q":  "When are antibiotics or antiparasitics indicated?",
+                      "a":  "Not routinely (mostly viral). Use for systemic bacterial infection; ciprofloxacin for shigellosis; metronidazole or tinidazole for Giardia; nitazoxanide for Cryptosporidium."
+                  },
+                  {
+                      "id":  "paeds1-34-052",
+                      "c":  34,
+                      "q":  "Which probiotics help in acute diarrhoea?",
+                      "a":  "Lactobacillus rhamnosus GG, Saccharomyces boulardii, Bifidobacterium: shorten duration (LGG reduces diarrhoea beyond 3 days). No benefit shown in bacterial diarrhoea."
+                  },
+                  {
+                      "id":  "paeds1-34-053",
+                      "c":  34,
+                      "q":  "Why are antimotility drugs avoided?",
+                      "a":  "Loperamide and other opiates can mask fluid loss and cause drowsiness, distension and ileus; linked to HUS with Shiga-toxin E. coli, so avoid especially in bloody diarrhoea."
+                  },
+                  {
+                      "id":  "paeds1-34-054",
+                      "c":  34,
+                      "q":  "Antisecretory agents mentioned in the lecture?",
+                      "a":  "Racecadotril (improves stool frequency and consistency), smectite, Salovum. Racecadotril is an enkephalinase inhibitor. (Lecturer\u0027s slide says endorphin-based.)"
+                  },
+                  {
+                      "id":  "paeds1-34-055",
+                      "c":  34,
+                      "q":  "Prevention of gastroenteritis?",
+                      "a":  "Sanitation, safe water, waste disposal, housing, breastfeeding and good weaning, handwashing with soap, rotavirus vaccine (Rotarix, RotaTeq)."
+                  },
+                  {
+                      "id":  "paeds1-34-056",
+                      "c":  34,
+                      "q":  "School and swimming advice after gastroenteritis?",
+                      "a":  "Stay off school/childcare while ill; no swimming pools for 2 weeks after the last episode."
+                  },
+                  {
+                      "id":  "paeds1-34-057",
+                      "c":  34,
+                      "q":  "What is post-enteritis syndrome?",
+                      "a":  "Diarrhoea persisting after the organism has cleared, due to temporary villous atrophy (infection or allergen) with malabsorption and malnutrition."
+                  },
+                  {
+                      "id":  "paeds1-34-058",
+                      "c":  34,
+                      "q":  "Management of post-enteritis syndrome?",
+                      "a":  "Keep feeding (enteral nutrition heals mucosa), zinc, protein hydrolysate if needed; withhold lactose for 2-3 weeks only if it worsens diarrhoea with low stool pH and reducing substances."
+                  },
+                  {
+                      "id":  "paeds1-34-059",
+                      "c":  34,
+                      "q":  "Zinc benefit in persistent diarrhoea (Bangladesh study)?",
+                      "a":  "Duration shortened by 33%, less weight loss, lower mortality."
+                  },
+                  {
+                      "id":  "paeds1-34-060",
+                      "c":  34,
+                      "q":  "Features of toddler\u0027s diarrhoea?",
+                      "a":  "Commonest chronic diarrhoea in healthy children: normal growth and examination, no weight loss or rectal bleeding, rapid gut transit. (Lecturer\u0027s slide says \u0027increased transit time\u0027; transit time is shortened.)"
+                  },
+                  {
+                      "id":  "paeds1-34-061",
+                      "c":  34,
+                      "q":  "Management of toddler\u0027s diarrhoea?",
+                      "a":  "Cut fruit juice and osmotically active carbohydrates, increase fat, adjust fibre (slide: reduce it; many sources advise a normal, not low, fibre intake). Loperamide only if severe and on specialist advice."
+                  },
+                  {
+                      "id":  "paeds1-34-062",
+                      "c":  34,
+                      "q":  "Congenital diarrhoeas?",
+                      "a":  "Microvillous inclusion disease, tufting enteropathy, congenital sodium/chloride diarrhoea, glucose-galactose malabsorption, congenital lactase deficiency, a- or hypobetalipoproteinaemia."
+                  },
+                  {
+                      "id":  "paeds1-34-063",
+                      "c":  34,
+                      "q":  "Causes of fat malabsorption?",
+                      "a":  "Cholestasis (biliary atresia, bile acid synthesis defects, CF), pancreatic insufficiency (CF, Shwachman syndrome, chronic pancreatitis), reduced enterohepatic circulation (ileal resection, Crohn\u0027s), bacterial overgrowth, chronic giardiasis."
+                  },
+                  {
+                      "id":  "paeds1-34-064",
+                      "c":  34,
+                      "q":  "Inflammatory causes of chronic diarrhoea?",
+                      "a":  "Crohn\u0027s disease, ulcerative colitis, indeterminate colitis, coeliac disease, collagenous colitis, eosinophilic gastroenteritis."
+                  },
+                  {
+                      "id":  "paeds1-34-065",
+                      "c":  34,
+                      "q":  "Other causes of chronic diarrhoea?",
+                      "a":  "Intestinal failure (short bowel, pseudo-obstruction, overgrowth), infections (Giardia, Cryptosporidium, HIV, C. difficile), laxatives/antibiotics, hyperthyroidism, neuroblastoma, gastrinoma, VIPoma, IBS, overflow incontinence."
+                  },
+                  {
+                      "id":  "paeds1-34-066",
+                      "c":  34,
+                      "q":  "Stool tests in chronic diarrhoea?",
+                      "a":  "pH, reducing substances, osmotic gap, leucocytes, occult blood, calprotectin, 3-day fat, elastase, alpha-1 antitrypsin, ova/parasites, culture."
+                  },
+                  {
+                      "id":  "paeds1-34-067",
+                      "c":  34,
+                      "q":  "Meaning of low stool pH and positive reducing substances?",
+                      "a":  "pH below 6 with reducing substances indicates carbohydrate malabsorption (glucose, fructose, lactose). Sucrose is non-reducing until bacteria split it."
+                  },
+                  {
+                      "id":  "paeds1-34-068",
+                      "c":  34,
+                      "q":  "Faecal osmotic gap: formula and interpretation?",
+                      "a":  "290 - 2 x (stool Na+ + stool K+). Below 50 secretory; 50-125 normal (slide); above 125 osmotic."
+                  },
+                  {
+                      "id":  "paeds1-34-069",
+                      "c":  34,
+                      "q":  "What is faecal calprotectin used for?",
+                      "a":  "A neutrophil protein marking gut inflammation: very sensitive, not specific for IBD; helps select children for endoscopy."
+                  },
+                  {
+                      "id":  "paeds1-34-070",
+                      "c":  34,
+                      "q":  "Test for pancreatic exocrine function and for fat malabsorption?",
+                      "a":  "Faecal elastase (low in insufficiency). 3-day stool fat: slide says over 20% is diagnostic; many references use over 7% of intake (over 15% in infants)."
+                  },
+                  {
+                      "id":  "paeds1-34-071",
+                      "c":  34,
+                      "q":  "Screening blood tests for coeliac disease?",
+                      "a":  "Total IgA with anti-tissue transglutaminase IgA and anti-endomysial IgA."
+                  },
+                  {
+                      "id":  "paeds1-34-072",
+                      "c":  34,
+                      "q":  "Which tests for CF, lactose malabsorption and bacterial overgrowth?",
+                      "a":  "Sweat chloride; lactose hydrogen breath test; hydrogen breath test."
+                  },
+                  {
+                      "id":  "paeds1-35-001",
+                      "c":  35,
+                      "q":  "What causes the yellow colour in neonatal jaundice?",
+                      "a":  "Accumulation of bilirubin in skin, sclera and mucous membranes."
+                  },
+                  {
+                      "id":  "paeds1-35-002",
+                      "c":  35,
+                      "q":  "How common is neonatal jaundice?",
+                      "a":  "Slide: about 85% of term neonates and most preterms (commonly quoted: 60% term, 80% preterm). It is the commonest newborn condition needing medical attention."
+                  },
+                  {
+                      "id":  "paeds1-35-003",
+                      "c":  35,
+                      "q":  "Bilirubin level at which jaundice is visible in adults and neonates?",
+                      "a":  "Adults: above 2 mg/dL (normal below 1). Neonates: above 5 mg/dL."
+                  },
+                  {
+                      "id":  "paeds1-35-004",
+                      "c":  35,
+                      "q":  "In which direction does neonatal jaundice progress?",
+                      "a":  "Cephalo-caudal (head to feet)."
+                  },
+                  {
+                      "id":  "paeds1-35-005",
+                      "c":  35,
+                      "q":  "Which bilirubin is neurotoxic?",
+                      "a":  "Unconjugated (indirect). It can cause death or lifelong neurological damage. Conjugated is direct bilirubin."
+                  },
+                  {
+                      "id":  "paeds1-35-006",
+                      "c":  35,
+                      "q":  "How much bilirubin does a newborn produce?",
+                      "a":  "6-10 mg/kg/day, against 3-4 mg/kg/day in adults."
+                  },
+                  {
+                      "id":  "paeds1-35-007",
+                      "c":  35,
+                      "q":  "Sources of bilirubin?",
+                      "a":  "75% from red cell haemoglobin; 25% from myoglobin, cytochromes, catalase, peroxidase and free haem."
+                  },
+                  {
+                      "id":  "paeds1-35-008",
+                      "c":  35,
+                      "q":  "How much bilirubin does 1 g of haemoglobin yield?",
+                      "a":  "34 mg."
+                  },
+                  {
+                      "id":  "paeds1-35-009",
+                      "c":  35,
+                      "q":  "Steps from haem to bilirubin?",
+                      "a":  "Haem oxygenase converts haem to biliverdin, releasing iron (reused) and carbon monoxide (exhaled); biliverdin reductase converts biliverdin to bilirubin."
+                  },
+                  {
+                      "id":  "paeds1-35-010",
+                      "c":  35,
+                      "q":  "How is bilirubin transported and taken up by the liver?",
+                      "a":  "Carried bound to albumin; in the hepatocyte it binds ligandin (Y protein) and goes to the smooth endoplasmic reticulum."
+                  },
+                  {
+                      "id":  "paeds1-35-011",
+                      "c":  35,
+                      "q":  "Which enzyme conjugates bilirubin?",
+                      "a":  "UDP-glucuronosyltransferase (UGT): forms water-soluble mono- or diglucuronides excreted into bile."
+                  },
+                  {
+                      "id":  "paeds1-35-012",
+                      "c":  35,
+                      "q":  "What is the enterohepatic circulation of bilirubin?",
+                      "a":  "Gut beta-glucuronidase deconjugates bilirubin, which is reabsorbed. Gut bacteria normally prevent this by converting it to urobilinoids."
+                  },
+                  {
+                      "id":  "paeds1-35-013",
+                      "c":  35,
+                      "q":  "Why does the newborn produce more bilirubin?",
+                      "a":  "Larger red cell volume per kg, shorter red cell lifespan (about 90 days), more ineffective erythropoiesis and more non-haemoglobin haem turnover."
+                  },
+                  {
+                      "id":  "paeds1-35-014",
+                      "c":  35,
+                      "q":  "Why is enterohepatic circulation increased in newborns?",
+                      "a":  "High beta-glucuronidase, few gut bacteria, poor motility, delayed meconium passage, mostly monoglucuronide."
+                  },
+                  {
+                      "id":  "paeds1-35-015",
+                      "c":  35,
+                      "q":  "Hepatic mechanisms of physiological jaundice?",
+                      "a":  "Low ligandin (and competing binding), low UGT activity, reduced excretion."
+                  },
+                  {
+                      "id":  "paeds1-35-016",
+                      "c":  35,
+                      "q":  "What are the features of physiological jaundice?",
+                      "a":  "Appears after 24 hours; peaks day 4-5 in term and day 7 in preterm; serum bilirubin under 15 mg/dL; not detectable after 14 days; disappears without treatment. Keep watching for worsening."
+                  },
+                  {
+                      "id":  "paeds1-35-017",
+                      "c":  35,
+                      "q":  "What makes neonatal jaundice pathological?",
+                      "a":  "Onset within 24 hours; rise over 5 mg/dL a day; serum bilirubin over 15 mg/dL; persistence after 14 days; clay or white stool and urine staining clothes; direct bilirubin over 2 mg/dL."
+                  },
+                  {
+                      "id":  "paeds1-35-018",
+                      "c":  35,
+                      "q":  "Causes of jaundice from bilirubin overproduction?",
+                      "a":  "ABO/Rh isoimmunisation, G6PD and other red cell enzyme deficiencies, spherocytosis/elliptocytosis, extravasated blood (haematomas, haemorrhage), polycythaemia, increased enterohepatic circulation."
+                  },
+                  {
+                      "id":  "paeds1-35-019",
+                      "c":  35,
+                      "q":  "Which under-secretion disorders give UNCONJUGATED hyperbilirubinaemia?",
+                      "a":  "Crigler-Najjar types 1 and 2, Gilbert, Lucey-Driscoll, hypothyroidism. (Lecturer\u0027s slide lists these under \u0027conjugated\u0027 under-secretion.)"
+                  },
+                  {
+                      "id":  "paeds1-35-020",
+                      "c":  35,
+                      "q":  "Obstructive and other causes of CONJUGATED hyperbilirubinaemia?",
+                      "a":  "Biliary atresia, choledochal cyst, Dubin-Johnson, Rotor, cystic fibrosis, alpha-1 antitrypsin deficiency, TPN; also galactosaemia and tyrosinaemia."
+                  },
+                  {
+                      "id":  "paeds1-35-021",
+                      "c":  35,
+                      "q":  "Endocrine causes listed for neonatal jaundice?",
+                      "a":  "Hypothyroidism, hypopituitarism, infant of a diabetic mother, anencephaly."
+                  },
+                  {
+                      "id":  "paeds1-35-022",
+                      "c":  35,
+                      "q":  "Causes of mixed hyperbilirubinaemia?",
+                      "a":  "Sepsis, TORCH, intrauterine infections (syphilis, hepatitis), RDS, hypoxia-ischaemia, infant of a diabetic mother."
+                  },
+                  {
+                      "id":  "paeds1-35-023",
+                      "c":  35,
+                      "q":  "Mnemonic for common causes of neonatal jaundice?",
+                      "a":  "AGIPO: ABO incompatibility, G6PD deficiency, Infection/sepsis, Prematurity, Others."
+                  },
+                  {
+                      "id":  "paeds1-35-024",
+                      "c":  35,
+                      "q":  "How is the cause of jaundice worked up?",
+                      "a":  "Measure bilirubin. If over 12 mg/dL or the baby is under 24 hours old, do a Coombs test (positive: identify the antibody). If negative, check direct bilirubin and haematocrit, then red cell morphology, reticulocytes and G6PD."
+                  },
+                  {
+                      "id":  "paeds1-35-025",
+                      "c":  35,
+                      "q":  "Most effective light for phototherapy?",
+                      "a":  "Blue light. The slides give 420-470 nm in one place and 430-490 nm in another (current advice about 460-490 nm)."
+                  },
+                  {
+                      "id":  "paeds1-35-026",
+                      "c":  35,
+                      "q":  "How does phototherapy work?",
+                      "a":  "Makes bilirubin water-soluble by photoisomerisation, structural isomerisation to lumirubin (2-6%) and photo-oxidation."
+                  },
+                  {
+                      "id":  "paeds1-35-027",
+                      "c":  35,
+                      "q":  "Which bilirubin does phototherapy treat?",
+                      "a":  "Unconjugated only; it is contraindicated in conjugated hyperbilirubinaemia (risk of bronze baby)."
+                  },
+                  {
+                      "id":  "paeds1-35-028",
+                      "c":  35,
+                      "q":  "Indications for phototherapy?",
+                      "a":  "Level that would be hazardous if it rose further, and prophylaxis when a rise is expected. The threshold depends on gestation, age in hours and risk factors (use a nomogram)."
+                  },
+                  {
+                      "id":  "paeds1-35-029",
+                      "c":  35,
+                      "q":  "Irradiance and lamp distance for phototherapy?",
+                      "a":  "Slide: 8-10 microW/cm2/nm, 20 cm above the infant. Intensive phototherapy needs at least 30 microW/cm2/nm."
+                  },
+                  {
+                      "id":  "paeds1-35-030",
+                      "c":  35,
+                      "q":  "How is the baby positioned and dressed under phototherapy?",
+                      "a":  "Naked, with eye shields and the perineum covered."
+                  },
+                  {
+                      "id":  "paeds1-35-031",
+                      "c":  35,
+                      "q":  "Side effects of phototherapy?",
+                      "a":  "Insensible water loss, loose stools/diarrhoea, retinal damage, overheating, rashes, bronze baby syndrome."
+                  },
+                  {
+                      "id":  "paeds1-35-032",
+                      "c":  35,
+                      "q":  "What determines the effect of phototherapy?",
+                      "a":  "Light energy at effective wavelengths, distance, skin area exposed, rate of haemolysis, and metabolism/excretion of bilirubin."
+                  },
+                  {
+                      "id":  "paeds1-35-033",
+                      "c":  35,
+                      "q":  "What does exchange blood transfusion remove?",
+                      "a":  "Sensitised and partly haemolysed red cells, free antibodies and unconjugated bilirubin."
+                  },
+                  {
+                      "id":  "paeds1-35-034",
+                      "c":  35,
+                      "q":  "Cord blood indication for exchange transfusion?",
+                      "a":  "Cord bilirubin above 4.5 mg/dL and cord Hb below 11 g/dL."
+                  },
+                  {
+                      "id":  "paeds1-35-035",
+                      "c":  35,
+                      "q":  "Rate-of-rise indications for exchange despite phototherapy?",
+                      "a":  "Above 1 mg/dL per hour; or above 0.5 mg/dL per hour with Hb 11-13 g/dL. (Lecturer\u0027s slide omits \u0027per hour\u0027 from the second.)"
+                  },
+                  {
+                      "id":  "paeds1-35-036",
+                      "c":  35,
+                      "q":  "Level indication for exchange transfusion?",
+                      "a":  "Slide: bilirubin 20 mg/dL or rising so it will reach 20; also failure of phototherapy and ongoing haemolysis. Current thresholds vary with gestation, age and risk factors; signs of acute encephalopathy are also an indication."
+                  },
+                  {
+                      "id":  "paeds1-35-037",
+                      "c":  35,
+                      "q":  "What does the slide\u0027s \u0027bilirubin 5 mg/dL/24 h\u0027 refer to?",
+                      "a":  "It is listed under exchange indications; a rise above 5 mg/dL in 24 h is more usually a marker of pathological jaundice needing urgent evaluation."
+                  },
+                  {
+                      "id":  "paeds1-35-038",
+                      "c":  35,
+                      "q":  "Blood used for exchange transfusion?",
+                      "a":  "Fresh (under 7 days), irradiated, PCV 45-50%, double volume exchange."
+                  },
+                  {
+                      "id":  "paeds1-35-039",
+                      "c":  35,
+                      "q":  "Which blood group for exchange in Rh and ABO disease?",
+                      "a":  "Rh: O Rh-negative, crossmatched with mother and infant. ABO: group O cells, Rh-compatible with mother and infant (ideally suspended in AB plasma)."
+                  },
+                  {
+                      "id":  "paeds1-35-040",
+                      "c":  35,
+                      "q":  "How long should an exchange transfusion take?",
+                      "a":  "Ideally 60 minutes; not more than 90 minutes."
+                  },
+                  {
+                      "id":  "paeds1-35-041",
+                      "c":  35,
+                      "q":  "Complications of exchange transfusion?",
+                      "a":  "Hypocalcaemia, hypomagnesaemia, hypoglycaemia, hyperkalaemia, arrhythmia, embolism, infarction, overload, infections (HIV, HBV, HCV, CMV, malaria), haemolysis, GVHD, temperature upset, possibly NEC."
+                  },
+                  {
+                      "id":  "paeds1-35-042",
+                      "c":  35,
+                      "q":  "Early phase of acute bilirubin encephalopathy?",
+                      "a":  "Hypotonia, lethargy, poor suck, high-pitched cry."
+                  },
+                  {
+                      "id":  "paeds1-35-043",
+                      "c":  35,
+                      "q":  "Intermediate phase of acute bilirubin encephalopathy?",
+                      "a":  "Extensor hypertonia (retrocollis, opisthotonus, rigidity, oculogyric crisis), irritability, fever, seizures. Most die here; survivors get chronic encephalopathy."
+                  },
+                  {
+                      "id":  "paeds1-35-044",
+                      "c":  35,
+                      "q":  "Advanced phase of acute bilirubin encephalopathy?",
+                      "a":  "Pronounced opisthotonus, shrill cry, apnoea, seizures, death."
+                  },
+                  {
+                      "id":  "paeds1-35-045",
+                      "c":  35,
+                      "q":  "How does unconjugated bilirubin enter the brain, and what disrupts the barrier?",
+                      "a":  "Free bilirubin crosses even an intact blood-brain barrier; albumin-bound bilirubin enters when it is disrupted by hyperosmolarity, asphyxia, acidosis or hypercarbia. (Slide links both forms to a disrupted barrier.)"
+                  },
+                  {
+                      "id":  "paeds1-35-046",
+                      "c":  35,
+                      "q":  "What is kernicterus?",
+                      "a":  "Pathologically, yellow staining with neuronal injury of basal ganglia, cerebellar nuclei and hippocampus."
+                  },
+                  {
+                      "id":  "paeds1-35-047",
+                      "c":  35,
+                      "q":  "Features of chronic bilirubin encephalopathy?",
+                      "a":  "Athetoid cerebral palsy, sensorineural deafness, upward gaze palsy, dental enamel dysplasia, intellectual deficit. (Lecturer\u0027s slide says dental \u0027hyperplasia\u0027.)"
+                  },
+                  {
+                      "id":  "paeds1-35-048",
+                      "c":  35,
+                      "q":  "What is breast milk jaundice?",
+                      "a":  "Unconjugated jaundice in a breastfed baby, starting in week 1-2, persisting beyond week 3, sometimes to 8-12 weeks. Diagnose only after excluding pathological causes."
+                  },
+                  {
+                      "id":  "paeds1-35-049",
+                      "c":  35,
+                      "q":  "Proposed factors in breast milk jaundice?",
+                      "a":  "Pregnane-3alpha,20beta-diol, IL-1beta, beta-glucuronidase, epidermal growth factor, alpha-fetoprotein, plus genetic factors: reduced conjugation and excretion, more enterohepatic circulation."
+                  },
+                  {
+                      "id":  "paeds1-35-050",
+                      "c":  35,
+                      "q":  "Management of breast milk jaundice by bilirubin level?",
+                      "a":  "Below 12 mg/dL, or above 12 but under phototherapy level with no haemolysis: continue breastfeeding. Above 20 mg/dL: a 24 h pause may help."
+                  },
+                  {
+                      "id":  "paeds1-35-051",
+                      "c":  35,
+                      "q":  "What is breastfeeding jaundice?",
+                      "a":  "First-week jaundice from inadequate milk intake: delayed meconium and more enterohepatic circulation."
+                  },
+                  {
+                      "id":  "paeds1-35-052",
+                      "c":  35,
+                      "q":  "Causes and treatment of breastfeeding jaundice?",
+                      "a":  "Poor latch or positioning, supplements that interfere with breastfeeding. Feed more often with lactation support; do not stop breastfeeding."
+                  },
+                  {
+                      "id":  "paeds1-35-053",
+                      "c":  35,
+                      "q":  "What does the JAUNDICE mnemonic for risk factors stand for?",
+                      "a":  "Jaundice in first 24 h; A sibling jaundiced as a neonate; Unrecognised haemolysis; Non-optimal sucking; Deficiency of G6PD; Infection; Cephalhaematoma or bruising; East Asian or North Indian."
+                  },
+                  {
+                      "id":  "paeds1-35-054",
+                      "c":  35,
+                      "q":  "What history do you take in a jaundiced newborn?",
+                      "a":  "Gestational age, onset and duration, lethargy or convulsion or shrill cry, feeding, antenatal problems (APH, PPROM, diabetes, thyroid, infection), asphyxia, family and sibling history, stool and urine colour and frequency."
+                  },
+                  {
+                      "id":  "paeds1-35-055",
+                      "c":  35,
+                      "q":  "How is a jaundiced baby examined?",
+                      "a":  "Naked, in natural light, blanching the skin over bone. Grade with Kramer\u0027s zones; look for anaemia, dehydration, hepatosplenomegaly, cephalhaematoma, bruises, bulging fontanelle, abdominal mass and signs of kernicterus."
+                  },
+                  {
+                      "id":  "paeds1-35-056",
+                      "c":  35,
+                      "q":  "When can a transcutaneous bilirubinometer be used, and what are its limits?",
+                      "a":  "From 35 weeks and after 24 hours of life. Unreliable above a serum level of 14 mg/dL; confirm readings above 12-14 mg/dL with serum bilirubin."
+                  },
+                  {
+                      "id":  "paeds1-35-057",
+                      "c":  35,
+                      "q":  "Which drug and other treatments can be used besides phototherapy and exchange?",
+                      "a":  "Phenobarbitone (induces conjugation; slow), IVIG, albumin if low, and metalloporphyrins (haem oxygenase inhibitors, still experimental)."
+                  },
+                  {
+                      "id":  "paeds1-35-058",
+                      "c":  35,
+                      "q":  "When and how much IVIG is given?",
+                      "a":  "Isoimmune (Rh, ABO) haemolysis with bilirubin rising despite phototherapy or within 2-3 mg/dL of exchange level: 500 mg to 1 g/kg over 2 hours, repeated after 12 hours if needed."
+                  },
+                  {
+                      "id":  "paeds1-35-059",
+                      "c":  35,
+                      "q":  "Define direct (conjugated) hyperbilirubinaemia.",
+                      "a":  "Direct bilirubin over 1 mg/dL when total is under 5, or over 20% of total. It marks cholestasis and is always pathological."
+                  },
+                  {
+                      "id":  "paeds1-35-060",
+                      "c":  35,
+                      "q":  "Classify the causes of neonatal cholestasis.",
+                      "a":  "Extrahepatic (biliary atresia, choledochal cyst, stenosis, perforation, tumour); intrahepatic duct paucity (PFIC, Alagille); hepatocellular (metabolic, infections); others (TPN, idiopathic hepatitis, haemochromatosis, ECMO)."
+                  },
+                  {
+                      "id":  "paeds1-35-061",
+                      "c":  35,
+                      "q":  "What are the features of Alagille syndrome?",
+                      "a":  "Prominent forehead, deep-set eyes, pointed chin, bulbous nose tip, heart disease, butterfly vertebrae, posterior embryotoxon."
+                  },
+                  {
+                      "id":  "paeds1-35-062",
+                      "c":  35,
+                      "q":  "How is direct hyperbilirubinaemia investigated?",
+                      "a":  "Bilirubin, AST/ALT, GGT, clotting, proteins, ammonia, glucose, septic screen, urine reducing substances, TORCH; ultrasound, HIDA scan, ERCP or MRCP; liver biopsy."
+                  },
+                  {
+                      "id":  "paeds1-35-063",
+                      "c":  35,
+                      "q":  "How is neonatal cholestasis managed?",
+                      "a":  "Medium chain triglyceride formula, vitamins A, D, E and K, diet by diagnosis; ursodeoxycholic acid, phenobarbitone, cholestyramine; surgery or liver transplant as indicated."
+                  },
+                  {
+                      "id":  "paeds1-36-001",
+                      "c":  36,
+                      "q":  "Define inheritance and genetics.",
+                      "a":  "Inheritance: passage of characters from parent to offspring by encoded information. Genetics: the science of heredity and variation."
+                  },
+                  {
+                      "id":  "paeds1-36-002",
+                      "c":  36,
+                      "q":  "What are genes and chromosomes?",
+                      "a":  "Genes are DNA segments, the basic units of inheritance, directing protein synthesis. DNA is coiled into chromosomes in the nucleus."
+                  },
+                  {
+                      "id":  "paeds1-36-003",
+                      "c":  36,
+                      "q":  "How many protein-coding genes do humans have?",
+                      "a":  "About 20,000. (Lecturer\u0027s slide says about 30,000.)"
+                  },
+                  {
+                      "id":  "paeds1-36-004",
+                      "c":  36,
+                      "q":  "Human chromosome complement?",
+                      "a":  "23 pairs: 22 pairs of autosomes and 1 pair of sex chromosomes (XX female, XY male). Gametes are haploid (23)."
+                  },
+                  {
+                      "id":  "paeds1-36-005",
+                      "c":  36,
+                      "q":  "Major categories of genetic disease?",
+                      "a":  "Chromosomal abnormalities, single-gene (Mendelian) disorders, unusual genetic mechanisms, and multifactorial/polygenic disorders."
+                  },
+                  {
+                      "id":  "paeds1-36-006",
+                      "c":  36,
+                      "q":  "Types and frequency of chromosomal abnormalities?",
+                      "a":  "Numerical or structural; in about 25% of spermatozoa and 10% of mature oocytes; about 1 in 150 live births (the slides also quote 1 in 200 with serious defects). Acquired ones are involved in cancer."
+                  },
+                  {
+                      "id":  "paeds1-36-007",
+                      "c":  36,
+                      "q":  "Chromosome defects: Down, Edwards, Patau, Turner, Klinefelter, Cri du chat?",
+                      "a":  "Trisomy 21; trisomy 18; trisomy 13; 45,XO; 47,XXY; 5p deletion."
+                  },
+                  {
+                      "id":  "paeds1-36-008",
+                      "c":  36,
+                      "q":  "Genetic basis of Prader-Willi and Angelman syndromes?",
+                      "a":  "Loss at 15q11-q13: paternal copy gives Prader-Willi; maternal copy gives Angelman. (Lecturer\u0027s slide says p15.)"
+                  },
+                  {
+                      "id":  "paeds1-36-009",
+                      "c":  36,
+                      "q":  "Genetic basis of Beckwith-Wiedemann syndrome?",
+                      "a":  "Abnormal imprinting at 11p15 (some cases from paternal duplication). Slide describes it as a duplication of part of a chromosome."
+                  },
+                  {
+                      "id":  "paeds1-36-010",
+                      "c":  36,
+                      "q":  "Commonest form of Mendelian inheritance and its risk?",
+                      "a":  "Autosomal dominant; 1 in 2 risk from an affected parent."
+                  },
+                  {
+                      "id":  "paeds1-36-011",
+                      "c":  36,
+                      "q":  "Why may an autosomal dominant disorder vary or show no family history?",
+                      "a":  "Variable expression, non-penetrance, new mutation, gonadal mosaicism, non-paternity; rarely homozygosity."
+                  },
+                  {
+                      "id":  "paeds1-36-012",
+                      "c":  36,
+                      "q":  "Examples of autosomal dominant disorders?",
+                      "a":  "Achondroplasia, Ehlers-Danlos, familial hypercholesterolaemia, Marfan, neurofibromatosis, tuberous sclerosis, osteogenesis imperfecta, Huntington disease."
+                  },
+                  {
+                      "id":  "paeds1-36-013",
+                      "c":  36,
+                      "q":  "Key features of autosomal recessive inheritance?",
+                      "a":  "Affected child is homozygous, parents are carriers; 1 in 4 risk; commoner with consanguinity and in some populations; often metabolic."
+                  },
+                  {
+                      "id":  "paeds1-36-014",
+                      "c":  36,
+                      "q":  "Examples of autosomal recessive disorders?",
+                      "a":  "Sickle cell anaemia, thalassaemia, Tay-Sachs, Werdnig-Hoffmann, PKU, albinism, Hurler, glycogen storage diseases, CAH, cystic fibrosis, Friedreich ataxia, galactosaemia."
+                  },
+                  {
+                      "id":  "paeds1-36-015",
+                      "c":  36,
+                      "q":  "Key features of X-linked recessive inheritance?",
+                      "a":  "Males affected; females are carriers, usually healthy or mildly affected; family history may be negative; carrier detection matters for counselling."
+                  },
+                  {
+                      "id":  "paeds1-36-016",
+                      "c":  36,
+                      "q":  "Examples of X-linked recessive disorders?",
+                      "a":  "G6PD deficiency, haemophilia A and B, Hunter (MPS II), colour blindness, Duchenne and Becker dystrophy. Fragile X is listed too (X-linked, often classed as dominant with reduced penetrance)."
+                  },
+                  {
+                      "id":  "paeds1-36-017",
+                      "c":  36,
+                      "q":  "Example of X-linked dominant disorder?",
+                      "a":  "Incontinentia pigmenti. X-linked dominant and Y-linked traits are rare."
+                  },
+                  {
+                      "id":  "paeds1-36-018",
+                      "c":  36,
+                      "q":  "What is multifactorial (polygenic) inheritance?",
+                      "a":  "Additive effect of several genes with or without environment; liability follows a normal (Gaussian) distribution, as do height and intelligence."
+                  },
+                  {
+                      "id":  "paeds1-36-019",
+                      "c":  36,
+                      "q":  "Examples of multifactorial conditions?",
+                      "a":  "Diabetes, asthma, epilepsy, hypertension, coronary disease, hypospadias, talipes, hip dislocation, pyloric stenosis, cleft lip/palate, neural tube defects."
+                  },
+                  {
+                      "id":  "paeds1-36-020",
+                      "c":  36,
+                      "q":  "How are genetic disorders identified?",
+                      "a":  "Pedigree analysis, DNA tests for carriers, pre-symptomatic testing and molecular analysis (mostly PCR)."
+                  },
+                  {
+                      "id":  "paeds1-36-021",
+                      "c":  36,
+                      "q":  "Uses of DNA analysis?",
+                      "a":  "Confirm diagnosis; carrier detection (X-linked and recessive); pre-symptomatic diagnosis (dominant); antenatal diagnosis."
+                  },
+                  {
+                      "id":  "paeds1-36-022",
+                      "c":  36,
+                      "q":  "Treatment approaches for genetic disorders?",
+                      "a":  "Surveillance, support, drugs, surgery, diet, enzyme/gene product replacement, bone marrow transplant."
+                  },
+                  {
+                      "id":  "paeds1-36-023",
+                      "c":  36,
+                      "q":  "What is gene therapy and its status?",
+                      "a":  "Repair, suppression or introduction of genes, restricted to somatic cells. Several are now approved (e.g. spinal muscular atrophy, sickle cell disease). (Lecturer\u0027s slide says still experimental.)"
+                  },
+                  {
+                      "id":  "paeds1-36-024",
+                      "c":  36,
+                      "q":  "Most common chromosomal disorder and cause of intellectual disability?",
+                      "a":  "Down syndrome (trisomy 21); about 1 in 650-700 live births; 75% of affected conceptions abort."
+                  },
+                  {
+                      "id":  "paeds1-36-025",
+                      "c":  36,
+                      "q":  "Mechanisms of Down syndrome?",
+                      "a":  "Non-disjunction 94%, translocation 5%, mosaicism 1%."
+                  },
+                  {
+                      "id":  "paeds1-36-026",
+                      "c":  36,
+                      "q":  "Maternal age and Down syndrome risk?",
+                      "a":  "About 1 in 1,500 at 15-29 years, rising to about 1 in 50 or higher over 45. (Lecturer\u0027s slide says 1/15,000 at 15-29.)"
+                  },
+                  {
+                      "id":  "paeds1-36-027",
+                      "c":  36,
+                      "q":  "Fertility in Down syndrome?",
+                      "a":  "Affected women have a 50% risk of an affected child; men are usually infertile."
+                  },
+                  {
+                      "id":  "paeds1-36-028",
+                      "c":  36,
+                      "q":  "Facial and head features of Down syndrome?",
+                      "a":  "Round face, flat nasal bridge, upslanting palpebral fissures, epicanthic folds, small mouth with protruding tongue, small low-set ears, flat occiput, third fontanelle, Brushfield spots, short neck."
+                  },
+                  {
+                      "id":  "paeds1-36-029",
+                      "c":  36,
+                      "q":  "Limb and body features of Down syndrome?",
+                      "a":  "Single palmar crease, incurved 5th finger, sandal gap, hypotonia, congenital heart disease, duodenal atresia, Hirschsprung disease."
+                  },
+                  {
+                      "id":  "paeds1-36-030",
+                      "c":  36,
+                      "q":  "Later medical problems in Down syndrome?",
+                      "a":  "Delayed milestones, learning difficulty, short stature, infections, hearing and visual problems, leukaemia and tumours, hypothyroidism, coeliac disease, epilepsy, Alzheimer disease."
+                  },
+                  {
+                      "id":  "paeds1-36-031",
+                      "c":  36,
+                      "q":  "How is Down syndrome diagnosed?",
+                      "a":  "Clinically, confirmed by chromosomes; FISH for rapid result; karyotype is essential for recurrence risk."
+                  },
+                  {
+                      "id":  "paeds1-36-032",
+                      "c":  36,
+                      "q":  "Maternal serum markers of Down syndrome?",
+                      "a":  "Low AFP, low unconjugated oestriol, high hCG (also high inhibin A; first trimester: raised nuchal translucency, low PAPP-A)."
+                  },
+                  {
+                      "id":  "paeds1-36-033",
+                      "c":  36,
+                      "q":  "Management and prognosis of Down syndrome?",
+                      "a":  "Counselling (including genetic) and treatment of associated problems. Over 80% survive 1 year; atrioventricular septal defect is the main early killer; at least half live beyond 50."
+                  },
+                  {
+                      "id":  "paeds1-36-034",
+                      "c":  36,
+                      "q":  "Edwards syndrome: incidence and features?",
+                      "a":  "Trisomy 18, 1 in 8,000, second commonest autosomal trisomy. IUGR, psychomotor retardation, microcephaly, micrognathia, prominent occiput, short sternum, clenched overlapping fingers, rocker-bottom feet."
+                  },
+                  {
+                      "id":  "paeds1-36-035",
+                      "c":  36,
+                      "q":  "Major malformations in Edwards syndrome?",
+                      "a":  "Heart defects, neural tube defects, omphalocele, oesophageal atresia, radial defects. Most die shortly after birth."
+                  },
+                  {
+                      "id":  "paeds1-36-036",
+                      "c":  36,
+                      "q":  "Patau syndrome: incidence and features?",
+                      "a":  "Trisomy 13, 1 in 14,000. Scalp defects, broad nasal tip, polydactyly, holoprosencephaly, microcephaly, eye defects, cleft lip/palate, heart and renal defects; most die within a month."
+                  },
+                  {
+                      "id":  "paeds1-36-037",
+                      "c":  36,
+                      "q":  "Turner syndrome: clinical features?",
+                      "a":  "45,XO, 1 in 2,500 girls: neonatal lymphoedema, short stature, webbed neck, cubitus valgus, wide-spaced nipples, coarctation, ovarian dysgenesis, hypothyroidism, renal anomalies, naevi, otitis media; intellect usually normal."
+                  },
+                  {
+                      "id":  "paeds1-36-038",
+                      "c":  36,
+                      "q":  "Turner syndrome: antenatal clues, treatment, recurrence?",
+                      "a":  "Ultrasound: nuchal oedema or cystic hygroma, limb oedema. Growth hormone and oestrogen at puberty. Not related to maternal age; low recurrence."
+                  },
+                  {
+                      "id":  "paeds1-36-039",
+                      "c":  36,
+                      "q":  "Klinefelter syndrome?",
+                      "a":  "47,XXY, 1-2 per 1,000 boys: tall, small testes, hypogonadism, infertility, gynaecomastia; intelligence usually normal; some need testosterone."
+                  },
+                  {
+                      "id":  "paeds1-36-040",
+                      "c":  36,
+                      "q":  "Cri du chat syndrome?",
+                      "a":  "5p deletion with a high-pitched mewing cry in early infancy. Most children survive beyond infancy with developmental delay. (Lecturer\u0027s slide says they die within days.)"
+                  },
+                  {
+                      "id":  "paeds1-36-041",
+                      "c":  36,
+                      "q":  "What are inborn errors of metabolism and how do they harm?",
+                      "a":  "Enzyme or transporter defects blocking a pathway: toxic substrate build-up, abnormal by-products, or energy/product deficiency. The CNS is often affected."
+                  },
+                  {
+                      "id":  "paeds1-36-042",
+                      "c":  36,
+                      "q":  "Incidence and inheritance of IEMs?",
+                      "a":  "Together about 1 in 800 births; PKU 1 in 10,000 and MCAD deficiency 1 in 20,000 are among the commonest. Mostly autosomal recessive."
+                  },
+                  {
+                      "id":  "paeds1-36-043",
+                      "c":  36,
+                      "q":  "Categories of IEM?",
+                      "a":  "Toxic accumulation (amino and organic acidopathies, urea cycle, carbohydrate intolerance, lysosomal storage) and energy disorders (fatty acid oxidation, glycogen storage, gluconeogenesis, mitochondrial, peroxisomal)."
+                  },
+                  {
+                      "id":  "paeds1-36-044",
+                      "c":  36,
+                      "q":  "Neonatal presentation of IEM?",
+                      "a":  "Consider in any critically ill neonate: seizures, encephalopathy, abnormal tone, acidosis/alkalosis, hyperammonaemia, hypoglycaemia, liver dysfunction, dysmorphism, ambiguous genitalia, cardiomyopathy, odd odour."
+                  },
+                  {
+                      "id":  "paeds1-36-045",
+                      "c":  36,
+                      "q":  "Presentation of IEM in older children?",
+                      "a":  "Recurrent vomiting, ataxia, seizures, lethargy, coma, hepatoencephalopathy, failure to thrive, developmental delay or regression, subtle neuropsychiatric signs."
+                  },
+                  {
+                      "id":  "paeds1-36-046",
+                      "c":  36,
+                      "q":  "First-line tests for suspected IEM?",
+                      "a":  "FBC, electrolytes/urea/creatinine, blood gases, LFT and clotting, LDH, CK, urine myoglobin, ammonia, glucose, urine pH, ketones, reducing substances."
+                  },
+                  {
+                      "id":  "paeds1-36-047",
+                      "c":  36,
+                      "q":  "Further tests for IEM?",
+                      "a":  "Plasma amino acids, urine organic acids/acylglycines/orotic acid, serum and CSF lactate and pyruvate, EEG, nerve conduction, EMG."
+                  },
+                  {
+                      "id":  "paeds1-36-048",
+                      "c":  36,
+                      "q":  "Principles of IEM treatment?",
+                      "a":  "Resuscitate and correct hypoglycaemia; stop the offending intake; give enough glucose to prevent catabolism; dialyse toxins; replace metabolite, enzyme or cofactor; marrow or liver transplant, gene therapy."
+                  },
+                  {
+                      "id":  "paeds1-36-049",
+                      "c":  36,
+                      "q":  "Carbohydrate defects listed in the lecture?",
+                      "a":  "Galactosaemia, glycogen storage disease type I (von Gierke) and II (Pompe), congenital lactase deficiency, mucopolysaccharidoses. Mostly autosomal recessive (Hunter, MPS II, is X-linked)."
+                  },
+                  {
+                      "id":  "paeds1-36-050",
+                      "c":  36,
+                      "q":  "Cause of classic galactosaemia?",
+                      "a":  "Galactose-1-phosphate uridyltransferase (GALT) deficiency: toxic galactose-1-phosphate accumulates."
+                  },
+                  {
+                      "id":  "paeds1-36-051",
+                      "c":  36,
+                      "q":  "Features of severe galactosaemia?",
+                      "a":  "Poor growth, vomiting, jaundice, hypoglycaemia, hepatomegaly to liver failure, bleeding, ascites, cataracts, seizures, E. coli sepsis; often fatal if untreated."
+                  },
+                  {
+                      "id":  "paeds1-36-052",
+                      "c":  36,
+                      "q":  "Diagnosis and treatment of galactosaemia?",
+                      "a":  "Urine reducing substances, albuminuria, confirm with red cell GALT. Stop all lactose and galactose: no breast milk; use soy formula."
+                  },
+                  {
+                      "id":  "paeds1-36-053",
+                      "c":  36,
+                      "q":  "Phenylketonuria: defect and effect?",
+                      "a":  "Autosomal recessive phenylalanine hydroxylase deficiency: phenylalanine not converted to tyrosine; it accumulates in brain and phenylketones appear in urine."
+                  },
+                  {
+                      "id":  "paeds1-36-054",
+                      "c":  36,
+                      "q":  "Features and treatment of PKU?",
+                      "a":  "Normal at birth; at 6-12 months infantile spasms, intellectual disability, mousy odour. Restrict dietary phenylalanine."
+                  },
+                  {
+                      "id":  "paeds1-36-055",
+                      "c":  36,
+                      "q":  "Familial hypercholesterolaemia?",
+                      "a":  "Autosomal dominant; slide 1 in 500 (now about 1 in 250); very high LDL, premature coronary disease, skin and tendon xanthomata."
                   }
               ]
 }

@@ -7,7 +7,8 @@
       "books": [
         { "key": "obs", "file": "data/obstetrics.json", "mcq": "data/mcq/obs.json", "colors": { "light": "#1f5f7a", "lightSoft": "#e1eef4", "dark": "#7cc4e0", "darkSoft": "#1c3340" } },
         { "key": "gyn", "file": "data/gynaecology.json", "mcq": "data/mcq/gyn.json", "colors": { "light": "#7b2e6b", "lightSoft": "#f3e4ef", "dark": "#e08ccb", "darkSoft": "#3a2436" } },
-        { "key": "ogp1", "file": "data/og-part1.json", "mcq": "data/mcq/ogp1.json", "colors": { "light": "#2c6e49", "lightSoft": "#e0f0e6", "dark": "#7fd1a0", "darkSoft": "#1d3828" } }
+        { "key": "ogp1", "file": "data/og-part1.json", "mcq": "data/mcq/ogp1.json", "colors": { "light": "#2c6e49", "lightSoft": "#e0f0e6", "dark": "#7fd1a0", "darkSoft": "#1d3828" } },
+        { "key": "ogp2", "file": "data/og-part2.json", "mcq": "data/mcq/ogp2.json", "colors": { "light": "#8a5a00", "lightSoft": "#f7edd6", "dark": "#e6bf6a", "darkSoft": "#3a2f16" } }
       ]
     },
     {
@@ -15,7 +16,8 @@
       "key": "paeds",
       "past": "data/past/paeds.json",
       "books": [
-        { "key": "paeds1", "file": "data/paediatrics-1.json", "mcq": "data/mcq/paeds1.json", "colors": { "light": "#a34a12", "lightSoft": "#fbeadc", "dark": "#f2a66b", "darkSoft": "#3d2716" } }
+        { "key": "paeds1", "file": "data/paediatrics-1.json", "mcq": "data/mcq/paeds1.json", "colors": { "light": "#a34a12", "lightSoft": "#fbeadc", "dark": "#f2a66b", "darkSoft": "#3d2716" } },
+        { "key": "paeds2", "file": "data/paediatrics-2.json", "mcq": "data/mcq/paeds2.json", "colors": { "light": "#5b4b9a", "lightSoft": "#ebe8f7", "dark": "#b3a6f0", "darkSoft": "#2a2545" } }
       ]
     }
   ]

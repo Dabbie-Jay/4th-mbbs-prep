@@ -33,6 +33,8 @@ const ROUTES = [
 const view = document.getElementById("view");
 let cleanup = null;
 let lastPath = null;
+// The last screen seen in the Home section (a book, chapter or flashcard deck), so Home can return to it.
+let homeAt = sessionStorage.getItem("mbbs4-home-at") || "#/";
 
 function route() {
   const raw = location.hash.replace(/^#/, "") || "/";
@@ -48,6 +50,12 @@ function route() {
   cleanup = match.fn(view, new URLSearchParams(qs), match.m) || null;
   paintIcons(view);
 
+  // From another section, the Home button goes back to where you were; pressed again it goes to Home itself.
+  if (match.nav === "home") {
+    homeAt = location.hash || "#/";
+    sessionStorage.setItem("mbbs4-home-at", homeAt);
+  }
+  document.querySelector('.nav [data-nav="home"]').setAttribute("href", match.nav === "home" ? "#/" : homeAt);
   document.querySelectorAll("[data-nav]").forEach((a) => {
     if (a.dataset.nav === match.nav) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");

@@ -1,11 +1,23 @@
 // Spaced-repetition study session, and free browsing of a chapter.
 import { getCards, chapterTitle, getBook, scopeLabel, unitName, unitShort } from "../data.js";
 import { GRADES, buildQueue, grade, next, status, intervalLabel, summary } from "../srs.js";
-import { getState } from "../store.js";
+import { getState, today } from "../store.js";
 import { paintIcons } from "../icons.js";
 import { esc, pill, scopeFrom, scopeQuery, shuffle, isTyping } from "../ui.js";
 
 const REQUEUE_GAP = 4; // an "Again" card comes back after this many other cards
+
+// Where you were in each deck, kept on this device so that leaving the screen doesn't lose it.
+const PLACES = "mbbs4-places";
+function places() {
+  try { return JSON.parse(localStorage.getItem(PLACES)) || {}; } catch { return {}; }
+}
+function keepPlace(key, data) {
+  const all = places();
+  if (data) all[key] = data;
+  else delete all[key];
+  try { localStorage.setItem(PLACES, JSON.stringify(all)); } catch {}
+}
 
 function backLink(scope) {
   if (scope.ch) return `<a class="back" href="#/book/${scope.book}/${scope.ch}"><span class="i" data-i="arrow-left"></span>${unitName(scope.book)} ${scope.ch}</a>`;
@@ -26,13 +38,26 @@ export function cardHTML(card, revealed, st, hint = "Tap the card or press Space
 export function study(el, params) {
   const scope = scopeFrom(params);
   if (scope.book) el.dataset.book = scope.book;
-  const queue = buildQueue(scope);
+  const key = `study${scopeQuery(scope)}`;
+  let queue, pos = 0, revealed = false, reviewed = 0, correct = 0;
+
+  // Carry on with today's unfinished session, leaving out cards graded somewhere else since.
+  const saved = places()[key];
+  if (saved && saved.day === today()) {
+    const byId = new Map(getCards(scope).map((c) => [c.id, c]));
+    queue = saved.ids.map((id) => byId.get(id)).filter((c) => c && !(getState().cards[c.id]?.t > saved.at));
+    if (queue.length) {
+      ({ reviewed, correct } = saved);
+      revealed = saved.revealed && queue[0].id === saved.ids[0];
+    }
+  }
+  if (!queue?.length) queue = buildQueue(scope);
   const total0 = queue.length;
-  let pos = 0, revealed = false, reviewed = 0, correct = 0;
 
   function render() {
     if (pos >= queue.length) return finish();
     const card = queue[pos];
+    keepPlace(key, { day: today(), at: Date.now(), ids: queue.slice(pos).map((c) => c.id), revealed, reviewed, correct });
     const rec = getState().cards[card.id];
     const doneShare = reviewed / (reviewed + queue.length - pos);
     el.innerHTML = `
@@ -70,6 +95,7 @@ export function study(el, params) {
   }
 
   function finish() {
+    keepPlace(key, null);
     const s = summary(scope);
     const more = s.due + s.newToday;
     el.innerHTML = `
@@ -114,9 +140,22 @@ export function browse(el, params) {
   const ordered = getCards(scope);
   let list = ordered, idx = 0, flipped = false, shuffled = false;
 
+  const key = `browse${scopeQuery(scope)}`;
+  const saved = places()[key];
+  if (saved) {
+    if (saved.order) {
+      const byId = new Map(ordered.map((c) => [c.id, c]));
+      const again = saved.order.map((id) => byId.get(id)).filter(Boolean);
+      if (again.length === ordered.length) { list = again; shuffled = true; }
+    }
+    const at = list.findIndex((c) => c.id === saved.id);
+    if (at >= 0) { idx = at; flipped = saved.flipped; }
+  }
+
   function render() {
     if (!list.length) { el.innerHTML = `${backLink(scope)}<p class="loading">No cards here.</p>`; paintIcons(el); return; }
     const card = list[idx];
+    keepPlace(key, { id: card.id, flipped, order: shuffled ? list.map((c) => c.id) : null });
     el.innerHTML = `
       ${backLink(scope)}
       <div class="pagehead">
